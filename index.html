@@ -253,6 +253,18 @@ async function copyWithFeedback(text,msg,btn,okLabel){
 function setFilter(next){
   filter=next;
   document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',x.dataset.filter===next?'true':'false'));
+  document.querySelectorAll('[data-stat-filter]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.statFilter===next?'true':'false'));
+}
+function goToFilter(next){
+  query='';$('#search').value='';
+  setFilter(next);
+  render();
+  const target=next==='rotinas'?'rotinas':next==='concluido'?'concluidos':'tarefas';
+  const el=document.getElementById(target);
+  if(el)requestAnimationFrame(()=>requestAnimationFrame(()=>el.scrollIntoView({behavior:'smooth',block:'start'})));
+  try{history.replaceState(null,'','#'+target)}catch(e){}
+  const label={agora:'Fazendo agora',aguardando:'Aguardando você',rotinas:'Rotinas ativas',concluido:'Concluído recente'}[next];
+  if(label)toast('Mostrando: '+label);
 }
 function openTask(id){
   if(!DATA)return;
@@ -350,7 +362,8 @@ function render(){
   $('#routineGrid').innerHTML=DATA.rotinas.filter(r=>matches([r.titulo,r.status,r.detalhe].join(' '))).map(r=>`<article class="routine">
     <span class="badge ${/bloquead/i.test(r.status)?'aguardando':'concluido'}">${esc(r.status)}</span>
     <h3 style="margin-top:10px">${esc(r.titulo)}</h3><p>${esc(r.detalhe)}</p>
-    <div class="times"><span>Última: ${esc(r.ultima)}</span><span>Próxima: ${esc(r.proxima)}</span></div></article>`).join('');
+    <div class="times"><span>Última: ${esc(r.ultima)}</span><span>Próxima: ${esc(r.proxima)}</span></div>
+    ${r.link?`<div class="card-actions" style="margin-top:12px"><a class="btn btn-link" href="${esc(r.link)}">${esc(r.link_texto||'Abrir')}</a></div>`:''}</article>`).join('');
   const showDone=filter==='todos'||filter==='concluido';
   $('#concluidos').style.display=showDone?'':'none';
   const done=DATA.concluidos.filter(d=>matches([d.titulo,d.detalhe,d.data].join(' ')));
@@ -387,6 +400,8 @@ async function load(manual){
   }
 }
 document.addEventListener('click',e=>{
+  const statBtn=e.target.closest('[data-stat-filter]');
+  if(statBtn){goToFilter(statBtn.dataset.statFilter);return}
   const openLink=e.target.closest('[data-open-task]');
   if(openLink){e.preventDefault();openTask(openLink.dataset.openTask);return}
   const nav=e.target.closest('[data-nav]');
