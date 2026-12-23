@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T18:55:02-03:00",
+  "atualizado_em": "2026-12-23T18:56:26-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -254,7 +254,7 @@
         },
         {
           "texto": "Atualizar e conferir sites e dados ao vivo",
-          "feita": false
+          "feita": true
         },
         {
           "texto": "Publicar no Facebook e Instagram",
@@ -277,7 +277,7 @@
       "link": "https://matheusfs92.github.io/emprego-no-brasil/",
       "link_texto": "Abrir Emprego no Brasil",
       "proximo_passo": "Terminar vídeo e publicar nas redes",
-      "status": "dados e imagens prontos; vídeo e redes em andamento",
+      "status": "site 76 ao vivo; vídeo e redes em andamento",
       "titulo": "Aplicar Stone: pacote completo 76 empresas"
     },
     {
