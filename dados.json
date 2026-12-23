@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-23T18:49:46-03:00",
+  "atualizado_em": "2026-12-23T18:51:32-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-23T17:38:06-03:00",
+    "ultima_sincronizacao": "2026-12-23T18:51:32-03:00",
     "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
@@ -143,7 +143,7 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "23/12/2026 17:38"
+      "ultima": "23/12/2026 18:51"
     },
     {
       "detalhe": "75 empresas, cerca de 24.049 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
@@ -187,7 +187,7 @@
       "proxima": "24/12 09:24",
       "status": "ativa, X bloqueado",
       "titulo": "X para Facebook",
-      "ultima": "23/12/2026 09:25"
+      "ultima": "23/12/2026 18:50"
     },
     {
       "detalhe": "Script de olho em congelamento de vaga e não reposição. Nada posta sem tua aprovação.",
@@ -220,6 +220,66 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "categoria": "agora",
+      "descricao": "Tu autorizaste aplicar agora. Stone entra como empresa 76, cerca de 35 desligamentos em dezembro/2026 na área São Paulo/Osasco e região/SP; cidade exata não informada. Pacote completo: dados, imagens em 4 partes, vídeo horizontal e vertical com capas, sites, redes sociais e conferência ao vivo.",
+      "etapas": [
+        {
+          "texto": "Script vigia pegou o sinal da Stone",
+          "feita": true
+        },
+        {
+          "texto": "Muse conferiu na fonte do sindicato: cerca de 35 desligamentos",
+          "feita": true
+        },
+        {
+          "texto": "Fonte arquivada e pacote da esteira preparado",
+          "feita": true
+        },
+        {
+          "texto": "Tu autorizaste aplicar Stone agora",
+          "feita": true
+        },
+        {
+          "texto": "Aplicar dados oficiais: 76 empresas e ~24.084 vagas",
+          "feita": false
+        },
+        {
+          "texto": "Gerar imagens completas em 4 partes e resumo",
+          "feita": false
+        },
+        {
+          "texto": "Produzir vídeo horizontal, vertical e capas",
+          "feita": false
+        },
+        {
+          "texto": "Atualizar e conferir sites e dados ao vivo",
+          "feita": false
+        },
+        {
+          "texto": "Publicar no Facebook e Instagram",
+          "feita": false
+        },
+        {
+          "texto": "Publicar no X e YouTube",
+          "feita": false
+        },
+        {
+          "texto": "Entregar vertical e legenda para TikTok e Kwai",
+          "feita": false
+        },
+        {
+          "texto": "Conferir links e fechar o pacote",
+          "feita": false
+        }
+      ],
+      "id": "stone-demissoes-decisao",
+      "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+      "link_texto": "Abrir Emprego no Brasil",
+      "proximo_passo": "Atualizar dados, imagens, vídeo e sites",
+      "status": "aplicando agora",
+      "titulo": "Aplicar Stone: pacote completo 76 empresas"
+    },
     {
       "categoria": "concluido",
       "descricao": "Site profissional para ver pedidos, tarefas, porcentagens e status num lugar só, fácil no celular.",
@@ -349,38 +409,6 @@
           "url": "https://matheusfs92.github.io/emprego-no-brasil/"
         }
       ]
-    },
-    {
-      "categoria": "aguardando",
-      "descricao": "Notícia ruim conferida na fonte: Sindicato dos Bancários e Financiários de São Paulo, Osasco e Região reuniu-se em 23/12/2026 com demitidos da Stone; cerca de 35 desligamentos efetivados em dezembro, homologações em 28 e 29/12. Cidade exata dos postos não informada, só a área do sindicato. Não está nas 75 empresas (~24.049 vagas); se entrar, vira 76 empresas e ~24.084 vagas. Nada aplicado nem postado.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Script vigia pegou o sinal da Stone"
-        },
-        {
-          "feita": true,
-          "texto": "Muse conferiu na fonte do sindicato: cerca de 35 desligamentos"
-        },
-        {
-          "feita": true,
-          "texto": "Fonte arquivada e pacote da esteira preparado"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir: guardar pro próximo pacote ou aplicar agora"
-        },
-        {
-          "feita": false,
-          "texto": "Aplicar e postar só com tua autorização"
-        }
-      ],
-      "id": "stone-demissoes-decisao",
-      "link": "https://spbancarios.com.br/12/2026/demissoes-stone-sindicato-reivindica-melhorias",
-      "link_texto": "Abrir fonte do sindicato",
-      "proximo_passo": "Tu decidir: guardar Stone pro próximo pacote ou aplicar agora",
-      "status": "conferido, aguardando tua decisão",
-      "titulo": "Stone: cerca de 35 demissões conferidas"
     },
     {
       "categoria": "guardado",
