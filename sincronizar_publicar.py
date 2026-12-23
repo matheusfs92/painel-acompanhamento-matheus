@@ -274,33 +274,105 @@ def atualizar_video(dados):
     tarefa = next((t for t in dados["tarefas"] if t.get("id") == "video-educativo-2027"), None)
     if not tarefa:
         return
-    roteiro = HOME / "workspace/projecao-2027-empresas/roteiro-video-educativo-2026-12-23.md"
-    texto_roteiro = roteiro.read_text(encoding="utf-8", errors="ignore") if roteiro.exists() else ""
+
+    base_v2 = HOME / "workspace/projecao-2027-empresas/video-educativo-v2"
+    roteiro = base_v2 / "roteiro-narracao-horizontal.txt"
+    if not roteiro.exists():
+        return
+    texto_roteiro = roteiro.read_text(encoding="utf-8", errors="ignore").lower()
+
+    horizontal = base_v2 / "video-horizontal-projecao-2027.mp4"
+    horizontal_tmp = base_v2 / "video-horizontal-tmp.mp4"
+    # O horizontal bruto pode existir enquanto a versão final ainda comprime.
+    # Só conta como pronto quando o arquivo final está em tamanho entregável
+    # e não há temporário de compressão em andamento.
+    horizontal_pronto = (
+        horizontal.is_file()
+        and 0 < horizontal.stat().st_size < 100_000_000
+        and not horizontal_tmp.exists()
+    )
+    conferido = (base_v2 / "LEIA-ME.md").exists() or (
+        base_v2 / "trabalho/verificacao/conferido.txt"
+    ).exists()
+    entregue = (base_v2 / "entregue.txt").exists()
+
     sinais = [
-        roteiro.exists(),
-        "moradores de rua" in texto_roteiro.lower() and "bolsa família" in texto_roteiro.lower(),
-        existe_com_tamanho("workspace/projecao-2027-empresas/video-educativo/trabalho/paineis-h/*.png"),
-        existe_com_tamanho("workspace/projecao-2027-empresas/video-educativo/trabalho/audio-h/narracao.wav"),
-        existe_com_tamanho("workspace/projecao-2027-empresas/video-educativo/*horizontal*.mp4")
-        or existe_com_tamanho("workspace/projecao-2027-empresas/video-educativo/video-horizontal.mp4"),
-        (existe_com_tamanho("workspace/projecao-2027-empresas/video-educativo/*vertical*.mp4")
-         and existe_com_tamanho("workspace/projecao-2027-empresas/video-educativo/capa*.png")),
-        existe_com_tamanho("workspace/projecao-2027-empresas/video-educativo/trabalho/verificacao/*.jpg"),
-        (HOME / "workspace/projecao-2027-empresas/video-educativo/entregue.txt").exists(),
+        "abre empresa também" in texto_roteiro,
+        "quatro milhões" in texto_roteiro and "rotatividade" in texto_roteiro,
+        "cnpj aberto não é vaga criada" in texto_roteiro,
+        existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/trabalho/paineis-h/*.png")
+        and existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/trabalho/paineis-v/*.png"),
+        existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/trabalho/audio-h/narracao.wav")
+        and existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/trabalho/audio-v/narracao.wav")
+        and existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/trabalho/personagem-h.mp4")
+        and existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/trabalho/personagem-v.mp4"),
+        horizontal_pronto,
+        existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/video-vertical-projecao-2027.mp4")
+        and existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/capa-horizontal-projecao-2027.jpg")
+        and existe_com_tamanho(
+            "workspace/projecao-2027-empresas/video-educativo-v2/capa-vertical-projecao-2027.jpg"),
+        conferido,
+        entregue,
     ]
-    for etapa, sinal in zip(tarefa["etapas"], sinais):
-        # Nunca desfaz etapa já conferida se um arquivo de trabalho for movido.
-        etapa["feita"] = bool(etapa.get("feita") or sinal)
-    if all(e["feita"] for e in tarefa["etapas"]):
+    if conferido:
+        sinais[:8] = [True] * 8
+    if entregue:
+        sinais = [True] * len(sinais)
+
+    tarefa.update({
+        "titulo": "Refazer vídeo educativo 2027: empresas abrindo e fechando",
+        "descricao": (
+            "Versão nova do vídeo de emprego e economia respondendo à objeção "
+            "“umas fecham, outras abrem”: abertura e fechamento de empresas, "
+            "MEI sem funcionário, saldo e rotatividade do Caged e explicação "
+            "simples para leigos, mantendo moradores de rua e Bolsa Família. "
+            "Publicação só depois de tu ver e aprovar."
+        ),
+        "etapas": [
+            {"texto": "Incluir a objeção “empresas também abrem”", "feita": sinais[0]},
+            {"texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade",
+             "feita": sinais[1]},
+            {"texto": "Explicar para leigos: CNPJ aberto não é vaga criada",
+             "feita": sinais[2]},
+            {"texto": "Refazer telas grandes e legíveis", "feita": sinais[3]},
+            {"texto": "Regravar narração com apresentador animado", "feita": sinais[4]},
+            {"texto": "Montar e comprimir o vídeo horizontal novo", "feita": sinais[5]},
+            {"texto": "Montar vertical novo e capas obrigatórias", "feita": sinais[6]},
+            {"texto": "Conferir quadros e telas no tamanho de celular", "feita": sinais[7]},
+            {"texto": "Entregar para tu ver antes de publicar", "feita": sinais[8]},
+        ],
+    })
+
+    if all(sinais):
         tarefa["categoria"] = "aguardando"
-        tarefa["status"] = "pronto para tu ver e aprovar"
-        tarefa["proximo_passo"] = "Tu ver o vídeo e decidir a publicação"
-    elif sinais[4]:
-        tarefa["status"] = "horizontal pronto, montando vertical e capa"
-        tarefa["proximo_passo"] = "Terminar vertical, capa e conferência"
-    elif sinais[2] or sinais[3]:
-        tarefa["status"] = "gravando agora"
-        tarefa["proximo_passo"] = "Terminar a gravação e te mostrar o vídeo"
+        tarefa["status"] = "versão nova pronta para tu ver e aprovar"
+        tarefa["proximo_passo"] = "Tu ver o vídeo refeito e decidir a publicação"
+    elif sinais[7]:
+        tarefa["categoria"] = "agora"
+        tarefa["status"] = "versão nova conferida, entregando para tu ver"
+        tarefa["proximo_passo"] = "Entregar horizontal, vertical e capas"
+    elif sinais[5] and sinais[6]:
+        tarefa["categoria"] = "agora"
+        tarefa["status"] = "refazendo: horizontal e vertical prontos, conferindo telas"
+        tarefa["proximo_passo"] = "Conferir quadros no celular e entregar para tu ver"
+    elif sinais[3] or sinais[4] or sinais[6]:
+        tarefa["categoria"] = "agora"
+        tarefa["status"] = "refazendo o vídeo agora"
+        tarefa["proximo_passo"] = (
+            "Terminar e comprimir o horizontal, conferir as telas e entregar"
+        )
+    else:
+        tarefa["categoria"] = "agora"
+        tarefa["status"] = "refazendo roteiro com a objeção das empresas que abrem"
+        tarefa["proximo_passo"] = "Fechar dados e explicação simples para leigos"
 
 
 def registrar_concluidos(dados, estado):
