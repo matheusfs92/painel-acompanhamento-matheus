@@ -18,7 +18,21 @@ python3 atualizar.py --id felipe-lupion-print --etapa 4 --feita
 python3 atualizar.py --id felipe-lupion-print --status "publicando" --categoria agora --proximo "Conferir no Facebook"
 ```
 
-Depois de atualizar o `dados.json`, publicar `index.html` e `dados.json` no GitHub e conferir o site ao vivo com link novo `?v=`.
+Por padrão, `atualizar.py` já sincroniza as fontes, publica no GitHub e confere
+o site ao vivo. Use `--sem-publicar` só para teste local.
+
+## Automação (23/12/2026, pedido do Matheus: “tem que ser automático”)
+
+- Um vigia confere as fontes a cada **5 minutos**, sem gastar uma conversa nova
+  quando nada muda.
+- Fontes: registros das rotinas, dados do Emprego no Brasil, API dos Encartes,
+  arquivos reais do vídeo em produção e tarefas/etapas do `dados.json`.
+- Mudou alguma fonte: `sincronizar_publicar.py` atualiza tarefas/rotinas,
+  publica só os arquivos diferentes no GitHub e confere o Pages ao vivo por MD5.
+- Nada mudou: nenhum commit novo.
+- A página aberta no celular busca `dados.json` novo a cada 30 segundos.
+- Aprovação do Matheus continua humana. Senha, conta, e-mail, valor pessoal e
+  documento privado são barrados antes de publicar.
 
 ## Regra honesta
 
