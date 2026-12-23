@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T19:29:34-03:00",
+  "atualizado_em": "2026-12-23T19:29:53-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -258,7 +258,7 @@
         },
         {
           "texto": "Publicar no Facebook e Instagram",
-          "feita": false
+          "feita": true
         },
         {
           "texto": "Publicar no X e YouTube",
