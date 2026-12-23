@@ -406,6 +406,48 @@ def atualizar_video(dados):
         for texto, feita in zip(textos_etapas, sinais)
     ]
 
+    # Botões clicáveis das publicações. O link vem do estado ou do registro
+    # em Markdown; rede sem link confirmado não ganha botão nem é dada como
+    # publicada só porque a tentativa começou.
+    links_brutos = publicacao.get("links") or {}
+    padroes_links = {
+        "youtube": r"https?://(?:www\.)?(?:youtube\.com/(?:watch\?v=|shorts/)|youtu\.be/)[A-Za-z0-9_-]+",
+        "facebook": r"https?://(?:www\.)?facebook\.com/(?:reel|[^/\s]+/(?:posts|videos))/[^\s)]+",
+        "instagram": r"https?://(?:www\.)?instagram\.com/(?:p|reel)/[A-Za-z0-9_-]+/?",
+        "x": r"https?://(?:www\.)?(?:x|twitter)\.com/matheusfs1992/status/\d+",
+    }
+    rotulos_links = {
+        "youtube": "Abrir YouTube",
+        "facebook": "Abrir Facebook",
+        "instagram": "Abrir Instagram",
+        "x": "Abrir X",
+    }
+    links_publicacao = []
+    for chave in ("youtube", "facebook", "instagram", "x"):
+        url = links_brutos.get(chave)
+        if not (isinstance(url, str) and re.fullmatch(padroes_links[chave], url, re.I)):
+            achado = re.search(padroes_links[chave], evidencia_links, re.I)
+            url = achado.group(0) if achado else None
+        if url:
+            links_publicacao.append({"texto": rotulos_links[chave], "url": url})
+    links_publicacao.append({
+        "texto": "Abrir site de emprego",
+        "url": "https://matheusfs92.github.io/emprego-no-brasil/",
+    })
+
+    nomes_redes = ["YouTube", "Facebook", "Instagram", "X"]
+    publicadas = [nome for nome, feita in zip(nomes_redes, sinais[10:14]) if feita]
+    pendentes_redes = [nome for nome, feita in zip(nomes_redes, sinais[10:14]) if not feita]
+    if publicadas and pendentes_redes:
+        resumo_publicacao = (
+            " Já publicado: " + ", ".join(publicadas) +
+            ". Ainda falta: " + ", ".join(pendentes_redes) + "."
+        )
+    elif publicadas:
+        resumo_publicacao = " Já publicado: " + ", ".join(publicadas) + "."
+    else:
+        resumo_publicacao = ""
+
     tarefa.update({
         "titulo": (
             "Publicar vídeo educativo 2027 em todas as redes"
@@ -417,7 +459,8 @@ def atualizar_video(dados):
             "inclusive YouTube, com texto chamativo e o link do site de emprego. "
             "O vídeo responde à objeção “umas fecham, outras abrem”: CNPJ aberto "
             "não é vaga criada, saldo do Caged encolhendo e explicação simples "
-            "para leigos, mantendo moradores de rua e Bolsa Família."
+            "para leigos, mantendo moradores de rua e Bolsa Família." +
+            resumo_publicacao
             if autorizada else
             "Versão nova do vídeo de emprego e economia respondendo à objeção "
             "“umas fecham, outras abrem”: abertura e fechamento de empresas, "
@@ -431,6 +474,7 @@ def atualizar_video(dados):
         ],
         "link": "https://matheusfs92.github.io/emprego-no-brasil/",
         "link_texto": "Abrir site de emprego",
+        "links": links_publicacao,
     })
 
     if all(sinais):
@@ -444,7 +488,14 @@ def atualizar_video(dados):
             if not feita
         ]
         tarefa["categoria"] = "agora"
-        tarefa["status"] = "publicando nas redes sociais agora"
+        if publicadas and pendentes:
+            tarefa["status"] = (
+                ", ".join(publicadas) + " publicados; falta " + ", ".join(pendentes)
+            )
+        elif publicadas:
+            tarefa["status"] = "publicado nas redes; conferindo os links"
+        else:
+            tarefa["status"] = "publicando nas redes sociais agora"
         proximos = []
         if pendentes:
             proximos.append("publicar no " + ", ".join(pendentes))
