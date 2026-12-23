@@ -81,6 +81,9 @@ html[data-theme="dark"] .alert-box{background:#2a1a08;border-color:#7c4a12;color
 .result-count{color:var(--muted);font-weight:800;font-size:.9rem;padding:8px 2px 0}
 section[id],.card{scroll-margin-top:175px}.card:target,.card.highlight{outline:4px solid rgba(2,132,199,.45);outline-offset:2px}
 .card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.task-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.task-links a{flex:1 1 42%;min-height:46px;padding:10px 12px;border-radius:12px;background:#0c2a4a;color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;font-weight:950;text-align:center}
+.now-card .task-links a{background:#fff;color:#0c2a4a}
 .btn{flex:1 1 140px;border:0;border-radius:13px;min-height:50px;padding:11px 14px;font-weight:950;cursor:pointer;font-size:1rem}
 .btn-approve{background:#16a34a;color:#fff}.btn-wait{background:var(--surface2);color:var(--text);border:1px solid var(--line)}
 .btn-link{background:#0c2a4a;color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -213,7 +216,12 @@ const pct=t=>{const total=t.etapas.length||1,done=t.etapas.filter(e=>e.feita).le
 const catLabel={agora:'Fazendo agora',aguardando:'Aguardando você',guardado:'Guardado',concluido:'Concluído'};
 const barClass={agora:'',aguardando:'amber',guardado:'violet',concluido:'green'};
 function matches(text){if(!query)return true;const hay=norm(text);return norm(query).split(/\s+/).filter(Boolean).every(w=>hay.includes(w))}
-function taskText(t){return [t.titulo,t.descricao,t.status,t.proximo_passo,t.categoria,(t.etapas||[]).map(e=>e.texto).join(' ')].join(' ')}
+function taskText(t){return [t.titulo,t.descricao,t.status,t.proximo_passo,t.categoria,(t.etapas||[]).map(e=>e.texto).join(' '),(t.links||[]).map(l=>[l.texto,l.url].join(' ')).join(' ')].join(' ')}
+function taskLinks(t){
+  const links=Array.isArray(t.links)?t.links.filter(l=>l&&l.url):[];
+  if(!links.length)return '';
+  return `<div class="task-links">${links.map(l=>`<a href="${esc(l.url)}">${esc(l.texto||'Abrir link')}</a>`).join('')}</div>`;
+}
 function isStuck(t){return t.categoria==='aguardando'||/bloquead|aguardando|esperando/i.test(t.status||'')}
 function toast(msg){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';document.body.appendChild(el)}el.textContent=msg;el.style.display='block';clearTimeout(el._t);el._t=setTimeout(()=>el.style.display='none',4200)}
 async function copyText(text){
@@ -307,6 +315,7 @@ function renderNow(){
     <div class="bar" style="margin-top:14px" role="progressbar" aria-valuenow="${p.value}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p.value}%"></i></div>
     <div class="meta" style="color:#d7ecfa;margin-top:6px"><span>${p.done} de ${p.total} etapas feitas</span><span>${catLabel[t.categoria]||esc(t.categoria)}</span></div>
     <div class="now-next"><b>Próximo passo</b>${esc(t.proximo_passo)}</div>
+    ${taskLinks(t)}
     <div class="now-actions">
       <button class="btn btn-link" type="button" data-action="open-task" data-id="${esc(t.id)}">Abrir esta tarefa</button>
       <button class="btn btn-wait" type="button" data-action="copy-link" data-id="${esc(t.id)}">Copiar link direto</button>
@@ -349,9 +358,10 @@ function render(){
     <div class="next"><b>Próximo passo</b>${esc(t.proximo_passo)}</div>
     <details data-steps="${esc(t.id)}" ${openSteps.has(t.id)?'open':''}><summary>Ver etapas</summary><ul class="steps">${t.etapas.map(e=>`<li class="${e.feita?'done':''}"><span class="check">${e.feita?'✓':'·'}</span><span>${esc(e.texto)}</span></li>`).join('')}</ul></details>
     ${approveButtons(t)}
-    <div class="card-actions">
+    ${taskLinks(t)}
+    <div class="card-actions" style="margin-top:12px">
       <button class="btn btn-wait" type="button" data-action="copy-link" data-id="${esc(t.id)}">Copiar link desta tarefa</button>
-      ${t.link?`<a class="btn btn-link" href="${esc(t.link)}">${esc(t.link_texto||'Abrir')}</a>`:''}
+      ${t.link&&!(Array.isArray(t.links)&&t.links.length)?`<a class="btn btn-link" href="${esc(t.link)}">${esc(t.link_texto||'Abrir')}</a>`:''}
     </div>
   </article>`}).join('');
   $('#emptyTasks').style.display=tasks.length?'none':'block';
@@ -389,7 +399,7 @@ async function load(manual){
     if(!r.ok)throw new Error(r.status);
     const fresh=await r.json();
     lastCheck=Date.now();nextCheck=lastCheck+30000;
-    const key=fresh.atualizado_em+'|'+JSON.stringify(fresh.tarefas.map(t=>[t.id,t.status,t.etapas.map(e=>e.feita?1:0).join('')]));
+    const key=fresh.atualizado_em+'|'+JSON.stringify(fresh.tarefas.map(t=>[t.id,t.status,t.descricao,t.proximo_passo,t.links||[],t.etapas.map(e=>e.feita?1:0).join('')]));
     if(key!==lastKey){lastKey=key;DATA=fresh;render();if(manual)toast('Painel atualizado.')}
     else if(manual)toast('Já está atualizado. Nada mudou.');
     refreshLabel();
