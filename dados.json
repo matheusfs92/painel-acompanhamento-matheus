@@ -1,62 +1,68 @@
 {
-  "atualizado_em": "2026-12-23T15:36:34-03:00",
+  "atualizado_em": "2026-12-23T15:42:53-03:00",
+  "automacao": {
+    "ativa": true,
+    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos.",
+    "intervalo_conferencia_minutos": 5,
+    "ultima_sincronizacao": "2026-12-23T15:36:34-03:00"
+  },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
     {
       "data": "23/12/2026",
-      "titulo": "Projeção 2027 publicada nas 3 redes",
-      "detalhe": "Slide e texto com dados publicados no Facebook, Instagram e X e conferidos."
+      "detalhe": "Slide e texto com dados publicados no Facebook, Instagram e X e conferidos.",
+      "titulo": "Projeção 2027 publicada nas 3 redes"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Botões do painel corrigidos",
-      "detalhe": "Abrir esta tarefa agora limpa busca/filtro, abre as etapas e rola até o cartão mesmo tocando de novo. Copiar link confirma no botão e, se o celular bloquear, abre quadro para copiar na mão. Menu de baixo também destrava seção escondida pelo filtro."
+      "detalhe": "Abrir esta tarefa agora limpa busca/filtro, abre as etapas e rola até o cartão mesmo tocando de novo. Copiar link confirma no botão e, se o celular bloquear, abre quadro para copiar na mão. Menu de baixo também destrava seção escondida pelo filtro.",
+      "titulo": "Botões do painel corrigidos"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Painel melhorado: as 8 melhorias",
-      "detalhe": "Tarefa atual no topo, porcentagem maior, botão aprovar, histórico por dia, aviso de travado, busca fácil, link direto por tarefa e atualização sozinha a cada 30 segundos."
+      "detalhe": "Tarefa atual no topo, porcentagem maior, botão aprovar, histórico por dia, aviso de travado, busca fácil, link direto por tarefa e atualização sozinha a cada 30 segundos.",
+      "titulo": "Painel melhorado: as 8 melhorias"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Plugins 3, 4 e 5 adaptados e testados",
-      "detalhe": "Gerenciador de skills, aprendizado ativo e vídeo instalados em versão segura. Catálogo 6 não instalado em massa."
+      "detalhe": "Gerenciador de skills, aprendizado ativo e vídeo instalados em versão segura. Catálogo 6 não instalado em massa.",
+      "titulo": "Plugins 3, 4 e 5 adaptados e testados"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Agent Reach adaptado sem cookie",
-      "detalhe": "Original não instalado. Só leitura pública, sem usar tuas contas."
+      "detalhe": "Original não instalado. Só leitura pública, sem usar tuas contas.",
+      "titulo": "Agent Reach adaptado sem cookie"
     },
     {
       "data": "23/12/2026",
-      "titulo": "muse-xkit em uso para ler o X",
-      "detalhe": "Auditado e testado sem login. Outras ferramentas ficam só de olho, sem instalar."
+      "detalhe": "Auditado e testado sem login. Outras ferramentas ficam só de olho, sem instalar.",
+      "titulo": "muse-xkit em uso para ler o X"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Notas de mercado no site de encartes",
-      "detalhe": "Visíveis em Minhas notas, sem importar arquivo. Tu disse que ficou bom."
+      "detalhe": "Visíveis em Minhas notas, sem importar arquivo. Tu disse que ficou bom.",
+      "titulo": "Notas de mercado no site de encartes"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Contas atualizadas",
-      "detalhe": "Compras dentro do cartão e sobra recalculada. Valores fora do painel público."
+      "detalhe": "Compras dentro do cartão e sobra recalculada. Valores fora do painel público.",
+      "titulo": "Contas atualizadas"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Angel Services em monitoramento",
-      "detalhe": "Sinal registrado sem somar nas 75 empresas nem nas vagas."
+      "detalhe": "Sinal registrado sem somar nas 75 empresas nem nas vagas.",
+      "titulo": "Angel Services em monitoramento"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Varredura e encartes de hoje conferidos",
-      "detalhe": "Nenhuma empresa nova confirmada. Ofertas de hoje avisadas com link direto."
+      "detalhe": "Nenhuma empresa nova confirmada. Ofertas de hoje avisadas com link direto.",
+      "titulo": "Varredura e encartes de hoje conferidos"
     },
     {
       "data": "23/12/2026",
-      "titulo": "Painel de acompanhamento criado",
-      "detalhe": "Pedidos, tarefas, porcentagens por etapa, rotinas e concluídos num site só, fácil no celular."
+      "detalhe": "Pedidos, tarefas, porcentagens por etapa, rotinas e concluídos num site só, fácil no celular.",
+      "titulo": "Painel de acompanhamento criado"
     },
     {
       "data": "22/12/2026",
@@ -133,11 +139,11 @@
   ],
   "rotinas": [
     {
-      "titulo": "Painel automático",
-      "status": "ativa, a cada 5 minutos",
       "detalhe": "Vigia tarefas, rotinas e arquivos. Mudou alguma fonte, ele atualiza este painel, publica e confere ao vivo sem edição manual.",
-      "ultima": "23/12/2026 15:36",
-      "proxima": "em até 5 minutos"
+      "proxima": "em até 5 minutos",
+      "status": "ativa, a cada 5 minutos",
+      "titulo": "Painel automático",
+      "ultima": "23/12/2026 15:36"
     },
     {
       "detalhe": "75 empresas, cerca de 24.049 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
@@ -148,12 +154,12 @@
     },
     {
       "detalhe": "Coletor automático às 23:30, 04:30 e 09:00; Muse confere fontes e site todo dia por volta das 10:11 e completa o que o script não pega. Hoje no site: 63 encartes, 67 cópias guardadas e 244 preços. Encarte vencido nunca é apagado.",
+      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
+      "link_texto": "Abrir encartes de hoje",
       "proxima": "coletor 23/12 23:30; conferência 24/12 10:11",
       "status": "ativa, todo dia",
       "titulo": "Encartes de supermercado — verificação diária",
-      "ultima": "23/12/2026 10:31",
-      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
-      "link_texto": "Abrir encartes de hoje"
+      "ultima": "23/12/2026 10:31"
     },
     {
       "detalhe": "Assinaturas, armazenamento e avisos de conta. Só leitura.",
@@ -248,116 +254,138 @@
     },
     {
       "categoria": "agora",
-      "id": "video-educativo-2027",
-      "titulo": "Refazer vídeo educativo 2027: empresas abrindo e fechando",
       "descricao": "Versão nova do vídeo de emprego e economia respondendo à objeção “umas fecham, outras abrem”: abertura e fechamento de empresas, MEI sem funcionário, saldo e rotatividade do Caged e explicação simples para leigos, mantendo moradores de rua e Bolsa Família. Publicação só depois de tu ver e aprovar.",
       "etapas": [
         {
-          "texto": "Incluir a objeção “empresas também abrem”",
-          "feita": true
+          "feita": true,
+          "texto": "Incluir a objeção “empresas também abrem”"
         },
         {
-          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade",
-          "feita": true
+          "feita": true,
+          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade"
         },
         {
-          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada",
-          "feita": true
+          "feita": true,
+          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada"
         },
         {
-          "texto": "Refazer telas grandes e legíveis",
-          "feita": true
+          "feita": true,
+          "texto": "Refazer telas grandes e legíveis"
         },
         {
-          "texto": "Regravar narração com apresentador animado",
-          "feita": true
+          "feita": true,
+          "texto": "Regravar narração com apresentador animado"
         },
         {
-          "texto": "Montar e comprimir o vídeo horizontal novo",
-          "feita": true
+          "feita": true,
+          "texto": "Montar e comprimir o vídeo horizontal novo"
         },
         {
-          "texto": "Montar vertical novo e capas obrigatórias",
-          "feita": true
+          "feita": true,
+          "texto": "Montar vertical novo e capas obrigatórias"
         },
         {
-          "texto": "Conferir quadros e telas no tamanho de celular",
-          "feita": true
+          "feita": true,
+          "texto": "Conferir quadros e telas no tamanho de celular"
         },
         {
-          "texto": "Entregar para tu ver antes de publicar",
-          "feita": false
+          "feita": false,
+          "texto": "Entregar para tu ver antes de publicar"
         }
       ],
+      "id": "video-educativo-2027",
       "link": "",
       "link_texto": "",
       "proximo_passo": "Entregar horizontal, vertical e capas",
-      "status": "versão nova conferida, entregando para tu ver"
+      "status": "versão nova conferida, entregando para tu ver",
+      "titulo": "Refazer vídeo educativo 2027: empresas abrindo e fechando"
     },
     {
-      "id": "painel-automatico",
+      "categoria": "aguardando",
+      "descricao": "Post do X com relato anônimo de layoffs, cortes e congelamento de benefícios na GFT em 2027. Verificado: sem confirmação oficial, sem número de vagas; dados oficiais da GFT mostram receita e quadro crescendo em 2026. Não entra nas 75 empresas.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Ler o post do X pelo muse-xkit"
+        },
+        {
+          "feita": true,
+          "texto": "Conferir em fonte oficial da GFT e vagas abertas"
+        },
+        {
+          "feita": false,
+          "texto": "Matheus decide: monitoramento ou descartar"
+        }
+      ],
+      "id": "gft-2027-verificacao",
+      "link": "https://x.com/FelipeTechPM/status/2135518249152627139",
+      "link_texto": "Abrir post no X",
+      "proximo_passo": "Decidir se GFT fica em monitoramento",
+      "status": "verificado, aguardando decisão",
+      "titulo": "Verificar post da GFT 2027 (layoffs)"
+    },
+    {
       "categoria": "agora",
-      "titulo": "Painel atualizando sozinho",
       "descricao": "Tarefas e rotinas entram aqui sem tu precisar pedir atualização manual. O vigia confere as fontes a cada 5 minutos e publica só quando algo muda.",
       "etapas": [
         {
-          "texto": "Ligar tarefas e rotinas às fontes reais",
-          "feita": true
+          "feita": true,
+          "texto": "Ligar tarefas e rotinas às fontes reais"
         },
         {
-          "texto": "Criar vigia automático de 5 em 5 minutos",
-          "feita": true
+          "feita": true,
+          "texto": "Criar vigia automático de 5 em 5 minutos"
         },
         {
-          "texto": "Publicar só quando mudar e conferir ao vivo",
-          "feita": true
+          "feita": true,
+          "texto": "Publicar só quando mudar e conferir ao vivo"
         },
         {
-          "texto": "Manter aprovações e dados privados fora da automação",
-          "feita": true
+          "feita": true,
+          "texto": "Manter aprovações e dados privados fora da automação"
         }
       ],
+      "id": "painel-automatico",
       "link": "https://matheusfs92.github.io/painel-acompanhamento-matheus/",
       "link_texto": "Abrir painel",
       "proximo_passo": "Só acompanhar: mudou a fonte, o painel muda junto",
-      "status": "automático, conferindo a cada 5 minutos"
+      "status": "automático, conferindo a cada 5 minutos",
+      "titulo": "Painel atualizando sozinho"
     },
     {
-      "id": "encartes-mercado-monitoramento",
       "categoria": "agora",
-      "titulo": "Encartes de supermercado em monitoramento",
       "descricao": "Mercados e lojas de São Leopoldo vigiados todo dia: coletor automático às 23:30, 04:30 e 09:00 e conferência da Muse por volta das 10:11, completando o que o script não pega. Hoje: 63 encartes, 67 cópias guardadas e 244 preços no site. Encarte vencido nunca é apagado.",
       "etapas": [
         {
-          "texto": "Coletor automático rodou hoje às 06:00",
-          "feita": true
+          "feita": true,
+          "texto": "Coletor automático rodou hoje às 06:00"
         },
         {
-          "texto": "Muse conferiu fontes e completou 6 encartes que o script não pegou",
-          "feita": true
+          "feita": true,
+          "texto": "Muse conferiu fontes e completou 6 encartes que o script não pegou"
         },
         {
-          "texto": "Site de encartes atualizado e conferido ao vivo hoje",
-          "feita": true
+          "feita": true,
+          "texto": "Site de encartes atualizado e conferido ao vivo hoje"
         },
         {
-          "texto": "Próxima coleta automática hoje às 23:30",
-          "feita": false
+          "feita": false,
+          "texto": "Próxima coleta automática hoje às 23:30"
         },
         {
-          "texto": "Próxima conferência da Muse amanhã por volta das 10:11",
-          "feita": false
+          "feita": false,
+          "texto": "Próxima conferência da Muse amanhã por volta das 10:11"
         }
       ],
+      "id": "encartes-mercado-monitoramento",
       "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
       "link_texto": "Abrir encartes de hoje",
       "proximo_passo": "Coletor hoje 23:30; conferência 24/12 10:11",
-      "status": "monitorando todo dia"
+      "status": "monitorando todo dia",
+      "titulo": "Encartes de supermercado em monitoramento"
     },
     {
       "categoria": "agora",
-      "id": "angel-services-monitoramento",
-      "titulo": "Angel Services (Pinhão/PR) em monitoramento",
       "descricao": "Relatos locais de 15 demissões alegadas de terceirizados da limpeza urbana após mobilização pelo 13º atrasado. Sem confirmação primária ainda: não entra nas 75 nem soma vagas.",
       "etapas": [
         {
@@ -377,15 +405,15 @@
           "texto": "Tu decidir se entra na lista"
         }
       ],
+      "id": "angel-services-monitoramento",
       "link": "",
       "link_texto": "",
       "proximo_passo": "Vigia acompanha confirmação",
-      "status": "monitorando agora"
+      "status": "monitorando agora",
+      "titulo": "Angel Services (Pinhão/PR) em monitoramento"
     },
     {
       "categoria": "agora",
-      "id": "muse-xkit-x",
-      "titulo": "muse-xkit auditado, testado e em uso no X",
       "descricao": "Leitura somente de link público do X, sem login. Testado nos posts da Varos e do Liam e já usado para olhar teu perfil. Não resolve repost simples nem curtidas; fato importante segue conferido na fonte.",
       "etapas": [
         {
@@ -413,15 +441,15 @@
           "texto": "Ficar de olho nas outras ferramentas, sem instalar sem tua aprovação"
         }
       ],
+      "id": "muse-xkit-x",
       "link": "",
       "link_texto": "",
       "proximo_passo": "Usar no X e avisar se outra ferramenta valer a pena",
-      "status": "em uso, de olho nas outras ferramentas"
+      "status": "em uso, de olho nas outras ferramentas",
+      "titulo": "muse-xkit auditado, testado e em uso no X"
     },
     {
       "categoria": "aguardando",
-      "id": "contas-atualizadas-2312",
-      "titulo": "Planilha de contas atualizada",
       "descricao": "Compras de mercado dentro do cartão de crédito, linhas separadas removidas e sobra recalculada. Valores pessoais ficam fora deste painel público; envio final ao Drive aguarda liberar espaço.",
       "etapas": [
         {
@@ -441,15 +469,15 @@
           "texto": "Enviar versão final ao Drive quando liberar espaço"
         }
       ],
+      "id": "contas-atualizadas-2312",
       "link": "",
       "link_texto": "",
       "proximo_passo": "Liberar espaço no Drive para enviar a versão final",
-      "status": "atualizada, Drive aguardando espaço"
+      "status": "atualizada, Drive aguardando espaço",
+      "titulo": "Planilha de contas atualizada"
     },
     {
       "categoria": "concluido",
-      "id": "notas-mercado-site",
-      "titulo": "Notas de mercado visíveis no site de encartes",
       "descricao": "As duas notas de hoje aparecem em Minhas notas, sem precisar importar arquivo. Itens que a foto não mostrou não foram inventados.",
       "etapas": [
         {
@@ -469,10 +497,12 @@
           "texto": "Tu confirmar que ficou bom"
         }
       ],
+      "id": "notas-mercado-site",
       "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223compras22983#notas",
       "link_texto": "Abrir Minhas notas",
       "proximo_passo": "Completar itens se mandar a parte de cima da primeira nota",
-      "status": "concluído"
+      "status": "concluído",
+      "titulo": "Notas de mercado visíveis no site de encartes"
     },
     {
       "categoria": "aguardando",
@@ -711,11 +741,5 @@
       "titulo": "Casos em monitoramento no emprego"
     }
   ],
-  "titulo": "Painel do Matheus",
-  "automacao": {
-    "ativa": true,
-    "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-23T15:36:34-03:00",
-    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
-  }
+  "titulo": "Painel do Matheus"
 }
