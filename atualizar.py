@@ -8,6 +8,8 @@ Exemplos:
 """
 import argparse
 import json
+import subprocess
+import sys
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -40,6 +42,8 @@ def main():
     p.add_argument("--status", help="novo status visível")
     p.add_argument("--categoria", choices=["agora", "aguardando", "guardado", "concluido"])
     p.add_argument("--proximo", help="novo próximo passo")
+    p.add_argument("--sem-publicar", action="store_true",
+                   help="só grava local; por padrão sincroniza, publica e confere ao vivo")
     args = p.parse_args()
 
     dados = carregar()
@@ -70,6 +74,9 @@ def main():
     salvar(dados)
     valor, feitas, total = porcentagem(tarefa)
     print(f"{tarefa['titulo']}: {valor}% ({feitas}/{total}) [{tarefa['status']}]")
+    if not args.sem_publicar:
+        sincronizador = Path(__file__).with_name("sincronizar_publicar.py")
+        subprocess.run([sys.executable, str(sincronizador), "--verificar"], check=True)
 
 
 if __name__ == "__main__":
