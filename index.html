@@ -178,6 +178,7 @@ function render(){
     ${t.link?`<a class="open-link" href="${esc(t.link)}">${esc(t.link_texto||'Abrir')}</a>`:''}
   </article>`}).join('');
   $('#emptyTasks').style.display=tasks.length?'none':'block';
+  $('#emptyTasks').textContent=query?'Nada encontrado com essa busca.':'Nenhuma tarefa neste filtro agora. Toca em Todos para ver tudo.';
   const showRoutines=filter==='todos'||filter==='rotinas';
   $('#rotinas').style.display=showRoutines?'':'none';
   $('#routineGrid').innerHTML=DATA.rotinas.filter(r=>matches([r.titulo,r.status,r.detalhe].join(' '))).map(r=>`<article class="routine">
