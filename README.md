@@ -25,3 +25,21 @@ Depois de atualizar o `dados.json`, publicar `index.html` e `dados.json` no GitH
 - Etapa só marca feita quando foi feita de verdade.
 - Tarefa esperando aprovação do Matheus fica em "aguardando", com a porcentagem parada.
 - Rotina bloqueada aparece como bloqueada, nunca como verificada.
+
+## Melhorias de 23/12/2026 (pedido: todas as 8)
+
+1. Tarefa atual no topo, com porcentagem gigante e próximo passo.
+2. Porcentagem maior nos cartões.
+3. Botão **Aprovar / Esperar** nas tarefas aguardando: copia a frase pronta
+   ("Aprovo: ...") para colar no chat. O painel é página pública estática,
+   então a aprovação só vale quando a frase chega no chat — o botão avisa isso.
+4. Histórico de concluídos agrupado por dia, com contagem de entregas.
+5. Aviso "Precisa de ti / travado": tarefas aguardando, rotinas bloqueadas
+   e dados sem atualização há mais de 24 horas.
+6. Busca fácil: sem acento, várias palavras, botões rápidos, limpar e
+   contagem de resultados. Busca também dentro das etapas.
+7. Link direto por tarefa: `#tarefa-<id>`, com botão copiar e destaque ao abrir.
+8. Atualiza sozinho de verdade: confere `dados.json` a cada 30 segundos,
+   ao voltar para a aba, ao focar a janela e ao recuperar internet.
+   Mostra hora da conferência e contagem para a próxima; só redesenha se
+   algo mudou, preservando busca, filtro e etapas abertas.
