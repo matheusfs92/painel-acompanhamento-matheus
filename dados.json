@@ -1,8 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T14:04:10-03:00",
+  "atualizado_em": "2026-12-23T14:10:00-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
+    {
+      "data": "23/12/2026",
+      "titulo": "Botões do painel corrigidos",
+      "detalhe": "Abrir esta tarefa agora limpa busca/filtro, abre as etapas e rola até o cartão mesmo tocando de novo. Copiar link confirma no botão e, se o celular bloquear, abre quadro para copiar na mão. Menu de baixo também destrava seção escondida pelo filtro."
+    },
     {
       "data": "23/12/2026",
       "titulo": "Painel melhorado: as 8 melhorias",
