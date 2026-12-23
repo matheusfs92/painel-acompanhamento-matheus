@@ -151,7 +151,9 @@
       "proxima": "coletor 23/12 23:30; conferência 24/12 10:11",
       "status": "ativa, todo dia",
       "titulo": "Encartes de supermercado — verificação diária",
-      "ultima": "23/12/2026 10:31"
+      "ultima": "23/12/2026 10:31",
+      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
+      "link_texto": "Abrir encartes de hoje"
     },
     {
       "detalhe": "Assinaturas, armazenamento e avisos de conta. Só leitura.",
@@ -315,6 +317,38 @@
       "link_texto": "Abrir painel",
       "proximo_passo": "Só acompanhar: mudou a fonte, o painel muda junto",
       "status": "automático, conferindo a cada 5 minutos"
+    },
+    {
+      "id": "encartes-mercado-monitoramento",
+      "categoria": "agora",
+      "titulo": "Encartes de supermercado em monitoramento",
+      "descricao": "Mercados e lojas de São Leopoldo vigiados todo dia: coletor automático às 23:30, 04:30 e 09:00 e conferência da Muse por volta das 10:11, completando o que o script não pega. Hoje: 63 encartes, 67 cópias guardadas e 244 preços no site. Encarte vencido nunca é apagado.",
+      "etapas": [
+        {
+          "texto": "Coletor automático rodou hoje às 06:00",
+          "feita": true
+        },
+        {
+          "texto": "Muse conferiu fontes e completou 6 encartes que o script não pegou",
+          "feita": true
+        },
+        {
+          "texto": "Site de encartes atualizado e conferido ao vivo hoje",
+          "feita": true
+        },
+        {
+          "texto": "Próxima coleta automática hoje às 23:30",
+          "feita": false
+        },
+        {
+          "texto": "Próxima conferência da Muse amanhã por volta das 10:11",
+          "feita": false
+        }
+      ],
+      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
+      "link_texto": "Abrir encartes de hoje",
+      "proximo_passo": "Coletor hoje 23:30; conferência 24/12 10:11",
+      "status": "monitorando todo dia"
     },
     {
       "categoria": "agora",
