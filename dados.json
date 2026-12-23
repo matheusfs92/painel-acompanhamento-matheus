@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T15:42:53-03:00",
+  "atualizado_em": "2026-12-23T15:44:05-03:00",
   "automacao": {
     "ativa": true,
-    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos.",
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-23T15:36:34-03:00"
+    "ultima_sincronizacao": "2026-12-23T15:44:05-03:00",
+    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
@@ -143,14 +143,14 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "23/12/2026 15:36"
+      "ultima": "23/12/2026 15:44"
     },
     {
       "detalhe": "75 empresas, cerca de 24.049 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
       "proxima": "24/12 10:48",
       "status": "ativa",
       "titulo": "Varredura de empresas fechando e demitindo",
-      "ultima": "23/12/2026 10:50"
+      "ultima": "23/12/2026 15:44"
     },
     {
       "detalhe": "Coletor automático às 23:30, 04:30 e 09:00; Muse confere fontes e site todo dia por volta das 10:11 e completa o que o script não pega. Hoje no site: 63 encartes, 67 cópias guardadas e 244 preços. Encarte vencido nunca é apagado.",
@@ -257,40 +257,40 @@
       "descricao": "Versão nova do vídeo de emprego e economia respondendo à objeção “umas fecham, outras abrem”: abertura e fechamento de empresas, MEI sem funcionário, saldo e rotatividade do Caged e explicação simples para leigos, mantendo moradores de rua e Bolsa Família. Publicação só depois de tu ver e aprovar.",
       "etapas": [
         {
-          "feita": true,
-          "texto": "Incluir a objeção “empresas também abrem”"
+          "texto": "Incluir a objeção “empresas também abrem”",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade"
+          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada"
+          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Refazer telas grandes e legíveis"
+          "texto": "Refazer telas grandes e legíveis",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Regravar narração com apresentador animado"
+          "texto": "Regravar narração com apresentador animado",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Montar e comprimir o vídeo horizontal novo"
+          "texto": "Montar e comprimir o vídeo horizontal novo",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Montar vertical novo e capas obrigatórias"
+          "texto": "Montar vertical novo e capas obrigatórias",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Conferir quadros e telas no tamanho de celular"
+          "texto": "Conferir quadros e telas no tamanho de celular",
+          "feita": true
         },
         {
-          "feita": false,
-          "texto": "Entregar para tu ver antes de publicar"
+          "texto": "Entregar para tu ver antes de publicar",
+          "feita": false
         }
       ],
       "id": "video-educativo-2027",
@@ -666,6 +666,58 @@
     },
     {
       "categoria": "guardado",
+      "descricao": "Centro comercial atacadista com 24 lojas na BR-101 Sul, em Maracajá/SC, fechou em 06/12/2026 após mais de 15 anos. Lojistas serão realocados e as marcas seguem; vagas não informadas. Entra como estabelecimento separado no próximo pacote, sem somar nas 75 empresas nem nas vagas.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Confirmar o fechamento na fonte"
+        },
+        {
+          "feita": true,
+          "texto": "Tu decidir guardar para o próximo pacote"
+        },
+        {
+          "feita": false,
+          "texto": "Montar o próximo pacote do emprego"
+        },
+        {
+          "feita": false,
+          "texto": "Publicar com tua autorização"
+        }
+      ],
+      "id": "portal-moda-proximo-pacote",
+      "link": "https://exclusivo.com.br/comercio/apos-mais-de-15-anos-centro-comercial-com-24-lojas-fecha-as-portas/",
+      "link_texto": "Ver a fonte do fechamento",
+      "proximo_passo": "Entrar no próximo pacote como estabelecimento separado",
+      "status": "guardado para o próximo pacote",
+      "titulo": "Portal Moda Shopping (Maracajá/SC) no próximo pacote"
+    },
+    {
+      "categoria": "guardado",
+      "descricao": "Projeção da Fecomércio-RS: a Lei 15.588/2026 pode fechar 13 unidades do Sesc e reduzir 14 escolas do Senac no RS a partir de 2027. É projeção, não fechamento confirmado; vagas não informadas. Fora da lista e dos totais.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Registrar a projeção e a fonte"
+        },
+        {
+          "feita": false,
+          "texto": "Acompanhar se algum fechamento se confirma"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir se entra na lista"
+        }
+      ],
+      "id": "sesc-senac-rs-monitoramento",
+      "link": "https://www.fecomercio-rs.org.br/noticiadetalhe/2026/12/16/Nova-lei-ameaca-servicos-do-Sesc-e-do-Senac-no-Rio-Grande-do-Sul-e-inviabiliza-parceria-para-recuperacao-do-Teatro-do-IPE/47385e01-e963-44b8-b090-45361e7f293f",
+      "link_texto": "Ver a fonte da projeção",
+      "proximo_passo": "Vigia acompanha confirmação de fechamento",
+      "status": "só monitoramento",
+      "titulo": "Sesc/RS e Senac/RS em monitoramento"
+    },
+    {
+      "categoria": "guardado",
       "descricao": "FS, Cocamar e Soli3 como candidatas a “Quem investiu”, MBRF guardada também. Agross segue como promessa. Nada aplicado ainda: Quem investiu segue 29 e Promessas 24.",
       "etapas": [
         {
@@ -718,7 +770,7 @@
     },
     {
       "categoria": "guardado",
-      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas e indústria de calçados/importados. Fora dos totais até confirmar e tu autorizar.",
+      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados e projeção Sesc/RS e Senac/RS. Fora dos totais até confirmar e tu autorizar.",
       "etapas": [
         {
           "feita": true,
