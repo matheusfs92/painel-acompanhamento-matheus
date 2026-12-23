@@ -323,7 +323,10 @@ def atualizar_video(dados):
         entregue,
     ]
     if conferido:
-        sinais[:8] = [True] * 8
+        # A conferência visual pode terminar enquanto o horizontal ainda
+        # comprime para entrega; ela não prova a etapa 6.
+        for indice in (0, 1, 2, 3, 4, 6, 7):
+            sinais[indice] = True
     if entregue:
         sinais = [True] * len(sinais)
 
@@ -355,10 +358,14 @@ def atualizar_video(dados):
         tarefa["categoria"] = "aguardando"
         tarefa["status"] = "versão nova pronta para tu ver e aprovar"
         tarefa["proximo_passo"] = "Tu ver o vídeo refeito e decidir a publicação"
-    elif sinais[7]:
+    elif sinais[7] and sinais[5] and sinais[6]:
         tarefa["categoria"] = "agora"
         tarefa["status"] = "versão nova conferida, entregando para tu ver"
         tarefa["proximo_passo"] = "Entregar horizontal, vertical e capas"
+    elif sinais[7]:
+        tarefa["categoria"] = "agora"
+        tarefa["status"] = "versão nova conferida, comprimindo o horizontal"
+        tarefa["proximo_passo"] = "Terminar a compressão e entregar para tu ver"
     elif sinais[5] and sinais[6]:
         tarefa["categoria"] = "agora"
         tarefa["status"] = "refazendo: horizontal e vertical prontos, conferindo telas"
