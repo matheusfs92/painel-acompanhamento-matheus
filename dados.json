@@ -1,8 +1,23 @@
 {
-  "atualizado_em": "2026-12-23T13:41:05-03:00",
+  "atualizado_em": "2026-12-23T14:04:10-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
+    {
+      "data": "23/12/2026",
+      "titulo": "Painel melhorado: as 8 melhorias",
+      "detalhe": "Tarefa atual no topo, porcentagem maior, botão aprovar, histórico por dia, aviso de travado, busca fácil, link direto por tarefa e atualização sozinha a cada 30 segundos."
+    },
+    {
+      "data": "23/12/2026",
+      "titulo": "Plugins 3, 4 e 5 adaptados e testados",
+      "detalhe": "Gerenciador de skills, aprendizado ativo e vídeo instalados em versão segura. Catálogo 6 não instalado em massa."
+    },
+    {
+      "data": "23/12/2026",
+      "titulo": "Agent Reach adaptado sem cookie",
+      "detalhe": "Original não instalado. Só leitura pública, sem usar tuas contas."
+    },
     {
       "data": "23/12/2026",
       "titulo": "muse-xkit em uso para ler o X",
