@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T18:56:26-03:00",
+  "atualizado_em": "2026-12-23T19:28:49-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -222,7 +222,7 @@
   "tarefas": [
     {
       "categoria": "agora",
-      "descricao": "Tu autorizaste aplicar agora. Stone entra como empresa 76, cerca de 35 desligamentos em dezembro/2026 na área São Paulo/Osasco e região/SP; cidade exata não informada. Pacote completo: dados, imagens em 4 partes, vídeo horizontal e vertical com capas, sites, redes sociais e conferência ao vivo.",
+      "descricao": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook e Instagram publicados. Faltam X e YouTube no navegador logado e entregar vertical/legenda do TikTok/Kwai.",
       "etapas": [
         {
           "texto": "Script vigia pegou o sinal da Stone",
@@ -250,7 +250,7 @@
         },
         {
           "texto": "Produzir vídeo horizontal, vertical e capas",
-          "feita": false
+          "feita": true
         },
         {
           "texto": "Atualizar e conferir sites e dados ao vivo",
@@ -276,9 +276,31 @@
       "id": "stone-demissoes-decisao",
       "link": "https://matheusfs92.github.io/emprego-no-brasil/",
       "link_texto": "Abrir Emprego no Brasil",
-      "proximo_passo": "Terminar vídeo e publicar nas redes",
-      "status": "site 76 ao vivo; vídeo e redes em andamento",
-      "titulo": "Aplicar Stone: pacote completo 76 empresas"
+      "proximo_passo": "Publicar X e YouTube no navegador logado",
+      "status": "site, Facebook e Instagram publicados; faltam X e YouTube",
+      "titulo": "Aplicar Stone: pacote completo 76 empresas",
+      "links": [
+        {
+          "texto": "Abrir site 76",
+          "url": "https://matheusfs92.github.io/emprego-no-brasil/?v=20261223stone76"
+        },
+        {
+          "texto": "Abrir Facebook imagens",
+          "url": "https://facebook.com/1695171599/posts/pfbid02HJERT1MWBFWo6ra3nGhyUtiUGsjVuLdpS218YaVHtrrCvRv76b5qFbAPD8RHbycPl/"
+        },
+        {
+          "texto": "Abrir Facebook Reel",
+          "url": "https://facebook.com/reel/1737902914415987/"
+        },
+        {
+          "texto": "Abrir Instagram carrossel",
+          "url": "https://www.instagram.com/p/DhTpdaEDvYH/"
+        },
+        {
+          "texto": "Abrir Instagram Reel",
+          "url": "https://www.instagram.com/reel/DhTs1NCviXU/"
+        }
+      ]
     },
     {
       "categoria": "concluido",
