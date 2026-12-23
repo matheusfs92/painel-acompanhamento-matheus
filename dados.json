@@ -1,8 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T14:10:00-03:00",
+  "atualizado_em": "2026-12-23T14:59:07-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
+    {
+      "data": "23/12/2026",
+      "titulo": "Projeção 2027 publicada nas 3 redes",
+      "detalhe": "Slide e texto com dados publicados no Facebook, Instagram e X e conferidos."
+    },
     {
       "data": "23/12/2026",
       "titulo": "Botões do painel corrigidos",
@@ -231,6 +236,50 @@
       "proximo_passo": "Usar o painel e atualizar quando uma tarefa mudar",
       "status": "concluído",
       "titulo": "Criar este painel de acompanhamento"
+    },
+    {
+      "categoria": "agora",
+      "id": "video-educativo-2027",
+      "titulo": "Vídeo educativo 2027: o freio vem antes da queda",
+      "descricao": "Explicar cenário base e ruim, juros altos, gasto, orçamento, moradores de rua e Bolsa Família. Gravando agora; publicação só depois de tu ver e aprovar.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Roteiro com dados e fontes"
+        },
+        {
+          "feita": true,
+          "texto": "Adicionar moradores de rua e Bolsa Família"
+        },
+        {
+          "feita": false,
+          "texto": "Montar telas grandes e legíveis"
+        },
+        {
+          "feita": false,
+          "texto": "Gravar narração com apresentador animado"
+        },
+        {
+          "feita": false,
+          "texto": "Montar vídeo horizontal"
+        },
+        {
+          "feita": false,
+          "texto": "Montar vertical e capa obrigatória"
+        },
+        {
+          "feita": false,
+          "texto": "Conferir cada tela no tamanho de celular"
+        },
+        {
+          "feita": false,
+          "texto": "Entregar para tu ver antes de publicar"
+        }
+      ],
+      "link": "",
+      "link_texto": "",
+      "proximo_passo": "Terminar a gravação e te mostrar o vídeo",
+      "status": "gravando agora"
     },
     {
       "categoria": "agora",
