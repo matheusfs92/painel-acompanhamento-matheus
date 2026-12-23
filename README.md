@@ -29,7 +29,9 @@ o site ao vivo. Use `--sem-publicar` só para teste local.
   arquivos reais do vídeo em produção, estado de publicação do vídeo
   (`video-educativo-v2/publicacao-estado.json`, uma etapa por rede) e
   tarefas/etapas do `dados.json`. Etapa de publicação já marcada feita nunca
-  volta atrás numa sincronização.
+  volta atrás numa sincronização. Links confirmados de YouTube, Facebook,
+  Instagram e X viram botões clicáveis no cartão do vídeo; rede ainda sem
+  link confirmado continua pendente na porcentagem.
 - Mudou alguma fonte: `sincronizar_publicar.py` atualiza tarefas/rotinas,
   publica só os arquivos diferentes no GitHub e confere o Pages ao vivo por MD5.
 - Nada mudou: nenhum commit novo.
