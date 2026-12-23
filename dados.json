@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T15:46:11-03:00",
+  "atualizado_em": "2026-12-23T15:49:50-03:00",
   "automacao": {
     "ativa": true,
-    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos.",
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-23T15:44:05-03:00"
+    "ultima_sincronizacao": "2026-12-23T15:49:50-03:00",
+    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
@@ -143,7 +143,7 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "23/12/2026 15:44"
+      "ultima": "23/12/2026 15:49"
     },
     {
       "detalhe": "75 empresas, cerca de 24.049 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
@@ -254,51 +254,79 @@
     },
     {
       "categoria": "agora",
-      "descricao": "Versão nova do vídeo de emprego e economia respondendo à objeção “umas fecham, outras abrem”: abertura e fechamento de empresas, MEI sem funcionário, saldo e rotatividade do Caged e explicação simples para leigos, mantendo moradores de rua e Bolsa Família. Publicação só depois de tu ver e aprovar.",
+      "descricao": "Tu viste a versão nova e autorizaste publicar em todas as redes, inclusive YouTube, com texto chamativo e o link do site de emprego. O vídeo responde à objeção “umas fecham, outras abrem”: CNPJ aberto não é vaga criada, saldo do Caged encolhendo e explicação simples para leigos, mantendo moradores de rua e Bolsa Família.",
       "etapas": [
         {
-          "feita": true,
-          "texto": "Incluir a objeção “empresas também abrem”"
+          "texto": "Incluir a objeção “empresas também abrem”",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade"
+          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada"
+          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Refazer telas grandes e legíveis"
+          "texto": "Refazer telas grandes e legíveis",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Regravar narração com apresentador animado"
+          "texto": "Regravar narração com apresentador animado",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Montar e comprimir o vídeo horizontal novo"
+          "texto": "Montar e comprimir o vídeo horizontal novo",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Montar vertical novo e capas obrigatórias"
+          "texto": "Montar vertical novo e capas obrigatórias",
+          "feita": true
         },
         {
-          "feita": true,
-          "texto": "Conferir quadros e telas no tamanho de celular"
+          "texto": "Conferir quadros e telas no tamanho de celular",
+          "feita": true
         },
         {
-          "feita": false,
-          "texto": "Entregar para tu ver antes de publicar"
+          "texto": "Entregar para tu ver e tu aprovar publicar em todas as redes",
+          "feita": true
+        },
+        {
+          "texto": "Preparar textos chamativos com o link do site de emprego",
+          "feita": true
+        },
+        {
+          "texto": "Publicar no YouTube com capa, título e descrição",
+          "feita": false
+        },
+        {
+          "texto": "Publicar no Facebook",
+          "feita": false
+        },
+        {
+          "texto": "Publicar no Instagram",
+          "feita": false
+        },
+        {
+          "texto": "Publicar no X",
+          "feita": false
+        },
+        {
+          "texto": "Entregar vertical e legenda para tu postar no TikTok e Kwai",
+          "feita": false
+        },
+        {
+          "texto": "Conferir os links e entregar o resumo das publicações",
+          "feita": false
         }
       ],
       "id": "video-educativo-2027",
-      "link": "",
-      "link_texto": "",
-      "proximo_passo": "Entregar horizontal, vertical e capas",
-      "status": "versão nova conferida, entregando para tu ver",
-      "titulo": "Refazer vídeo educativo 2027: empresas abrindo e fechando"
+      "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+      "link_texto": "Abrir site de emprego",
+      "proximo_passo": "Publicar no youtube, facebook, instagram, x; entregar vertical e legenda do tiktok/kwai; conferir os links",
+      "status": "publicando nas redes sociais agora",
+      "titulo": "Publicar vídeo educativo 2027 em todas as redes"
     },
     {
       "categoria": "guardado",
