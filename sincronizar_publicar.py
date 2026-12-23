@@ -295,6 +295,48 @@ def atualizar_video(dados):
         base_v2 / "trabalho/verificacao/conferido.txt"
     ).exists()
     entregue = (base_v2 / "entregue.txt").exists()
+    publicacao = carregar_json(base_v2 / "publicacao-estado.json", {}) or {}
+    autorizada = bool(publicacao.get("autorizada")) or entregue
+    legendas = [
+        base_v2 / "legendas/youtube-titulo-descricao.txt",
+        base_v2 / "legendas/facebook.txt",
+        base_v2 / "legendas/instagram.txt",
+        base_v2 / "legendas/x.txt",
+        base_v2 / "legendas/tiktok-kwai.txt",
+    ]
+    textos_prontos = bool(publicacao.get("textos_chamativos_com_link_emprego")) or (
+        all(p.is_file() and p.stat().st_size > 0 for p in legendas)
+        and all(
+            "https://matheusfs92.github.io/emprego-no-brasil/" in
+            p.read_text(encoding="utf-8", errors="ignore")
+            for p in legendas
+        )
+    )
+    # Um registro de publicação com os links reais também avança as etapas,
+    # mesmo se quem publicou esquecer de atualizar o JSON de estado.
+    registro_publicacao = "\n".join(
+        p.read_text(encoding="utf-8", errors="ignore")
+        for p in base_v2.glob("publicacao*.md")
+        if p.is_file()
+    )
+    links_estado = json.dumps(publicacao.get("links") or {}, ensure_ascii=False)
+    evidencia_links = registro_publicacao + "\n" + links_estado
+    redes = {
+        "youtube": bool(publicacao.get("youtube")) or bool(re.search(
+            r"(?:youtube\.com/(?:watch\?v=|shorts/)|youtu\.be/)",
+            evidencia_links, re.I)),
+        "facebook": bool(publicacao.get("facebook")) or bool(re.search(
+            r"facebook\.com/.+/(?:posts|reel|videos)/", evidencia_links, re.I)),
+        "instagram": bool(publicacao.get("instagram")) or bool(re.search(
+            r"instagram\.com/(?:p|reel)/", evidencia_links, re.I)),
+        "x": bool(publicacao.get("x")) or bool(re.search(
+            r"(?:x|twitter)\.com/matheusfs1992/status/", evidencia_links, re.I)),
+    }
+    tiktok_kwai_entregue = bool(publicacao.get("tiktok_kwai_entregue"))
+    links_conferidos = bool(publicacao.get("links_conferidos"))
+    etapas_antigas = {
+        e.get("texto"): bool(e.get("feita")) for e in tarefa.get("etapas", [])
+    }
 
     sinais = [
         "abre empresa também" in texto_roteiro,
@@ -320,19 +362,63 @@ def atualizar_video(dados):
         and existe_com_tamanho(
             "workspace/projecao-2027-empresas/video-educativo-v2/capa-vertical-projecao-2027.jpg"),
         conferido,
-        entregue,
+        entregue or autorizada,
+        textos_prontos,
+        redes["youtube"],
+        redes["facebook"],
+        redes["instagram"],
+        redes["x"],
+        tiktok_kwai_entregue,
+        links_conferidos,
     ]
     if conferido:
         # A conferência visual pode terminar enquanto o horizontal ainda
         # comprime para entrega; ela não prova a etapa 6.
         for indice in (0, 1, 2, 3, 4, 6, 7):
             sinais[indice] = True
-    if entregue:
-        sinais = [True] * len(sinais)
+    if autorizada:
+        # Ele viu a versão nova e autorizou publicar: produção e entrega
+        # estão encerradas; o que falta é a publicação em cada rede.
+        for indice in range(9):
+            sinais[indice] = True
+
+    textos_etapas = [
+        "Incluir a objeção “empresas também abrem”",
+        "Incluir abertura, fechamento, saldo do Caged e rotatividade",
+        "Explicar para leigos: CNPJ aberto não é vaga criada",
+        "Refazer telas grandes e legíveis",
+        "Regravar narração com apresentador animado",
+        "Montar e comprimir o vídeo horizontal novo",
+        "Montar vertical novo e capas obrigatórias",
+        "Conferir quadros e telas no tamanho de celular",
+        "Entregar para tu ver e tu aprovar publicar em todas as redes",
+        "Preparar textos chamativos com o link do site de emprego",
+        "Publicar no YouTube com capa, título e descrição",
+        "Publicar no Facebook",
+        "Publicar no Instagram",
+        "Publicar no X",
+        "Entregar vertical e legenda para tu postar no TikTok e Kwai",
+        "Conferir os links e entregar o resumo das publicações",
+    ]
+    # Etapa já marcada feita no painel nunca volta atrás numa sincronização.
+    sinais = [
+        feita or etapas_antigas.get(texto, False)
+        for texto, feita in zip(textos_etapas, sinais)
+    ]
 
     tarefa.update({
-        "titulo": "Refazer vídeo educativo 2027: empresas abrindo e fechando",
+        "titulo": (
+            "Publicar vídeo educativo 2027 em todas as redes"
+            if autorizada else
+            "Refazer vídeo educativo 2027: empresas abrindo e fechando"
+        ),
         "descricao": (
+            "Tu viste a versão nova e autorizaste publicar em todas as redes, "
+            "inclusive YouTube, com texto chamativo e o link do site de emprego. "
+            "O vídeo responde à objeção “umas fecham, outras abrem”: CNPJ aberto "
+            "não é vaga criada, saldo do Caged encolhendo e explicação simples "
+            "para leigos, mantendo moradores de rua e Bolsa Família."
+            if autorizada else
             "Versão nova do vídeo de emprego e economia respondendo à objeção "
             "“umas fecham, outras abrem”: abertura e fechamento de empresas, "
             "MEI sem funcionário, saldo e rotatividade do Caged e explicação "
@@ -340,21 +426,34 @@ def atualizar_video(dados):
             "Publicação só depois de tu ver e aprovar."
         ),
         "etapas": [
-            {"texto": "Incluir a objeção “empresas também abrem”", "feita": sinais[0]},
-            {"texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade",
-             "feita": sinais[1]},
-            {"texto": "Explicar para leigos: CNPJ aberto não é vaga criada",
-             "feita": sinais[2]},
-            {"texto": "Refazer telas grandes e legíveis", "feita": sinais[3]},
-            {"texto": "Regravar narração com apresentador animado", "feita": sinais[4]},
-            {"texto": "Montar e comprimir o vídeo horizontal novo", "feita": sinais[5]},
-            {"texto": "Montar vertical novo e capas obrigatórias", "feita": sinais[6]},
-            {"texto": "Conferir quadros e telas no tamanho de celular", "feita": sinais[7]},
-            {"texto": "Entregar para tu ver antes de publicar", "feita": sinais[8]},
+            {"texto": texto, "feita": feita}
+            for texto, feita in zip(textos_etapas, sinais)
         ],
+        "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+        "link_texto": "Abrir site de emprego",
     })
 
     if all(sinais):
+        tarefa["categoria"] = "concluido"
+        tarefa["status"] = "publicado e conferido em todas as redes"
+        tarefa["proximo_passo"] = "Acompanhar comentários e alcance"
+    elif autorizada:
+        pendentes = [
+            nome for nome, feita in zip(
+                ["YouTube", "Facebook", "Instagram", "X"], sinais[10:14])
+            if not feita
+        ]
+        tarefa["categoria"] = "agora"
+        tarefa["status"] = "publicando nas redes sociais agora"
+        proximos = []
+        if pendentes:
+            proximos.append("publicar no " + ", ".join(pendentes))
+        if not sinais[14]:
+            proximos.append("entregar vertical e legenda do TikTok/Kwai")
+        if not sinais[15]:
+            proximos.append("conferir os links")
+        tarefa["proximo_passo"] = "; ".join(proximos).capitalize()
+    elif all(sinais[:9]):
         tarefa["categoria"] = "aguardando"
         tarefa["status"] = "versão nova pronta para tu ver e aprovar"
         tarefa["proximo_passo"] = "Tu ver o vídeo refeito e decidir a publicação"
