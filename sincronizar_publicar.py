@@ -452,7 +452,8 @@ def atualizar_video(dados):
             proximos.append("entregar vertical e legenda do TikTok/Kwai")
         if not sinais[15]:
             proximos.append("conferir os links")
-        tarefa["proximo_passo"] = "; ".join(proximos).capitalize()
+        proximo = "; ".join(proximos)
+        tarefa["proximo_passo"] = proximo[:1].upper() + proximo[1:]
     elif all(sinais[:9]):
         tarefa["categoria"] = "aguardando"
         tarefa["status"] = "versão nova pronta para tu ver e aprovar"
