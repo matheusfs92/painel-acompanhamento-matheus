@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T19:28:49-03:00",
+  "atualizado_em": "2026-12-23T19:29:34-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -299,6 +299,48 @@
         {
           "texto": "Abrir Instagram Reel",
           "url": "https://www.instagram.com/reel/DhTs1NCviXU/"
+        }
+      ]
+    },
+    {
+      "categoria": "agora",
+      "descricao": "Tu pediste acompanhar este X. É teu quote de 22/12/2026 (“Quero ver 🔥”, 2 fotos) ao @investorbrasil, que diz que quando o mercado perceber o Brasil extremamente barato vai faltar papel, com juros caindo e dívida estabilizando. Leitura 23/12 via muse-xkit: teu post 0 curtidas, 0 reposts, 0 respostas; post citado 251 curtidas, 64 respostas. Sem comentários no teu post ainda.",
+      "etapas": [
+        {
+          "texto": "Ler o post e o citado via muse-xkit",
+          "feita": true
+        },
+        {
+          "texto": "Conferir comentários do teu post: nenhum ainda",
+          "feita": true
+        },
+        {
+          "texto": "Registrar no painel para acompanhar",
+          "feita": true
+        },
+        {
+          "texto": "Rechecar engajamento e comentários nos próximos dias",
+          "feita": false
+        },
+        {
+          "texto": "Avisar se aparecer comentário ou movimento relevante",
+          "feita": false
+        }
+      ],
+      "id": "acompanhar-x-investorbrasil-brasil-barato",
+      "link": "https://x.com/matheusfs1992/status/2135382357699928296",
+      "link_texto": "Abrir post no X",
+      "proximo_passo": "Rechecar comentários e engajamento",
+      "status": "acompanhando; sem comentários ainda",
+      "titulo": "Acompanhar X: Brasil barato (@investorbrasil)",
+      "links": [
+        {
+          "texto": "Abrir teu post",
+          "url": "https://x.com/matheusfs1992/status/2135382357699928296"
+        },
+        {
+          "texto": "Abrir post citado",
+          "url": "https://x.com/investorbrasil/status/2135016363575873734"
         }
       ]
     },
