@@ -26,7 +26,10 @@ o site ao vivo. Use `--sem-publicar` só para teste local.
 - Um vigia confere as fontes a cada **5 minutos**, sem gastar uma conversa nova
   quando nada muda.
 - Fontes: registros das rotinas, dados do Emprego no Brasil, API dos Encartes,
-  arquivos reais do vídeo em produção e tarefas/etapas do `dados.json`.
+  arquivos reais do vídeo em produção, estado de publicação do vídeo
+  (`video-educativo-v2/publicacao-estado.json`, uma etapa por rede) e
+  tarefas/etapas do `dados.json`. Etapa de publicação já marcada feita nunca
+  volta atrás numa sincronização.
 - Mudou alguma fonte: `sincronizar_publicar.py` atualiza tarefas/rotinas,
   publica só os arquivos diferentes no GitHub e confere o Pages ao vivo por MD5.
 - Nada mudou: nenhum commit novo.
