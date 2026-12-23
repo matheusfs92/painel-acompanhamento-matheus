@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T15:00:12-03:00",
+  "atualizado_em": "2026-12-23T15:01:23-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
@@ -140,11 +140,11 @@
       "ultima": "23/12/2026"
     },
     {
-      "detalhe": "Conferência manual diária além do coletor. Notas de mercado visíveis em Minhas notas. Encarte vencido nunca é apagado.",
-      "proxima": "24/12 de manhã",
-      "status": "ativa",
-      "titulo": "Encartes e preços de mercados de São Leopoldo",
-      "ultima": "23/12/2026"
+      "detalhe": "Coletor automático todo dia às 23:30, 04:30 e 09:00 (reserva). Muse confere fontes e site todo dia por volta das 10:11, completa o que o script não pega e avisa só oferta que vale a pena. Encarte vencido nunca é apagado.",
+      "proxima": "24/12: coletor 23:30 de hoje, 04:30 e 09:00; conferência 10:11",
+      "status": "ativa, todo dia",
+      "titulo": "Encartes de supermercado — verificação diária",
+      "ultima": "23/12/2026, conferência da manhã feita"
     },
     {
       "detalhe": "Assinaturas, armazenamento e avisos de conta. Só leitura.",
