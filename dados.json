@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T13:39:11-03:00",
+  "atualizado_em": "2026-12-23T13:41:05-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
@@ -213,7 +213,7 @@
       "titulo": "Criar este painel de acompanhamento"
     },
     {
-      "categoria": "guardado",
+      "categoria": "agora",
       "id": "angel-services-monitoramento",
       "titulo": "Angel Services (Pinhão/PR) em monitoramento",
       "descricao": "Relatos locais de 15 demissões alegadas de terceirizados da limpeza urbana após mobilização pelo 13º atrasado. Sem confirmação primária ainda: não entra nas 75 nem soma vagas.",
@@ -238,10 +238,10 @@
       "link": "",
       "link_texto": "",
       "proximo_passo": "Vigia acompanha confirmação",
-      "status": "só monitoramento"
+      "status": "monitorando agora"
     },
     {
-      "categoria": "concluido",
+      "categoria": "agora",
       "id": "muse-xkit-x",
       "titulo": "muse-xkit auditado, testado e em uso no X",
       "descricao": "Leitura somente de link público do X, sem login. Testado nos posts da Varos e do Liam e já usado para olhar teu perfil. Não resolve repost simples nem curtidas; fato importante segue conferido na fonte.",
@@ -265,12 +265,16 @@
         {
           "feita": true,
           "texto": "Começar a usar para o X"
+        },
+        {
+          "feita": false,
+          "texto": "Ficar de olho nas outras ferramentas, sem instalar sem tua aprovação"
         }
       ],
       "link": "",
       "link_texto": "",
-      "proximo_passo": "Usar quando a leitura normal do X bloquear; outras ferramentas ficam de olho",
-      "status": "concluído e em uso"
+      "proximo_passo": "Usar no X e avisar se outra ferramenta valer a pena",
+      "status": "em uso, de olho nas outras ferramentas"
     },
     {
       "categoria": "aguardando",
