@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T17:38:06-03:00",
+  "atualizado_em": "2026-12-23T18:49:46-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -349,6 +349,38 @@
           "url": "https://matheusfs92.github.io/emprego-no-brasil/"
         }
       ]
+    },
+    {
+      "categoria": "aguardando",
+      "descricao": "Notícia ruim conferida na fonte: Sindicato dos Bancários e Financiários de São Paulo, Osasco e Região reuniu-se em 23/12/2026 com demitidos da Stone; cerca de 35 desligamentos efetivados em dezembro, homologações em 28 e 29/12. Cidade exata dos postos não informada, só a área do sindicato. Não está nas 75 empresas (~24.049 vagas); se entrar, vira 76 empresas e ~24.084 vagas. Nada aplicado nem postado.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Script vigia pegou o sinal da Stone"
+        },
+        {
+          "feita": true,
+          "texto": "Muse conferiu na fonte do sindicato: cerca de 35 desligamentos"
+        },
+        {
+          "feita": true,
+          "texto": "Fonte arquivada e pacote da esteira preparado"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir: guardar pro próximo pacote ou aplicar agora"
+        },
+        {
+          "feita": false,
+          "texto": "Aplicar e postar só com tua autorização"
+        }
+      ],
+      "id": "stone-demissoes-decisao",
+      "link": "https://spbancarios.com.br/12/2026/demissoes-stone-sindicato-reivindica-melhorias",
+      "link_texto": "Abrir fonte do sindicato",
+      "proximo_passo": "Tu decidir: guardar Stone pro próximo pacote ou aplicar agora",
+      "status": "conferido, aguardando tua decisão",
+      "titulo": "Stone: cerca de 35 demissões conferidas"
     },
     {
       "categoria": "guardado",
