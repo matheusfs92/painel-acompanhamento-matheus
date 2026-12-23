@@ -1,8 +1,33 @@
 {
-  "atualizado_em": "2026-12-23T01:20:10-03:00",
+  "atualizado_em": "2026-12-23T13:39:11-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
+    {
+      "data": "23/12/2026",
+      "titulo": "muse-xkit em uso para ler o X",
+      "detalhe": "Auditado e testado sem login. Outras ferramentas ficam só de olho, sem instalar."
+    },
+    {
+      "data": "23/12/2026",
+      "titulo": "Notas de mercado no site de encartes",
+      "detalhe": "Visíveis em Minhas notas, sem importar arquivo. Tu disse que ficou bom."
+    },
+    {
+      "data": "23/12/2026",
+      "titulo": "Contas atualizadas",
+      "detalhe": "Compras dentro do cartão e sobra recalculada. Valores fora do painel público."
+    },
+    {
+      "data": "23/12/2026",
+      "titulo": "Angel Services em monitoramento",
+      "detalhe": "Sinal registrado sem somar nas 75 empresas nem nas vagas."
+    },
+    {
+      "data": "23/12/2026",
+      "titulo": "Varredura e encartes de hoje conferidos",
+      "detalhe": "Nenhuma empresa nova confirmada. Ofertas de hoje avisadas com link direto."
+    },
     {
       "data": "23/12/2026",
       "titulo": "Painel de acompanhamento criado",
@@ -83,32 +108,32 @@
   ],
   "rotinas": [
     {
-      "detalhe": "75 empresas, cerca de 24.049 vagas, 18 estabelecimentos separados. Caso novo só entra com fonte e tua autorização.",
-      "proxima": "23/12 de manhã",
+      "detalhe": "75 empresas, cerca de 24.049 vagas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
+      "proxima": "24/12 de manhã",
       "status": "ativa",
       "titulo": "Varredura de empresas fechando e demitindo",
-      "ultima": "22/12/2026"
+      "ultima": "23/12/2026"
     },
     {
-      "detalhe": "Conferência manual diária além do coletor. Encarte vencido nunca é apagado.",
-      "proxima": "23/12 de manhã",
+      "detalhe": "Conferência manual diária além do coletor. Notas de mercado visíveis em Minhas notas. Encarte vencido nunca é apagado.",
+      "proxima": "24/12 de manhã",
       "status": "ativa",
       "titulo": "Encartes e preços de mercados de São Leopoldo",
-      "ultima": "22/12/2026"
+      "ultima": "23/12/2026"
     },
     {
       "detalhe": "Assinaturas, armazenamento e avisos de conta. Só leitura.",
-      "proxima": "23/12 de manhã",
+      "proxima": "24/12 de manhã",
       "status": "ativa",
       "titulo": "Resumo diário do Gmail",
-      "ultima": "22/12/2026"
+      "ultima": "23/12/2026"
     },
     {
-      "detalhe": "X não verificado por bloqueio. TikTok só pelos avisos do Gmail.",
-      "proxima": "23/12 de manhã",
+      "detalhe": "Facebook e TikTok conferidos hoje. X segue bloqueado para curtidas; muse-xkit lê link público, não curtidas.",
+      "proxima": "24/12 de manhã",
       "status": "ativa, X bloqueado",
       "titulo": "Curtidas do X, Facebook e TikTok",
-      "ultima": "22/12/2026"
+      "ultima": "23/12/2026"
     },
     {
       "detalhe": "Avisa só se tiver comentário novo que interesse.",
@@ -118,18 +143,18 @@
       "ultima": "22/12/2026"
     },
     {
-      "detalhe": "Só o item mais novo, com print real e tua aprovação antes de publicar.",
-      "proxima": "23/12 de manhã",
+      "detalhe": "Só o item mais novo, com print real e tua aprovação. muse-xkit ajuda a ler link, mas não mostra a aba Reposts.",
+      "proxima": "23/12 no fim da tarde",
       "status": "ativa, X bloqueado",
       "titulo": "X para Facebook",
-      "ultima": "22/12/2026 à tarde, inconclusiva"
+      "ultima": "23/12/2026 de manhã, inconclusiva"
     },
     {
       "detalhe": "Script de olho em congelamento de vaga e não reposição. Nada posta sem tua aprovação.",
-      "proxima": "23/12 de manhã",
+      "proxima": "24/12 de manhã",
       "status": "ativa",
       "titulo": "Corte silencioso por IA",
-      "ultima": "22/12/2026"
+      "ultima": "23/12/2026, sem sinal novo confirmado"
     },
     {
       "detalhe": "Conferir se a previsão de +10 mil a +60 mil acertou.",
@@ -186,6 +211,122 @@
       "proximo_passo": "Usar o painel e atualizar quando uma tarefa mudar",
       "status": "concluído",
       "titulo": "Criar este painel de acompanhamento"
+    },
+    {
+      "categoria": "guardado",
+      "id": "angel-services-monitoramento",
+      "titulo": "Angel Services (Pinhão/PR) em monitoramento",
+      "descricao": "Relatos locais de 15 demissões alegadas de terceirizados da limpeza urbana após mobilização pelo 13º atrasado. Sem confirmação primária ainda: não entra nas 75 nem soma vagas.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Registrar o sinal e as fontes"
+        },
+        {
+          "feita": true,
+          "texto": "Tu decidir deixar em monitoramento"
+        },
+        {
+          "feita": false,
+          "texto": "Confirmar em empresa, Prefeitura, sindicato ou Justiça"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir se entra na lista"
+        }
+      ],
+      "link": "",
+      "link_texto": "",
+      "proximo_passo": "Vigia acompanha confirmação",
+      "status": "só monitoramento"
+    },
+    {
+      "categoria": "concluido",
+      "id": "muse-xkit-x",
+      "titulo": "muse-xkit auditado, testado e em uso no X",
+      "descricao": "Leitura somente de link público do X, sem login. Testado nos posts da Varos e do Liam e já usado para olhar teu perfil. Não resolve repost simples nem curtidas; fato importante segue conferido na fonte.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Analisar os 6 plugins"
+        },
+        {
+          "feita": true,
+          "texto": "Auditar o código do muse-xkit"
+        },
+        {
+          "feita": true,
+          "texto": "Instalar com restrições de somente leitura"
+        },
+        {
+          "feita": true,
+          "texto": "Testar nos links da Varos e do Liam"
+        },
+        {
+          "feita": true,
+          "texto": "Começar a usar para o X"
+        }
+      ],
+      "link": "",
+      "link_texto": "",
+      "proximo_passo": "Usar quando a leitura normal do X bloquear; outras ferramentas ficam de olho",
+      "status": "concluído e em uso"
+    },
+    {
+      "categoria": "aguardando",
+      "id": "contas-atualizadas-2312",
+      "titulo": "Planilha de contas atualizada",
+      "descricao": "Compras de mercado dentro do cartão de crédito, linhas separadas removidas e sobra recalculada. Valores pessoais ficam fora deste painel público; envio final ao Drive aguarda liberar espaço.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Lançar o total do cartão"
+        },
+        {
+          "feita": true,
+          "texto": "Tirar as linhas de mercado separadas"
+        },
+        {
+          "feita": true,
+          "texto": "Recalcular sobra e gasto por dia"
+        },
+        {
+          "feita": false,
+          "texto": "Enviar versão final ao Drive quando liberar espaço"
+        }
+      ],
+      "link": "",
+      "link_texto": "",
+      "proximo_passo": "Liberar espaço no Drive para enviar a versão final",
+      "status": "atualizada, Drive aguardando espaço"
+    },
+    {
+      "categoria": "concluido",
+      "id": "notas-mercado-site",
+      "titulo": "Notas de mercado visíveis no site de encartes",
+      "descricao": "As duas notas de hoje aparecem em Minhas notas, sem precisar importar arquivo. Itens que a foto não mostrou não foram inventados.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Ler as notas que tu mandou"
+        },
+        {
+          "feita": true,
+          "texto": "Colocar visível no site de encartes"
+        },
+        {
+          "feita": true,
+          "texto": "Conferir ao vivo"
+        },
+        {
+          "feita": true,
+          "texto": "Tu confirmar que ficou bom"
+        }
+      ],
+      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223compras22983#notas",
+      "link_texto": "Abrir Minhas notas",
+      "proximo_passo": "Completar itens se mandar a parte de cima da primeira nota",
+      "status": "concluído"
     },
     {
       "categoria": "aguardando",
@@ -349,7 +490,7 @@
     },
     {
       "categoria": "guardado",
-      "descricao": "FS, Cocamar e Soli3 como candidatas a “Quem investiu”. Agross segue como promessa. Nada aplicado ainda: Quem investiu segue 29 e Promessas 24.",
+      "descricao": "FS, Cocamar e Soli3 como candidatas a “Quem investiu”, MBRF guardada também. Agross segue como promessa. Nada aplicado ainda: Quem investiu segue 29 e Promessas 24.",
       "etapas": [
         {
           "feita": true,
@@ -401,7 +542,7 @@
     },
     {
       "categoria": "guardado",
-      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela e Hospital Regional de Pelotas. Fora dos totais até confirmar e tu autorizar.",
+      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas e indústria de calçados/importados. Fora dos totais até confirmar e tu autorizar.",
       "etapas": [
         {
           "feita": true,
