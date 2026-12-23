@@ -1,0 +1,7 @@
+# Painel do Matheus
+
+Página pública de acompanhamento dos pedidos do Matheus: tarefas, etapas, porcentagem feita, status, rotinas ativas, concluídos recentes e projetos.
+
+Dados estruturados: dados.json
+Regra da porcentagem: etapas feitas divididas pelo total de etapas da tarefa.
+Não contém senha, conta, valor pessoal nem documento privado.
