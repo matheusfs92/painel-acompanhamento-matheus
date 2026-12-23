@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Painel do Matheus — pedidos, tarefas e porcentagens</title>
+<meta name="description" content="Acompanhe o que o Matheus pediu, o status de cada tarefa, a porcentagem feita, as rotinas ativas e o que já foi concluído.">
+<link rel="canonical" href="https://matheusfs92.github.io/painel-acompanhamento-matheus/">
+<meta property="og:title" content="Painel do Matheus — pedidos, tarefas e porcentagens">
+<meta property="og:description" content="O que foi pedido, em que pé está e quanto já foi feito.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://matheusfs92.github.io/painel-acompanhamento-matheus/capa.png">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b1220'/><path d='M22 68a30 30 0 1 1 56 0' fill='none' stroke='%2338bdf8' stroke-width='11' stroke-linecap='round'/><circle cx='50' cy='68' r='8' fill='%2322c55e'/></svg>">
+<style>
+:root{--bg:#eef2f7;--surface:#fff;--surface2:#f6f8fb;--text:#0f172a;--muted:#5b6b82;--line:#dbe4ef;--blue:#0284c7;--cyan:#06b6d4;--green:#16a34a;--amber:#d97706;--violet:#7c3aed;--red:#dc2626;--shadow:0 10px 30px rgba(15,23,42,.08);--radius:20px}
+html[data-theme="dark"]{--bg:#0b1220;--surface:#111c2e;--surface2:#16243a;--text:#eef4ff;--muted:#9fb0c7;--line:#243650;--shadow:0 12px 34px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 16px 96px}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#08111f,#0c2a4a 55%,#075985);color:#fff}
+header:before{content:"";position:absolute;inset:auto -120px -190px auto;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.5),transparent 65%)}
+.hero{position:relative;max-width:1120px;margin:0 auto;padding:34px 16px 28px}
+.top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:6px 11px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.02em}
+.dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 5px rgba(74,222,128,.18)}
+h1{font-size:clamp(2rem,7vw,4rem);line-height:1.02;margin:16px 0 10px;letter-spacing:-.035em}
+.hero p{max-width:720px;color:#cfe6f7;font-size:1.06rem;margin:0}
+.updated{margin-top:18px;display:flex;flex-wrap:wrap;gap:9px}
+.pill{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 12px;font-size:.9rem}
+.theme{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:10px 14px;font-weight:800;cursor:pointer;min-height:44px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-2px 0 18px;padding-top:18px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:2rem;line-height:1;letter-spacing:-.03em}.stat span{color:var(--muted);font-weight:700;font-size:.9rem}
+.stat small{display:block;color:var(--muted);margin-top:5px}
+.toolbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);padding:12px 0 10px;margin:0 -4px}
+.search{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:15px;padding:14px 16px;font-size:1rem;outline:none}
+.search:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(2,132,199,.15)}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}
+.filter{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:10px 15px;font-weight:800;cursor:pointer;min-height:44px}
+.filter[aria-pressed="true"]{background:#0c2a4a;color:#fff;border-color:#0c2a4a}
+section{margin-top:30px}h2{font-size:clamp(1.45rem,4vw,2rem);letter-spacing:-.025em;margin:0 0 6px}.section-sub{color:var(--muted);margin:0 0 15px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.card-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.badge{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:5px 10px;font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:.035em}
+.badge:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.agora{background:#e0f2fe;color:#075985}.aguardando{background:#fef3c7;color:#92400e}.guardado{background:#ede9fe;color:#5b21b6}.concluido{background:#dcfce7;color:#166534}
+html[data-theme="dark"] .agora{background:#0c3552;color:#7dd3fc}html[data-theme="dark"] .aguardando{background:#45300a;color:#fcd34d}html[data-theme="dark"] .guardado{background:#2e1a5e;color:#c4b5fd}html[data-theme="dark"] .concluido{background:#12351f;color:#86efac}
+.percent{font-size:2rem;font-weight:950;letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.card h3{margin:0;font-size:1.18rem;line-height:1.3}.card p{margin:0;color:var(--muted)}
+.bar{height:14px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--cyan),var(--blue));transition:width .8s ease}
+.bar.amber i{background:linear-gradient(90deg,#f59e0b,#d97706)}.bar.violet i{background:linear-gradient(90deg,#a78bfa,#7c3aed)}.bar.green i{background:linear-gradient(90deg,#4ade80,#16a34a)}
+.meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:.9rem;font-weight:700}
+.next{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:11px 13px}.next b{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+details{border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:900;min-height:36px;display:flex;align-items:center}
+.steps{list-style:none;padding:4px 0 0;margin:0;display:grid;gap:8px}.steps li{display:flex;gap:10px;align-items:flex-start;color:var(--muted)}
+.check{flex:0 0 auto;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:950;background:var(--surface2);border:1px solid var(--line);color:var(--muted)}
+.done{color:var(--text)}.done .check{background:#dcfce7;border-color:#86efac;color:#166534}
+.open-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border-radius:13px;background:#0c2a4a;color:#fff;text-decoration:none;font-weight:900;padding:11px 15px;margin-top:auto}
+.open-link:active{transform:scale(.99)}
+.routines,.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.routine,.project{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:16px;box-shadow:var(--shadow);text-decoration:none}
+.routine h3,.project h3{margin:0 0 6px;font-size:1.05rem}.routine p,.project p{margin:0;color:var(--muted)}
+.routine .times{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}.times span{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 9px;font-size:.83rem;font-weight:800}
+.timeline{display:grid;gap:10px}.done-item{display:grid;grid-template-columns:104px 1fr;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px;box-shadow:var(--shadow)}
+.done-item time{font-weight:950;color:var(--green)}.done-item h3{margin:0 0 3px;font-size:1rem}.done-item p{margin:0;color:var(--muted)}
+.note{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.note p{margin:6px 0;color:var(--muted)}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:18px;padding:28px;text-align:center;color:var(--muted)}
+footer{color:var(--muted);text-align:center;padding:34px 16px 10px}
+.bottom-nav{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;background:rgba(8,17,31,.94);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+.bottom-nav a{flex:1;text-align:center;color:#dbeafe;text-decoration:none;font-weight:850;font-size:.82rem;padding:9px 4px;border-radius:12px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid,.routines,.projects{grid-template-columns:1fr}.bottom-nav{display:flex}.done-item{grid-template-columns:1fr;gap:3px}.hero{padding-top:26px}.stat b{font-size:1.7rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hero">
+    <div class="top">
+      <span class="eyebrow"><span class="dot"></span> Acompanhamento ao vivo</span>
+      <button class="theme" id="themeBtn" type="button">Tema escuro</button>
+    </div>
+    <h1>Painel do Matheus</h1>
+    <p id="subtitle">O que tu pediu para acompanhar, em que pé está e quanto já foi feito.</p>
+    <div class="updated">
+      <span class="pill" id="updatedAt">Carregando atualização…</span>
+      <span class="pill" id="refreshState">Atualiza sozinho a cada minuto</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="stats" aria-label="Resumo">
+    <div class="stat"><b id="statNow">–</b><span>Fazendo agora</span><small>tarefa em andamento</small></div>
+    <div class="stat"><b id="statWait">–</b><span>Aguardando você</span><small>aprovação ou escolha</small></div>
+    <div class="stat"><b id="statRoutines">–</b><span>Rotinas ativas</span><small>vigias e checagens</small></div>
+    <div class="stat"><b id="statDone">–</b><span>Concluído recente</span><small>entregas registradas</small></div>
+  </div>
+
+  <div class="toolbar">
+    <input class="search" id="search" type="search" placeholder="Buscar pedido, projeto ou rotina…" aria-label="Buscar">
+    <div class="filters" id="filters" aria-label="Filtrar tarefas">
+      <button class="filter" data-filter="todos" aria-pressed="true">Todos</button>
+      <button class="filter" data-filter="agora" aria-pressed="false">Fazendo agora</button>
+      <button class="filter" data-filter="aguardando" aria-pressed="false">Aguardando você</button>
+      <button class="filter" data-filter="guardado" aria-pressed="false">Guardado / monitoramento</button>
+      <button class="filter" data-filter="rotinas" aria-pressed="false">Rotinas</button>
+      <button class="filter" data-filter="concluido" aria-pressed="false">Concluído</button>
+    </div>
+  </div>
+
+  <section id="tarefas">
+    <h2>Pedidos e tarefas</h2>
+    <p class="section-sub">Toque em “Ver etapas” para conferir exatamente o que já foi feito e o que falta.</p>
+    <div class="grid" id="taskGrid"></div>
+    <div class="empty" id="emptyTasks">Nada encontrado com essa busca.</div>
+  </section>
+
+  <section id="rotinas">
+    <h2>Rotinas que estou acompanhando</h2>
+    <p class="section-sub">Vigias e checagens que continuam mesmo quando não há notícia nova.</p>
+    <div class="routines" id="routineGrid"></div>
+  </section>
+
+  <section id="concluidos">
+    <h2>Concluído recente</h2>
+    <p class="section-sub">Entregas registradas, sem apagar o histórico.</p>
+    <div class="timeline" id="doneList"></div>
+  </section>
+
+  <section id="projetos">
+    <h2>Teus projetos</h2>
+    <p class="section-sub">Atalhos diretos para os sites principais.</p>
+    <div class="projects" id="projectGrid"></div>
+  </section>
+
+  <section>
+    <div class="note">
+      <h2>Como a porcentagem é calculada</h2>
+      <p id="howPercent"></p>
+      <p id="publicNote"></p>
+      <p>Dados desta página: <a href="dados.json"><strong>dados.json</strong></a>. Outra IA pode consultar esse arquivo para conferir status e etapas.</p>
+    </div>
+  </section>
+  <footer>Painel do Matheus · status honesto, sem inventar progresso</footer>
+</main>
+<nav class="bottom-nav" aria-label="Navegação rápida">
+  <a href="#tarefas">Tarefas</a><a href="#rotinas">Rotinas</a><a href="#concluidos">Pronto</a><a href="#projetos">Projetos</a>
+</nav>
+<script>
+const $=s=>document.querySelector(s);
+let DATA=null, filter='todos', query='';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=t=>{const total=t.etapas.length||1,done=t.etapas.filter(e=>e.feita).length;return{done,total,value:Math.round(done/total*100)}};
+const catLabel={agora:'Fazendo agora',aguardando:'Aguardando você',guardado:'Guardado',concluido:'Concluído'};
+const barClass={agora:'',aguardando:'amber',guardado:'violet',concluido:'green'};
+function matches(text){return !query||text.toLocaleLowerCase('pt-BR').includes(query)}
+function render(){
+  if(!DATA)return;
+  $('#subtitle').textContent=DATA.subtitulo;
+  const dt=new Date(DATA.atualizado_em);
+  $('#updatedAt').textContent='Atualizado em '+dt.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});
+  $('#howPercent').textContent=DATA.como_percentual;
+  $('#publicNote').textContent=DATA.aviso_publico;
+  $('#statNow').textContent=DATA.tarefas.filter(t=>t.categoria==='agora').length;
+  $('#statWait').textContent=DATA.tarefas.filter(t=>t.categoria==='aguardando').length;
+  $('#statRoutines').textContent=DATA.rotinas.length;
+  $('#statDone').textContent=DATA.concluidos.length;
+  const tasks=DATA.tarefas.filter(t=>(filter==='todos'||filter===t.categoria)&&matches([t.titulo,t.descricao,t.status,t.proximo_passo].join(' ')));
+  $('#taskGrid').innerHTML=tasks.map(t=>{const p=pct(t);return `<article class="card">
+    <div class="card-head"><span class="badge ${esc(t.categoria)}">${esc(t.status)}</span><span class="percent">${p.value}%</span></div>
+    <h3>${esc(t.titulo)}</h3><p>${esc(t.descricao)}</p>
+    <div><div class="bar ${barClass[t.categoria]||''}" role="progressbar" aria-valuenow="${p.value}" aria-valuemin="0" aria-valuemax="100" aria-label="${esc(t.titulo)}"><i style="width:${p.value}%"></i></div>
+    <div class="meta"><span>${p.done} de ${p.total} etapas feitas</span><span>${catLabel[t.categoria]||esc(t.categoria)}</span></div></div>
+    <div class="next"><b>Próximo passo</b>${esc(t.proximo_passo)}</div>
+    <details><summary>Ver etapas</summary><ul class="steps">${t.etapas.map(e=>`<li class="${e.feita?'done':''}"><span class="check">${e.feita?'✓':'·'}</span><span>${esc(e.texto)}</span></li>`).join('')}</ul></details>
+    ${t.link?`<a class="open-link" href="${esc(t.link)}">${esc(t.link_texto||'Abrir')}</a>`:''}
+  </article>`}).join('');
+  $('#emptyTasks').style.display=tasks.length?'none':'block';
+  const showRoutines=filter==='todos'||filter==='rotinas';
+  $('#rotinas').style.display=showRoutines?'':'none';
+  $('#routineGrid').innerHTML=DATA.rotinas.filter(r=>matches([r.titulo,r.status,r.detalhe].join(' '))).map(r=>`<article class="routine">
+    <span class="badge ${r.status.includes('bloqueado')?'aguardando':'concluido'}">${esc(r.status)}</span>
+    <h3 style="margin-top:10px">${esc(r.titulo)}</h3><p>${esc(r.detalhe)}</p>
+    <div class="times"><span>Última: ${esc(r.ultima)}</span><span>Próxima: ${esc(r.proxima)}</span></div></article>`).join('');
+  const showDone=filter==='todos'||filter==='concluido';
+  $('#concluidos').style.display=showDone?'':'none';
+  $('#doneList').innerHTML=DATA.concluidos.filter(d=>matches([d.titulo,d.detalhe,d.data].join(' '))).map(d=>`<article class="done-item"><time>${esc(d.data)}</time><div><h3>✓ ${esc(d.titulo)}</h3><p>${esc(d.detalhe)}</p></div></article>`).join('');
+  $('#projetos').style.display=(filter==='todos')?'':'none';
+  $('#projectGrid').innerHTML=DATA.projetos.filter(p=>matches([p.titulo,p.detalhe].join(' '))).map(p=>`<a class="project" href="${esc(p.link)}"><h3>${esc(p.titulo)} →</h3><p>${esc(p.detalhe)}</p></a>`).join('');
+}
+async function load(){
+  try{
+    const r=await fetch('dados.json?v='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw new Error(r.status);
+    DATA=await r.json();render();
+    $('#refreshState').textContent='Conferido agora · atualiza a cada minuto';
+  }catch(e){
+    $('#refreshState').textContent='Não consegui atualizar os dados agora';
+    if(!DATA)$('#taskGrid').innerHTML='<div class="empty" style="display:block">Não consegui carregar os dados. Atualiza a página.</div>';
+  }
+}
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));render()});
+$('#search').addEventListener('input',e=>{query=e.target.value.trim().toLocaleLowerCase('pt-BR');render()});
+const savedTheme=localStorage.getItem('painel-tema');
+if(savedTheme)document.documentElement.dataset.theme=savedTheme;
+function themeLabel(){$('#themeBtn').textContent=document.documentElement.dataset.theme==='dark'?'Tema claro':'Tema escuro'}
+$('#themeBtn').addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;localStorage.setItem('painel-tema',next);themeLabel()});
+themeLabel();load();setInterval(load,60000);
+</script>
+</body>
+</html>
