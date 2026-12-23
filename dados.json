@@ -1,8 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T01:17:00-03:00",
+  "atualizado_em": "2026-12-23T01:20:10-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
+    {
+      "data": "23/12/2026",
+      "titulo": "Painel de acompanhamento criado",
+      "detalhe": "Pedidos, tarefas, porcentagens por etapa, rotinas e concluídos num site só, fácil no celular."
+    },
     {
       "data": "22/12/2026",
       "detalhe": "Facebook, Instagram, X, YouTube e site verificados. Tu postou o vertical no TikTok e Kwai.",
@@ -151,7 +156,7 @@
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
     {
-      "categoria": "agora",
+      "categoria": "concluido",
       "descricao": "Site profissional para ver pedidos, tarefas, porcentagens e status num lugar só, fácil no celular.",
       "etapas": [
         {
@@ -163,23 +168,23 @@
           "texto": "Montar o site profissional"
         },
         {
-          "feita": false,
+          "feita": true,
           "texto": "Publicar no GitHub Pages"
         },
         {
-          "feita": false,
+          "feita": true,
           "texto": "Conferir no tamanho de celular"
         },
         {
-          "feita": false,
+          "feita": true,
           "texto": "Entregar o link direto"
         }
       ],
       "id": "painel-acompanhamento",
       "link": "",
       "link_texto": "",
-      "proximo_passo": "Publicar e conferir ao vivo",
-      "status": "fazendo agora",
+      "proximo_passo": "Usar o painel e atualizar quando uma tarefa mudar",
+      "status": "concluído",
       "titulo": "Criar este painel de acompanhamento"
     },
     {
