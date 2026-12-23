@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T15:01:23-03:00",
+  "atualizado_em": "2026-12-23T15:03:25-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
@@ -133,74 +133,81 @@
   ],
   "rotinas": [
     {
-      "detalhe": "75 empresas, cerca de 24.049 vagas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
-      "proxima": "24/12 de manhã",
-      "status": "ativa",
-      "titulo": "Varredura de empresas fechando e demitindo",
-      "ultima": "23/12/2026"
+      "titulo": "Painel automático",
+      "status": "ativa, a cada 5 minutos",
+      "detalhe": "Vigia tarefas, rotinas e arquivos. Mudou alguma fonte, ele atualiza este painel, publica e confere ao vivo sem edição manual.",
+      "ultima": "23/12/2026 15:03",
+      "proxima": "em até 5 minutos"
     },
     {
-      "detalhe": "Coletor automático todo dia às 23:30, 04:30 e 09:00 (reserva). Muse confere fontes e site todo dia por volta das 10:11, completa o que o script não pega e avisa só oferta que vale a pena. Encarte vencido nunca é apagado.",
-      "proxima": "24/12: coletor 23:30 de hoje, 04:30 e 09:00; conferência 10:11",
+      "detalhe": "75 empresas, cerca de 24.049 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
+      "proxima": "24/12 10:48",
+      "status": "ativa",
+      "titulo": "Varredura de empresas fechando e demitindo",
+      "ultima": "23/12/2026 10:50"
+    },
+    {
+      "detalhe": "Coletor automático às 23:30, 04:30 e 09:00; Muse confere fontes e site todo dia por volta das 10:11 e completa o que o script não pega. Hoje no site: 63 encartes, 67 cópias guardadas e 244 preços. Encarte vencido nunca é apagado.",
+      "proxima": "coletor 23/12 23:30; conferência 24/12 10:11",
       "status": "ativa, todo dia",
       "titulo": "Encartes de supermercado — verificação diária",
-      "ultima": "23/12/2026, conferência da manhã feita"
+      "ultima": "23/12/2026 10:31"
     },
     {
       "detalhe": "Assinaturas, armazenamento e avisos de conta. Só leitura.",
-      "proxima": "24/12 de manhã",
+      "proxima": "24/12 07:44",
       "status": "ativa",
       "titulo": "Resumo diário do Gmail",
-      "ultima": "23/12/2026"
+      "ultima": "23/12/2026 07:45"
     },
     {
       "detalhe": "Facebook e TikTok conferidos hoje. X segue bloqueado para curtidas; muse-xkit lê link público, não curtidas.",
-      "proxima": "24/12 de manhã",
+      "proxima": "24/12 10:11",
       "status": "ativa, X bloqueado",
       "titulo": "Curtidas do X, Facebook e TikTok",
-      "ultima": "23/12/2026"
+      "ultima": "23/12/2026 10:15"
     },
     {
       "detalhe": "Avisa só se tiver comentário novo que interesse.",
-      "proxima": "23/12 no fim da tarde",
+      "proxima": "23/12 19:51",
       "status": "ativa",
       "titulo": "Comentários nas tuas publicações",
-      "ultima": "22/12/2026"
+      "ultima": "22/12/2026 19:56"
     },
     {
       "detalhe": "Só o item mais novo, com print real e tua aprovação. muse-xkit ajuda a ler link, mas não mostra a aba Reposts.",
-      "proxima": "23/12 no fim da tarde",
+      "proxima": "23/12 17:38",
       "status": "ativa, X bloqueado",
       "titulo": "X para Facebook",
-      "ultima": "23/12/2026 de manhã, inconclusiva"
+      "ultima": "23/12/2026 09:25"
     },
     {
       "detalhe": "Script de olho em congelamento de vaga e não reposição. Nada posta sem tua aprovação.",
-      "proxima": "24/12 de manhã",
+      "proxima": "24/12 09:40",
       "status": "ativa",
       "titulo": "Corte silencioso por IA",
-      "ultima": "23/12/2026, sem sinal novo confirmado"
+      "ultima": "23/12/2026 09:42"
     },
     {
       "detalhe": "Conferir se a previsão de +10 mil a +60 mil acertou.",
-      "proxima": "30/12/2026, mês de novembro",
+      "proxima": "24/12 09:15",
       "status": "aguardando divulgação",
       "titulo": "Novo CAGED",
-      "ultima": "outubro/2026: +3.271"
+      "ultima": "09/12/2026 11:39"
     },
     {
       "detalhe": "Só curso gratuito, em São Leopoldo e com turma de manhã.",
-      "proxima": "segunda-feira",
+      "proxima": "28/12 09:15",
       "status": "ativa",
       "titulo": "Cursos gratuitos de ofício manual de manhã",
-      "ultima": "22/12/2026, sem turma nova"
+      "ultima": "21/12/2026 09:16"
     },
     {
       "detalhe": "Semana nova entra sem apagar as antigas. Número não confirmado nunca vira fato.",
-      "proxima": "segunda-feira",
+      "proxima": "28/12 10:48",
       "status": "ativa",
       "titulo": "Leilões de imóveis sem lance",
-      "ultima": "semana de 14 a 20/12"
+      "ultima": "21/12/2026 10:51"
     }
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
@@ -252,11 +259,11 @@
           "texto": "Adicionar moradores de rua e Bolsa Família"
         },
         {
-          "feita": false,
+          "feita": true,
           "texto": "Montar telas grandes e legíveis"
         },
         {
-          "feita": false,
+          "feita": true,
           "texto": "Gravar narração com apresentador animado"
         },
         {
@@ -268,7 +275,7 @@
           "texto": "Montar vertical e capa obrigatória"
         },
         {
-          "feita": false,
+          "feita": true,
           "texto": "Conferir cada tela no tamanho de celular"
         },
         {
@@ -280,6 +287,34 @@
       "link_texto": "",
       "proximo_passo": "Terminar a gravação e te mostrar o vídeo",
       "status": "gravando agora"
+    },
+    {
+      "id": "painel-automatico",
+      "categoria": "agora",
+      "titulo": "Painel atualizando sozinho",
+      "descricao": "Tarefas e rotinas entram aqui sem tu precisar pedir atualização manual. O vigia confere as fontes a cada 5 minutos e publica só quando algo muda.",
+      "etapas": [
+        {
+          "texto": "Ligar tarefas e rotinas às fontes reais",
+          "feita": true
+        },
+        {
+          "texto": "Criar vigia automático de 5 em 5 minutos",
+          "feita": true
+        },
+        {
+          "texto": "Publicar só quando mudar e conferir ao vivo",
+          "feita": true
+        },
+        {
+          "texto": "Manter aprovações e dados privados fora da automação",
+          "feita": true
+        }
+      ],
+      "link": "https://matheusfs92.github.io/painel-acompanhamento-matheus/",
+      "link_texto": "Abrir painel",
+      "proximo_passo": "Só acompanhar: mudou a fonte, o painel muda junto",
+      "status": "automático, conferindo a cada 5 minutos"
     },
     {
       "categoria": "agora",
@@ -638,5 +673,11 @@
       "titulo": "Casos em monitoramento no emprego"
     }
   ],
-  "titulo": "Painel do Matheus"
+  "titulo": "Painel do Matheus",
+  "automacao": {
+    "ativa": true,
+    "intervalo_conferencia_minutos": 5,
+    "ultima_sincronizacao": "2026-12-23T15:03:42-03:00",
+    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
+  }
 }
