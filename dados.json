@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T15:44:05-03:00",
+  "atualizado_em": "2026-12-23T15:46:11-03:00",
   "automacao": {
     "ativa": true,
     "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos.",
@@ -778,7 +778,7 @@
     },
     {
       "categoria": "guardado",
-      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados projeção Sesc/RS e Senac/RS e relato não confirmado de layoffs na GFT em 2027. Fora dos totais até confirmar e tu autorizar.",
+      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados, projeção Sesc/RS e Senac/RS e relato não confirmado de layoffs na GFT em 2027. Fora dos totais até confirmar e tu autorizar.",
       "etapas": [
         {
           "feita": true,
