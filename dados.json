@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T14:59:07-03:00",
+  "atualizado_em": "2026-12-23T15:00:12-03:00",
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
@@ -241,7 +241,7 @@
       "categoria": "agora",
       "id": "video-educativo-2027",
       "titulo": "Vídeo educativo 2027: o freio vem antes da queda",
-      "descricao": "Explicar cenário base e ruim, juros altos, gasto, orçamento, moradores de rua e Bolsa Família. Gravando agora; publicação só depois de tu ver e aprovar.",
+      "descricao": "Vídeo de emprego e economia: explicar cenário base e ruim, juros altos, gasto, orçamento, moradores de rua e Bolsa Família. Gravando agora; publicação só depois de tu ver e aprovar.",
       "etapas": [
         {
           "feita": true,
