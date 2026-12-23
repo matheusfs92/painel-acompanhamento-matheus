@@ -43,3 +43,17 @@ Depois de atualizar o `dados.json`, publicar `index.html` e `dados.json` no GitH
    ao voltar para a aba, ao focar a janela e ao recuperar internet.
    Mostra hora da conferência e contagem para a próxima; só redesenha se
    algo mudou, preservando busca, filtro e etapas abertas.
+
+## Correção dos botões (23/12/2026, print do Matheus)
+
+- "Abrir esta tarefa" era link âncora: se a tarefa estava escondida pela
+  busca/filtro, ou o `#tarefa-...` já estava na barra, tocar não fazia nada.
+  Agora é botão que limpa busca e filtro, abre as etapas, destaca o cartão
+  e rola até ele — inclusive tocando de novo.
+- "Copiar link" podia falhar no celular e mesmo assim dizer que copiou.
+  Agora confirma no próprio botão ("✓ Link copiado") e, se o celular
+  bloquear a cópia automática, abre quadro com o texto para copiar na mão.
+- Menu de baixo (Tarefas/Rotinas/Pronto/Projetos) destrava a seção quando
+  ela está escondida pelo filtro atual.
+- Teste automatizado dos toques (abrir escondida, segundo toque, copiar,
+  cópia bloqueada, menu de baixo, link do aviso) passou antes de publicar.
