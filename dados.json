@@ -2,9 +2,9 @@
   "atualizado_em": "2026-12-23T15:44:05-03:00",
   "automacao": {
     "ativa": true,
+    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos.",
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-23T15:44:05-03:00",
-    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
+    "ultima_sincronizacao": "2026-12-23T15:44:05-03:00"
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
@@ -257,40 +257,40 @@
       "descricao": "Versão nova do vídeo de emprego e economia respondendo à objeção “umas fecham, outras abrem”: abertura e fechamento de empresas, MEI sem funcionário, saldo e rotatividade do Caged e explicação simples para leigos, mantendo moradores de rua e Bolsa Família. Publicação só depois de tu ver e aprovar.",
       "etapas": [
         {
-          "texto": "Incluir a objeção “empresas também abrem”",
-          "feita": true
+          "feita": true,
+          "texto": "Incluir a objeção “empresas também abrem”"
         },
         {
-          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade",
-          "feita": true
+          "feita": true,
+          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade"
         },
         {
-          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada",
-          "feita": true
+          "feita": true,
+          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada"
         },
         {
-          "texto": "Refazer telas grandes e legíveis",
-          "feita": true
+          "feita": true,
+          "texto": "Refazer telas grandes e legíveis"
         },
         {
-          "texto": "Regravar narração com apresentador animado",
-          "feita": true
+          "feita": true,
+          "texto": "Regravar narração com apresentador animado"
         },
         {
-          "texto": "Montar e comprimir o vídeo horizontal novo",
-          "feita": true
+          "feita": true,
+          "texto": "Montar e comprimir o vídeo horizontal novo"
         },
         {
-          "texto": "Montar vertical novo e capas obrigatórias",
-          "feita": true
+          "feita": true,
+          "texto": "Montar vertical novo e capas obrigatórias"
         },
         {
-          "texto": "Conferir quadros e telas no tamanho de celular",
-          "feita": true
+          "feita": true,
+          "texto": "Conferir quadros e telas no tamanho de celular"
         },
         {
-          "texto": "Entregar para tu ver antes de publicar",
-          "feita": false
+          "feita": false,
+          "texto": "Entregar para tu ver antes de publicar"
         }
       ],
       "id": "video-educativo-2027",
@@ -301,8 +301,8 @@
       "titulo": "Refazer vídeo educativo 2027: empresas abrindo e fechando"
     },
     {
-      "categoria": "aguardando",
-      "descricao": "Post do X com relato anônimo de layoffs, cortes e congelamento de benefícios na GFT em 2027. Verificado: sem confirmação oficial, sem número de vagas; dados oficiais da GFT mostram receita e quadro crescendo em 2026. Não entra nas 75 empresas.",
+      "categoria": "guardado",
+      "descricao": "Post do X com relato anônimo de layoffs, cortes e congelamento de benefícios na GFT em 2027. Verificado: sem confirmação oficial, sem número de vagas; dados oficiais da GFT mostram receita e quadro crescendo em 2026. Decisão tua em 23/12: só monitoramento, fora das 75 empresas e dos totais.",
       "etapas": [
         {
           "feita": true,
@@ -313,16 +313,24 @@
           "texto": "Conferir em fonte oficial da GFT e vagas abertas"
         },
         {
+          "feita": true,
+          "texto": "Tu decidir deixar em monitoramento"
+        },
+        {
           "feita": false,
-          "texto": "Matheus decide: monitoramento ou descartar"
+          "texto": "Acompanhar confirmação oficial, sindicato ou imprensa"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir se entra na lista"
         }
       ],
       "id": "gft-2027-verificacao",
       "link": "https://x.com/FelipeTechPM/status/2135518249152627139",
       "link_texto": "Abrir post no X",
-      "proximo_passo": "Decidir se GFT fica em monitoramento",
-      "status": "verificado, aguardando decisão",
-      "titulo": "Verificar post da GFT 2027 (layoffs)"
+      "proximo_passo": "Vigia acompanha confirmação de layoff",
+      "status": "só monitoramento",
+      "titulo": "GFT 2027 em monitoramento"
     },
     {
       "categoria": "agora",
@@ -770,7 +778,7 @@
     },
     {
       "categoria": "guardado",
-      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados e projeção Sesc/RS e Senac/RS. Fora dos totais até confirmar e tu autorizar.",
+      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados projeção Sesc/RS e Senac/RS e relato não confirmado de layoffs na GFT em 2027. Fora dos totais até confirmar e tu autorizar.",
       "etapas": [
         {
           "feita": true,
