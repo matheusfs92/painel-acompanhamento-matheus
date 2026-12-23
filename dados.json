@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T18:54:09-03:00",
+  "atualizado_em": "2026-12-23T18:55:02-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -246,7 +246,7 @@
         },
         {
           "texto": "Gerar imagens completas em 4 partes e resumo",
-          "feita": false
+          "feita": true
         },
         {
           "texto": "Produzir vídeo horizontal, vertical e capas",
