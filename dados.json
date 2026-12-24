@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T13:42:24-03:00",
+  "atualizado_em": "2026-12-24T14:31:26-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -240,6 +240,30 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "id": "corte-link7-video-curto",
+      "titulo": "Link 7 Vídeo curto do Corte Silencioso",
+      "descricao": "Matheus avisou em 24/12 que o cartão 7 Vídeo curto não abria no celular. A página conteudo.html existia ao vivo; reforcei o toque no cartão inteiro (filhos sem capturar o toque), coloquei endereço novo com cache-bust no link e publiquei. Conferido ao vivo: index.html idêntico ao local por MD5 e página do vídeo abrindo com o roteiro.",
+      "categoria": "concluido",
+      "status": "corrigido e verificado ao vivo",
+      "proximo_passo": "Abrir o link novo no celular e tocar no cartão 7",
+      "link": "https://matheusfs92.github.io/corte-silencioso-ia/?v=20261224link7",
+      "link_texto": "Abrir Corte Silencioso corrigido",
+      "etapas": [
+        {
+          "texto": "Conferir o cartão 7 e a página de destino",
+          "feita": true
+        },
+        {
+          "texto": "Corrigir o toque e publicar no GitHub",
+          "feita": true
+        },
+        {
+          "texto": "Verificar ao vivo com link novo",
+          "feita": true
+        }
+      ]
+    },
     {
       "categoria": "concluido",
       "descricao": "O print do post do @John280798 mostra dois posts da vavá (@avaahta): um de 02/10/2026 dizendo que o patrão demitiria todo mundo se o Lula fosse eleito, e outro de 23/12/2026 dizendo que foi demitida às 17h e estava sem palavras. Conferi os originais em 24/12: o perfil @avaahta não foi encontrado na leitura pública do X (muse-xkit/FxEmbed retornou perfil indisponível/404, e variações do @ também não abriram), e a busca na web não achou os dois posts originais. Ou seja: NÃO dá para confirmar que os posts do print existem no X agora — a conta pode ter sido apagada, renomeada ou protegida depois de viralizar, ou o print pode ser montado. O que existe confirmado é o post do John com a foto e uma republicação da mesma imagem no Facebook em 23/12 às 19:25, que só repete o print, não prova os originais.",
