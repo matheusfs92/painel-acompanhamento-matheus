@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T12:11:52-03:00",
+  "atualizado_em": "2026-12-24T12:12:31-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -305,8 +305,8 @@
       "id": "stone-demissoes-decisao",
       "link": "https://matheusfs92.github.io/emprego-no-brasil/",
       "link_texto": "Abrir Emprego no Brasil",
-      "proximo_passo": "Publicar X e YouTube no navegador logado",
-      "status": "site, Facebook e Instagram publicados; faltam X e YouTube",
+      "proximo_passo": "Confirmar no YouTube logado se o vídeo das 76 existe; se não existir, subir o arquivo pronto",
+      "status": "YouTube das 76 não confirmado no canal; faltam X e YouTube",
       "titulo": "Aplicar Stone: pacote completo 76 empresas",
       "links": [
         {
