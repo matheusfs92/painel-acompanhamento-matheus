@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T15:23:58-03:00",
+  "atualizado_em": "2026-12-24T17:33:02-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -1121,6 +1121,38 @@
       "proximo_passo": "Confirmar a matéria completa e entrar no próximo pacote como estabelecimento separado",
       "status": "guardado para o próximo pacote",
       "titulo": "Roots Açaí Café (Primavera do Leste/MT) no próximo pacote"
+    },
+    {
+      "categoria": "guardado",
+      "descricao": "Metalúrgica EDLO demitiu cerca de 30 trabalhadores das plantas de Canoas e Sapucaia do Sul/RS às vésperas do Natal, sem acerto salarial, segundo o Sindicato dos Metalúrgicos de Canoas e Nova Santa Rita (post de 23/12/2026); empresa em recuperação judicial. Sinal pego pelo script vigia-regionais (abc+ via Google News, 24/12) e nome confirmado na fonte do sindicato. Decisão tua em 24/12: guardar para o próximo pacote, sem somar nas 76 empresas nem nas vagas. Ao montar o pacote, confirmar a matéria completa e a cidade exata das demissões.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Script vigia-regionais pegou o sinal (abc+, 24/12)"
+        },
+        {
+          "feita": true,
+          "texto": "Nome confirmado na fonte do sindicato: EDLO, cerca de 30 demitidos"
+        },
+        {
+          "feita": true,
+          "texto": "Tu decidir guardar para o próximo pacote, sem somar"
+        },
+        {
+          "feita": false,
+          "texto": "Confirmar matéria completa e cidade exata ao montar o pacote"
+        },
+        {
+          "feita": false,
+          "texto": "Montar o próximo pacote e publicar com tua autorização"
+        }
+      ],
+      "id": "edlo-canoas-proximo-pacote",
+      "link": "https://www.instagram.com/p/DhUG3EFNPk2/",
+      "link_texto": "Ver a fonte do sindicato",
+      "proximo_passo": "Entrar no próximo pacote, confirmando matéria completa e cidade exata",
+      "status": "guardado para o próximo pacote",
+      "titulo": "Metalúrgica EDLO (Canoas/Sapucaia do Sul) no próximo pacote"
     },
     {
       "categoria": "guardado",
