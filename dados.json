@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-23T19:54:15-03:00",
+  "atualizado_em": "2026-12-23T22:50:12-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-23T19:54:14-03:00",
+    "ultima_sincronizacao": "2026-12-23T22:50:12-03:00",
     "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
@@ -143,14 +143,14 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "23/12/2026 19:54"
+      "ultima": "23/12/2026 22:50"
     },
     {
       "detalhe": "76 empresas, cerca de 24.084 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
       "proxima": "24/12 10:48",
       "status": "ativa",
       "titulo": "Varredura de empresas fechando e demitindo",
-      "ultima": "23/12/2026 18:53"
+      "ultima": "23/12/2026 22:50"
     },
     {
       "detalhe": "Coletor automático às 23:30, 04:30 e 09:00; Muse confere fontes e site todo dia por volta das 10:11 e completa o que o script não pega. Hoje no site: 63 encartes, 67 cópias guardadas e 244 preços. Encarte vencido nunca é apagado.",
@@ -900,7 +900,35 @@
     },
     {
       "categoria": "guardado",
-      "descricao": "FS, Cocamar e Soli3 como candidatas a “Quem investiu”, MBRF guardada também. Agross segue como promessa. Nada aplicado ainda: Quem investiu segue 29 e Promessas 24.",
+      "descricao": "Grupo Frigorífico Juscimeira (Juscimeira/MT) entrou em recuperação judicial: edital em 21/12/2026, dívida sujeita de 12,2 milhões de reais, plano em 60 dias e execuções suspensas por 180 dias. Não é demissão nem fechamento; vagas não informadas. Decisão tua em 23/12: só monitoramento, fora das 76 empresas e dos totais.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Registrar a recuperação judicial e a fonte"
+        },
+        {
+          "feita": true,
+          "texto": "Tu decidir deixar em monitoramento"
+        },
+        {
+          "feita": false,
+          "texto": "Acompanhar plano, falência, fechamento ou demissões"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir se entra na lista"
+        }
+      ],
+      "id": "frigorifico-juscimeira-monitoramento",
+      "link": "https://meatindustry.pro/es/brasil-grupo-juscimeira-recuperacion-judicial/",
+      "link_texto": "Ver a fonte do caso",
+      "proximo_passo": "Vigia acompanha se virar falência, fechamento ou demissão",
+      "status": "só monitoramento",
+      "titulo": "Frigorífico Juscimeira em monitoramento"
+    },
+    {
+      "categoria": "guardado",
+      "descricao": "FS, Cocamar e Soli3 como candidatas a “Quem investiu”, MBRF guardada também. Agross segue como promessa. As promessas do CZPE ficaram guardadas em tarefa própria para o mesmo próximo pacote. Nada aplicado ainda: Quem investiu segue 29 e Promessas 24.",
       "etapas": [
         {
           "feita": true,
@@ -928,6 +956,34 @@
     },
     {
       "categoria": "guardado",
+      "descricao": "Candidatas a Promessas confirmadas na fonte oficial do MDIC/gov.br (reunião do CZPE de 18/12/2026): Voltalia em Pecém/CE, FRV X Pecém (H2 Cumbuco), Hyfarm em Bacabeira/MA, ArcelorMittal na ZPE do Ceará e Miranda Carnaúba em Parnaíba/PI. São valores e empregos previstos, nada executado ainda. Decisão tua em 23/12: guardar para o próximo pacote, junto de FS, Cocamar, Soli3 e MBRF. Nada aplicado: Promessas segue 24 e Quem investiu segue 29. A H2X, que já está nas promessas, teve instalação autorizada e tem divergência de empregos na operação para corrigir só quando o pacote for montado.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Confirmar as candidatas na fonte oficial do MDIC/gov.br"
+        },
+        {
+          "feita": true,
+          "texto": "Tu decidir guardar para o próximo pacote"
+        },
+        {
+          "feita": false,
+          "texto": "Montar o próximo pacote do emprego com FS, Cocamar, Soli3 e MBRF"
+        },
+        {
+          "feita": false,
+          "texto": "Publicar com tua autorização"
+        }
+      ],
+      "id": "promessas-czpe-proximo-pacote",
+      "link": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/czpe-aprova-projeto-de-r-5-5-bi-em-hidrogenio-verde-e-autoriza-instalacao-de-empreendimentos-que-somam-r-202-bi",
+      "link_texto": "Ver a fonte oficial do MDIC",
+      "proximo_passo": "Entrar no próximo pacote como Promessas",
+      "status": "guardado para o próximo pacote",
+      "titulo": "Promessas do CZPE no próximo pacote"
+    },
+    {
+      "categoria": "guardado",
       "descricao": "Provavelmente Tromink, mas sem confirmação oficial do número. Não entra na lista nem soma vagas enquanto não confirmar.",
       "etapas": [
         {
@@ -952,7 +1008,7 @@
     },
     {
       "categoria": "guardado",
-      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados, projeção Sesc/RS e Senac/RS e relato não confirmado de layoffs na GFT em 2027. Fora dos totais até confirmar e tu autorizar.",
+      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados, projeção Sesc/RS e Senac/RS, relato não confirmado de layoffs na GFT em 2027 e Frigorífico Juscimeira em recuperação judicial. Fora dos totais até confirmar e tu autorizar.",
       "etapas": [
         {
           "feita": true,
