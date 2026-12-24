@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T00:53:41-03:00",
+  "atualizado_em": "2026-12-24T01:40:00-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -1068,6 +1068,34 @@
       "proximo_passo": "Buscar confirmação do sindicato, empresa ou imprensa regional",
       "status": "só monitoramento",
       "titulo": "Panambi: empresa que teria demitido cerca de 250"
+    },
+    {
+      "categoria": "guardado",
+      "descricao": "Post do Jornal Exclusivo no Facebook (23/12) sobre a JBS Couros estudar fechar o curtume de Montenegro/RS e transferir a produção ao Centro-Oeste. Análise em 24/12: a matéria do Exclusivo (22/12, citando a GZH) usa 'estaria estudando' e 'pode fechar'; a Prefeitura abriu diálogo buscando posicionamento oficial e a JBS Couros ainda não se posicionou. Sem número de vagas, sem data e sem confirmação da empresa: não é fechamento confirmado. Já estava em monitoramento; fora das 76 empresas e dos totais.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Ler o post do Facebook pelo conector"
+        },
+        {
+          "feita": true,
+          "texto": "Conferir a matéria do Exclusivo e buscar confirmação oficial"
+        },
+        {
+          "feita": false,
+          "texto": "Acompanhar posicionamento da JBS Couros, Prefeitura ou sindicato"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir se entra na lista se confirmar"
+        }
+      ],
+      "id": "jbs-couros-montenegro-analise",
+      "link": "https://exclusivo.com.br/negocios/jbs-couros-pode-fechar-unidade-no-rio-grande-do-sul/",
+      "link_texto": "Ver a matéria do Exclusivo",
+      "proximo_passo": "Vigia acompanha confirmação oficial do fechamento",
+      "status": "só monitoramento — sem confirmação oficial",
+      "titulo": "JBS Couros Montenegro/RS em monitoramento"
     },
     {
       "categoria": "guardado",
