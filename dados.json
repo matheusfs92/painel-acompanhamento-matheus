@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T14:31:26-03:00",
+  "atualizado_em": "2026-12-24T14:52:49-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -240,6 +240,36 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "categoria": "concluido",
+      "descricao": "Post em chinês de 24/12/2026, 08:30 (Brasília), lista 6 ferramentas gratuitas para a Muse: Mem0 (memória de longo prazo entre conversas), memory-curator (limpar conflitos de memória), muse-active-learning (aprender com problema difícil), find-skills (buscar skills), Daming-OS (tirar fluxo de registros de erro) e muse-agent-operations-kit (manual de erros já enfrentados). Veredito: exagerado. Ferramenta de memória/skill não muda o modelo nem faz a Muse ficar inteligente sozinha; no máximo guarda contexto e método. O muse-active-learning já foi auditado e adaptado com segurança em 23/12. Os outros 5 não foram auditados nem instalados; pela regra do Matheus, só depois de auditar a versão exata e ele aprovar. Nada instalado agora.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Ler o post pelo muse-xkit (FxEmbed, sem login)"
+        },
+        {
+          "feita": true,
+          "texto": "Traduzir e conferir a promessa contra o que já foi auditado"
+        },
+        {
+          "feita": true,
+          "texto": "Registrar veredito no painel, sem instalar nada"
+        }
+      ],
+      "id": "linwzot-6-ferramentas-verificacao",
+      "link": "https://x.com/Linwzot/status/2136061831970279693",
+      "link_texto": "Abrir post no X",
+      "links": [
+        {
+          "texto": "Abrir post no X",
+          "url": "https://x.com/Linwzot/status/2136061831970279693"
+        }
+      ],
+      "proximo_passo": "Se quiser, escolher por número qual auditar; nada instalado sem aprovação",
+      "status": "verificado: promessa exagerada, nada instalado",
+      "titulo": "Verificar X: 6 ferramentas para a Muse (@Linwzot)"
+    },
     {
       "id": "corte-link7-video-curto",
       "titulo": "Link 7 Vídeo curto do Corte Silencioso",
