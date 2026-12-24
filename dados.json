@@ -1,1186 +1,1221 @@
 {
-  "atualizado_em": "2026-12-24T12:24:49-03:00",
-  "automacao": {
-    "ativa": true,
-    "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-24T12:11:52-03:00",
-    "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
+ "atualizado_em": "2026-12-24T12:24:49-03:00",
+ "automacao": {
+  "ativa": true,
+  "intervalo_conferencia_minutos": 5,
+  "ultima_sincronizacao": "2026-12-24T12:11:52-03:00",
+  "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
+ },
+ "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
+ "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
+ "concluidos": [
+  {
+   "data": "24/12/2026",
+   "titulo": "Post do @John280798 conferido",
+   "detalhe": "Post existe mesmo: 23/12 às 19:24, texto e 1 foto, 2.431 curtidas na leitura. Conteúdo interno da foto não confirmado só pelo post."
   },
-  "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
-  "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
-  "concluidos": [
+  {
+   "data": "24/12/2026",
+   "detalhe": "Meia-verdade: faixa de 20 a 30 mil dólares é meta de 2024 para produção em escala, não preço de venda. Tesla não vende o Optimus.",
+   "titulo": "Preço do Optimus conferido"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Slide e texto com dados publicados no Facebook, Instagram e X e conferidos.",
+   "titulo": "Projeção 2027 publicada nas 3 redes"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Abrir esta tarefa agora limpa busca/filtro, abre as etapas e rola até o cartão mesmo tocando de novo. Copiar link confirma no botão e, se o celular bloquear, abre quadro para copiar na mão. Menu de baixo também destrava seção escondida pelo filtro.",
+   "titulo": "Botões do painel corrigidos"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Tarefa atual no topo, porcentagem maior, botão aprovar, histórico por dia, aviso de travado, busca fácil, link direto por tarefa e atualização sozinha a cada 30 segundos.",
+   "titulo": "Painel melhorado: as 8 melhorias"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Gerenciador de skills, aprendizado ativo e vídeo instalados em versão segura. Catálogo 6 não instalado em massa.",
+   "titulo": "Plugins 3, 4 e 5 adaptados e testados"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Original não instalado. Só leitura pública, sem usar tuas contas.",
+   "titulo": "Agent Reach adaptado sem cookie"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Auditado e testado sem login. Outras ferramentas ficam só de olho, sem instalar.",
+   "titulo": "muse-xkit em uso para ler o X"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Visíveis em Minhas notas, sem importar arquivo. Tu disse que ficou bom.",
+   "titulo": "Notas de mercado no site de encartes"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Compras dentro do cartão e sobra recalculada. Valores fora do painel público.",
+   "titulo": "Contas atualizadas"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Sinal registrado sem somar nas 75 empresas nem nas vagas.",
+   "titulo": "Angel Services em monitoramento"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Nenhuma empresa nova confirmada. Ofertas de hoje avisadas com link direto.",
+   "titulo": "Varredura e encartes de hoje conferidos"
+  },
+  {
+   "data": "23/12/2026",
+   "detalhe": "Pedidos, tarefas, porcentagens por etapa, rotinas e concluídos num site só, fácil no celular.",
+   "titulo": "Painel de acompanhamento criado"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "Facebook, Instagram, X, YouTube e site verificados. Tu postou o vertical no TikTok e Kwai.",
+   "titulo": "Pacote das 75 empresas publicado"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "8 tópicos, casos averiguados, vigia diária e seção “Onde a vaga nasce”.",
+   "titulo": "Site Corte Silencioso criado"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "Importados foram de 2 para 3 casos, sem somar empresa nem vaga.",
+   "titulo": "Trigo adicionado aos importados"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "Referendo interrompido, adiamento para 01/03/2027 segue valendo.",
+   "titulo": "Nota do STF atualizada no site do emprego"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "Fecha em janeiro de 2027, sem dia exato. Só site e dados, sem repostar.",
+   "titulo": "Data da Katy corrigida"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "Sobra, gasto por dia, fechamento do cartão dia 29 e décimo terceiro identificados.",
+   "titulo": "Excel de contas no teu Drive"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "Prints reais que tu mandou. Antigo apagado por ti no app.",
+   "titulo": "Post do Investor substituído com prints"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "Era empresa de Detroit, nos Estados Unidos. Fora da lista brasileira.",
+   "titulo": "Sinal dos 397 conferido e descartado"
+  },
+  {
+   "data": "22/12/2026",
+   "detalhe": "10 encartes novos capturados dentro do site, ordem e miniaturas corrigidas.",
+   "titulo": "Encartes reverificados e capas corrigidas"
+  }
+ ],
+ "projetos": [
+  {
+   "detalhe": "76 empresas, dados, vídeos e API pública",
+   "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+   "titulo": "Emprego no Brasil"
+  },
+  {
+   "detalhe": "Vaga que some, sinais, setores e onde a vaga nasce",
+   "link": "https://matheusfs92.github.io/corte-silencioso-ia/",
+   "titulo": "Corte Silencioso por IA"
+  },
+  {
+   "detalhe": "Aprender código, calculadoras, encartes e ferramentas",
+   "link": "https://matheusfs92.github.io/fabrica-de-scripts/",
+   "titulo": "Fábrica de Scripts"
+  },
+  {
+   "detalhe": "Encartes guardados, busca de preço e histórico",
+   "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html",
+   "titulo": "Encartes de mercados"
+  },
+  {
+   "detalhe": "Fotos, vídeos e áudios da voz dela, só no GitHub",
+   "link": "https://matheusfs92.github.io/memorial-neiva/",
+   "titulo": "Memorial Neiva"
+  }
+ ],
+ "rotinas": [
+  {
+   "detalhe": "Vigia tarefas, rotinas e arquivos. Mudou alguma fonte, ele atualiza este painel, publica e confere ao vivo sem edição manual.",
+   "proxima": "em até 5 minutos",
+   "status": "ativa, a cada 5 minutos",
+   "titulo": "Painel automático",
+   "ultima": "24/12/2026 12:11"
+  },
+  {
+   "detalhe": "76 empresas, cerca de 24.084 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
+   "proxima": "25/12 10:48",
+   "status": "ativa",
+   "titulo": "Varredura de empresas fechando e demitindo",
+   "ultima": "24/12/2026 12:11"
+  },
+  {
+   "detalhe": "Coletor automático às 23:30, 04:30 e 09:00; Muse confere fontes e site todo dia por volta das 10:11 e completa o que o script não pega. Hoje no site: 71 encartes, 75 cópias guardadas e 297 preços. Encarte vencido nunca é apagado.",
+   "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
+   "link_texto": "Abrir encartes de hoje",
+   "proxima": "coletor 24/12 23:30; conferência 25/12 10:11",
+   "status": "ativa, todo dia",
+   "titulo": "Encartes de supermercado — verificação diária",
+   "ultima": "24/12/2026 10:29"
+  },
+  {
+   "detalhe": "Assinaturas, armazenamento e avisos de conta. Só leitura.",
+   "proxima": "25/12 07:44",
+   "status": "ativa",
+   "titulo": "Resumo diário do Gmail",
+   "ultima": "24/12/2026 07:45"
+  },
+  {
+   "detalhe": "Facebook e TikTok conferidos hoje. X segue bloqueado para curtidas; muse-xkit lê link público, não curtidas.",
+   "proxima": "25/12 10:11",
+   "status": "ativa, X bloqueado",
+   "titulo": "Curtidas do X, Facebook e TikTok",
+   "ultima": "24/12/2026 10:14"
+  },
+  {
+   "detalhe": "Avisa só se tiver comentário novo que interesse.",
+   "proxima": "24/12 19:51",
+   "status": "ativa",
+   "titulo": "Comentários nas tuas publicações",
+   "ultima": "23/12/2026 19:53"
+  },
+  {
+   "detalhe": "Só o item mais novo, com print real e tua aprovação. muse-xkit ajuda a ler link, mas não mostra a aba Reposts.",
+   "proxima": "24/12 17:38",
+   "status": "ativa, X bloqueado",
+   "titulo": "X para Facebook",
+   "ultima": "24/12/2026 09:25"
+  },
+  {
+   "detalhe": "Script de olho em congelamento de vaga e não reposição. Nada posta sem tua aprovação.",
+   "proxima": "25/12 09:40",
+   "status": "ativa",
+   "titulo": "Corte silencioso por IA",
+   "ultima": "23/12/2026 09:42"
+  },
+  {
+   "detalhe": "Conferir se a previsão de +10 mil a +60 mil acertou.",
+   "proxima": "25/12 09:15",
+   "status": "aguardando divulgação",
+   "titulo": "Novo CAGED",
+   "ultima": "09/12/2026 11:39"
+  },
+  {
+   "detalhe": "Só curso gratuito, em São Leopoldo e com turma de manhã.",
+   "proxima": "28/12 09:15",
+   "status": "ativa",
+   "titulo": "Cursos gratuitos de ofício manual de manhã",
+   "ultima": "21/12/2026 09:16"
+  },
+  {
+   "detalhe": "Semana nova entra sem apagar as antigas. Número não confirmado nunca vira fato.",
+   "proxima": "28/12 10:48",
+   "status": "ativa",
+   "titulo": "Leilões de imóveis sem lance",
+   "ultima": "21/12/2026 10:51"
+  }
+ ],
+ "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
+ "tarefas": [
+  {
+   "id": "john280798-post-verificacao",
+   "categoria": "concluido",
+   "titulo": "Verificar X: post do @John280798 foi postado mesmo?",
+   "descricao": "Tu mandaste conferir se realmente foi postado. Sim: o post existe no X, do @John280798, em 23/12/2026 às 19:24 (horário de Brasília), com o texto 'Tem que ser muito desumano para rir de uma coisa dessas kkkkkkkk' e 1 foto anexada. Na leitura de 24/12 tinha 2.431 curtidas, 197 reposts, 76 respostas e 22 marcadores, e as respostas conferem com o post. Leitura pelo muse-xkit (FxEmbed, sem login). Atenção: isso confirma que o post e a foto foram publicados; o conteúdo dentro da foto (print de terceiro) não foi confirmado como verdadeiro só por estar no post.",
+   "status": "verificado: post existe mesmo",
+   "proximo_passo": "Nenhum: verificação entregue",
+   "link": "https://x.com/John280798/status/2135864133069537616",
+   "link_texto": "Abrir post no X",
+   "links": [
     {
-      "data": "24/12/2026",
-      "detalhe": "Meia-verdade: faixa de 20 a 30 mil dólares é meta de 2024 para produção em escala, não preço de venda. Tesla não vende o Optimus.",
-      "titulo": "Preço do Optimus conferido"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Slide e texto com dados publicados no Facebook, Instagram e X e conferidos.",
-      "titulo": "Projeção 2027 publicada nas 3 redes"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Abrir esta tarefa agora limpa busca/filtro, abre as etapas e rola até o cartão mesmo tocando de novo. Copiar link confirma no botão e, se o celular bloquear, abre quadro para copiar na mão. Menu de baixo também destrava seção escondida pelo filtro.",
-      "titulo": "Botões do painel corrigidos"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Tarefa atual no topo, porcentagem maior, botão aprovar, histórico por dia, aviso de travado, busca fácil, link direto por tarefa e atualização sozinha a cada 30 segundos.",
-      "titulo": "Painel melhorado: as 8 melhorias"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Gerenciador de skills, aprendizado ativo e vídeo instalados em versão segura. Catálogo 6 não instalado em massa.",
-      "titulo": "Plugins 3, 4 e 5 adaptados e testados"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Original não instalado. Só leitura pública, sem usar tuas contas.",
-      "titulo": "Agent Reach adaptado sem cookie"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Auditado e testado sem login. Outras ferramentas ficam só de olho, sem instalar.",
-      "titulo": "muse-xkit em uso para ler o X"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Visíveis em Minhas notas, sem importar arquivo. Tu disse que ficou bom.",
-      "titulo": "Notas de mercado no site de encartes"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Compras dentro do cartão e sobra recalculada. Valores fora do painel público.",
-      "titulo": "Contas atualizadas"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Sinal registrado sem somar nas 75 empresas nem nas vagas.",
-      "titulo": "Angel Services em monitoramento"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Nenhuma empresa nova confirmada. Ofertas de hoje avisadas com link direto.",
-      "titulo": "Varredura e encartes de hoje conferidos"
-    },
-    {
-      "data": "23/12/2026",
-      "detalhe": "Pedidos, tarefas, porcentagens por etapa, rotinas e concluídos num site só, fácil no celular.",
-      "titulo": "Painel de acompanhamento criado"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "Facebook, Instagram, X, YouTube e site verificados. Tu postou o vertical no TikTok e Kwai.",
-      "titulo": "Pacote das 75 empresas publicado"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "8 tópicos, casos averiguados, vigia diária e seção “Onde a vaga nasce”.",
-      "titulo": "Site Corte Silencioso criado"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "Importados foram de 2 para 3 casos, sem somar empresa nem vaga.",
-      "titulo": "Trigo adicionado aos importados"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "Referendo interrompido, adiamento para 01/03/2027 segue valendo.",
-      "titulo": "Nota do STF atualizada no site do emprego"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "Fecha em janeiro de 2027, sem dia exato. Só site e dados, sem repostar.",
-      "titulo": "Data da Katy corrigida"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "Sobra, gasto por dia, fechamento do cartão dia 29 e décimo terceiro identificados.",
-      "titulo": "Excel de contas no teu Drive"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "Prints reais que tu mandou. Antigo apagado por ti no app.",
-      "titulo": "Post do Investor substituído com prints"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "Era empresa de Detroit, nos Estados Unidos. Fora da lista brasileira.",
-      "titulo": "Sinal dos 397 conferido e descartado"
-    },
-    {
-      "data": "22/12/2026",
-      "detalhe": "10 encartes novos capturados dentro do site, ordem e miniaturas corrigidas.",
-      "titulo": "Encartes reverificados e capas corrigidas"
+     "texto": "Abrir post no X",
+     "url": "https://x.com/John280798/status/2135864133069537616"
     }
-  ],
-  "projetos": [
+   ],
+   "etapas": [
     {
-      "detalhe": "76 empresas, dados, vídeos e API pública",
-      "link": "https://matheusfs92.github.io/emprego-no-brasil/",
-      "titulo": "Emprego no Brasil"
+     "texto": "Ler o post pelo muse-xkit (FxEmbed, sem login)",
+     "feita": true
     },
     {
-      "detalhe": "Vaga que some, sinais, setores e onde a vaga nasce",
-      "link": "https://matheusfs92.github.io/corte-silencioso-ia/",
-      "titulo": "Corte Silencioso por IA"
+     "texto": "Conferir autor, data, texto, foto e respostas",
+     "feita": true
     },
     {
-      "detalhe": "Aprender código, calculadoras, encartes e ferramentas",
-      "link": "https://matheusfs92.github.io/fabrica-de-scripts/",
-      "titulo": "Fábrica de Scripts"
-    },
-    {
-      "detalhe": "Encartes guardados, busca de preço e histórico",
-      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html",
-      "titulo": "Encartes de mercados"
-    },
-    {
-      "detalhe": "Fotos, vídeos e áudios da voz dela, só no GitHub",
-      "link": "https://matheusfs92.github.io/memorial-neiva/",
-      "titulo": "Memorial Neiva"
+     "texto": "Registrar veredito no painel",
+     "feita": true
     }
-  ],
-  "rotinas": [
+   ]
+  },
+  {
+   "id": "muse-pc-mauriciouser-verificacao",
+   "categoria": "concluido",
+   "titulo": "Verificar X: Muse controlando o PC (@mauriciouser)",
+   "descricao": "Post de 23/12/2026 ensina instalar o app do Muse no PC (Mac/Windows), abrir pela bandeja/pesquisa e ligar Uso do computador para a Muse mexer no PC e editar vídeos. Verificado: verdadeiro no essencial — existe app Windows/Mac e a opção Uso do computador (Computer use) nas configurações; a Muse só controla com a permissão ligada e há apps bloqueados por segurança. Não é o atalho do navegador.",
+   "status": "verificado: verdadeiro no essencial",
+   "proximo_passo": "Se quiser, instalar o app no notebook Dell e ligar Uso do computador",
+   "link": "https://x.com/mauriciouser/status/2135815176377286785",
+   "link_texto": "Abrir post no X",
+   "etapas": [
     {
-      "detalhe": "Vigia tarefas, rotinas e arquivos. Mudou alguma fonte, ele atualiza este painel, publica e confere ao vivo sem edição manual.",
-      "proxima": "em até 5 minutos",
-      "status": "ativa, a cada 5 minutos",
-      "titulo": "Painel automático",
-      "ultima": "24/12/2026 12:11"
+     "texto": "Ler o post pelo muse-xkit (FxEmbed, sem login)",
+     "feita": true
     },
     {
-      "detalhe": "76 empresas, cerca de 24.084 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
-      "proxima": "25/12 10:48",
-      "status": "ativa",
-      "titulo": "Varredura de empresas fechando e demitindo",
-      "ultima": "24/12/2026 12:11"
+     "texto": "Conferir na documentação oficial do Muse (app Windows/Mac e Uso do computador)",
+     "feita": true
     },
     {
-      "detalhe": "Coletor automático às 23:30, 04:30 e 09:00; Muse confere fontes e site todo dia por volta das 10:11 e completa o que o script não pega. Hoje no site: 71 encartes, 75 cópias guardadas e 297 preços. Encarte vencido nunca é apagado.",
-      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
-      "link_texto": "Abrir encartes de hoje",
-      "proxima": "coletor 24/12 23:30; conferência 25/12 10:11",
-      "status": "ativa, todo dia",
-      "titulo": "Encartes de supermercado — verificação diária",
-      "ultima": "24/12/2026 10:29"
-    },
-    {
-      "detalhe": "Assinaturas, armazenamento e avisos de conta. Só leitura.",
-      "proxima": "25/12 07:44",
-      "status": "ativa",
-      "titulo": "Resumo diário do Gmail",
-      "ultima": "24/12/2026 07:45"
-    },
-    {
-      "detalhe": "Facebook e TikTok conferidos hoje. X segue bloqueado para curtidas; muse-xkit lê link público, não curtidas.",
-      "proxima": "25/12 10:11",
-      "status": "ativa, X bloqueado",
-      "titulo": "Curtidas do X, Facebook e TikTok",
-      "ultima": "24/12/2026 10:14"
-    },
-    {
-      "detalhe": "Avisa só se tiver comentário novo que interesse.",
-      "proxima": "24/12 19:51",
-      "status": "ativa",
-      "titulo": "Comentários nas tuas publicações",
-      "ultima": "23/12/2026 19:53"
-    },
-    {
-      "detalhe": "Só o item mais novo, com print real e tua aprovação. muse-xkit ajuda a ler link, mas não mostra a aba Reposts.",
-      "proxima": "24/12 17:38",
-      "status": "ativa, X bloqueado",
-      "titulo": "X para Facebook",
-      "ultima": "24/12/2026 09:25"
-    },
-    {
-      "detalhe": "Script de olho em congelamento de vaga e não reposição. Nada posta sem tua aprovação.",
-      "proxima": "25/12 09:40",
-      "status": "ativa",
-      "titulo": "Corte silencioso por IA",
-      "ultima": "23/12/2026 09:42"
-    },
-    {
-      "detalhe": "Conferir se a previsão de +10 mil a +60 mil acertou.",
-      "proxima": "25/12 09:15",
-      "status": "aguardando divulgação",
-      "titulo": "Novo CAGED",
-      "ultima": "09/12/2026 11:39"
-    },
-    {
-      "detalhe": "Só curso gratuito, em São Leopoldo e com turma de manhã.",
-      "proxima": "28/12 09:15",
-      "status": "ativa",
-      "titulo": "Cursos gratuitos de ofício manual de manhã",
-      "ultima": "21/12/2026 09:16"
-    },
-    {
-      "detalhe": "Semana nova entra sem apagar as antigas. Número não confirmado nunca vira fato.",
-      "proxima": "28/12 10:48",
-      "status": "ativa",
-      "titulo": "Leilões de imóveis sem lance",
-      "ultima": "21/12/2026 10:51"
+     "texto": "Registrar veredito no painel",
+     "feita": true
     }
-  ],
-  "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
-  "tarefas": [
+   ]
+  },
+  {
+   "categoria": "agora",
+   "descricao": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook, Instagram e YouTube publicados. Falta X no navegador logado e entregar vertical/legenda do TikTok/Kwai.",
+   "etapas": [
     {
-      "id": "muse-pc-mauriciouser-verificacao",
-      "categoria": "concluido",
-      "titulo": "Verificar X: Muse controlando o PC (@mauriciouser)",
-      "descricao": "Post de 23/12/2026 ensina instalar o app do Muse no PC (Mac/Windows), abrir pela bandeja/pesquisa e ligar Uso do computador para a Muse mexer no PC e editar vídeos. Verificado: verdadeiro no essencial — existe app Windows/Mac e a opção Uso do computador (Computer use) nas configurações; a Muse só controla com a permissão ligada e há apps bloqueados por segurança. Não é o atalho do navegador.",
-      "status": "verificado: verdadeiro no essencial",
-      "proximo_passo": "Se quiser, instalar o app no notebook Dell e ligar Uso do computador",
-      "link": "https://x.com/mauriciouser/status/2135815176377286785",
-      "link_texto": "Abrir post no X",
-      "etapas": [
-        {
-          "texto": "Ler o post pelo muse-xkit (FxEmbed, sem login)",
-          "feita": true
-        },
-        {
-          "texto": "Conferir na documentação oficial do Muse (app Windows/Mac e Uso do computador)",
-          "feita": true
-        },
-        {
-          "texto": "Registrar veredito no painel",
-          "feita": true
-        }
-      ]
+     "texto": "Script vigia pegou o sinal da Stone",
+     "feita": true
     },
     {
-      "categoria": "agora",
-      "descricao": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook, Instagram e YouTube publicados. Falta X no navegador logado e entregar vertical/legenda do TikTok/Kwai.",
-      "etapas": [
-        {
-          "texto": "Script vigia pegou o sinal da Stone",
-          "feita": true
-        },
-        {
-          "texto": "Muse conferiu na fonte do sindicato: cerca de 35 desligamentos",
-          "feita": true
-        },
-        {
-          "texto": "Fonte arquivada e pacote da esteira preparado",
-          "feita": true
-        },
-        {
-          "texto": "Tu autorizaste aplicar Stone agora",
-          "feita": true
-        },
-        {
-          "texto": "Aplicar dados oficiais: 76 empresas e ~24.084 vagas",
-          "feita": true
-        },
-        {
-          "texto": "Gerar imagens completas em 4 partes e resumo",
-          "feita": true
-        },
-        {
-          "texto": "Produzir vídeo horizontal, vertical e capas",
-          "feita": true
-        },
-        {
-          "texto": "Atualizar e conferir sites e dados ao vivo",
-          "feita": true
-        },
-        {
-          "texto": "Publicar no Facebook e Instagram",
-          "feita": true
-        },
-        {
-          "texto": "Publicar no YouTube e atualizar vídeo do site",
-          "feita": true
-        },
-        {
-          "texto": "Publicar no X",
-          "feita": false
-        },
-        {
-          "texto": "Entregar vertical e legenda para TikTok e Kwai",
-          "feita": false
-        },
-        {
-          "texto": "Conferir links e fechar o pacote",
-          "feita": false
-        }
-      ],
-      "id": "stone-demissoes-decisao",
-      "link": "https://matheusfs92.github.io/emprego-no-brasil/",
-      "link_texto": "Abrir Emprego no Brasil",
-      "proximo_passo": "Publicar as 76 no X pelo navegador logado",
-      "status": "YouTube das 76 publicado e site atualizado; falta X",
-      "titulo": "Aplicar Stone: pacote completo 76 empresas",
-      "links": [
-        {
-          "texto": "Abrir site 76",
-          "url": "https://matheusfs92.github.io/emprego-no-brasil/?v=20261224video76"
-        },
-        {
-          "texto": "Abrir Facebook imagens",
-          "url": "https://facebook.com/1695171599/posts/pfbid02HJERT1MWBFWo6ra3nGhyUtiUGsjVuLdpS218YaVHtrrCvRv76b5qFbAPD8RHbycPl/"
-        },
-        {
-          "texto": "Abrir Facebook Reel",
-          "url": "https://facebook.com/reel/1737902914415987/"
-        },
-        {
-          "texto": "Abrir Instagram carrossel",
-          "url": "https://www.instagram.com/p/DhTpdaEDvYH/"
-        },
-        {
-          "texto": "Abrir Instagram Reel",
-          "url": "https://www.instagram.com/reel/DhTs1NCviXU/"
-        },
-        {
-          "texto": "Abrir YouTube 76",
-          "url": "https://youtu.be/_I-NslI3fWI"
-        }
-      ]
+     "texto": "Muse conferiu na fonte do sindicato: cerca de 35 desligamentos",
+     "feita": true
     },
     {
-      "categoria": "concluido",
-      "descricao": "Tu mandaste conferir se é verdade. O post do @ExtPiece1 (23/12/2026) diz que Elon Musk anunciou o preço do robô humanoide Optimus entre 20 mil e 30 mil dólares. Veredito: meia-verdade. Musk falou essa faixa em outubro de 2024 como meta de longo prazo quando produzir em grande escala, não como preço de venda. A Tesla não vende o Optimus, não tem preço oficial, pré-venda nem lista de espera. Em novembro de 2026 Musk disse que provavelmente vai alugar os robôs, sem valor de aluguel. Entregas para outras empresas só no fim de 2027, segundo ele.",
-      "etapas": [
-        {
-          "texto": "Ler o post no X via muse-xkit",
-          "feita": true
-        },
-        {
-          "texto": "Conferir a faixa de 20 a 30 mil dólares na fonte",
-          "feita": true
-        },
-        {
-          "texto": "Entregar o veredito: meia-verdade, é meta antiga, não preço",
-          "feita": true
-        }
-      ],
-      "id": "optimus-preco-verificacao",
-      "link": "https://x.com/ExtPiece1/status/2135620708025679891",
-      "link_texto": "Abrir post no X",
-      "links": [
-        {
-          "texto": "Abrir post no X",
-          "url": "https://x.com/ExtPiece1/status/2135620708025679891"
-        }
-      ],
-      "proximo_passo": "Nenhum: verificação entregue",
-      "status": "verificado: meia-verdade",
-      "titulo": "Verificar X: preço do robô Optimus (@ExtPiece1)"
+     "texto": "Fonte arquivada e pacote da esteira preparado",
+     "feita": true
     },
     {
-      "categoria": "agora",
-      "descricao": "Tu pediste acompanhar este X. É teu quote de 22/12/2026 (“Quero ver 🔥”, 2 fotos) ao @investorbrasil, que diz que quando o mercado perceber o Brasil extremamente barato vai faltar papel, com juros caindo e dívida estabilizando. Leitura 23/12 via muse-xkit: teu post 0 curtidas, 0 reposts, 0 respostas; post citado 251 curtidas, 64 respostas. Sem comentários no teu post ainda.",
-      "etapas": [
-        {
-          "texto": "Ler o post e o citado via muse-xkit",
-          "feita": true
-        },
-        {
-          "texto": "Conferir comentários do teu post: nenhum ainda",
-          "feita": true
-        },
-        {
-          "texto": "Registrar no painel para acompanhar",
-          "feita": true
-        },
-        {
-          "texto": "Rechecar engajamento e comentários nos próximos dias",
-          "feita": false
-        },
-        {
-          "texto": "Avisar se aparecer comentário ou movimento relevante",
-          "feita": false
-        }
-      ],
-      "id": "acompanhar-x-investorbrasil-brasil-barato",
-      "link": "https://x.com/matheusfs1992/status/2135382357699928296",
-      "link_texto": "Abrir post no X",
-      "proximo_passo": "Rechecar comentários e engajamento",
-      "status": "acompanhando; sem comentários ainda",
-      "titulo": "Acompanhar X: Brasil barato (@investorbrasil)",
-      "links": [
-        {
-          "texto": "Abrir teu post",
-          "url": "https://x.com/matheusfs1992/status/2135382357699928296"
-        },
-        {
-          "texto": "Abrir post citado",
-          "url": "https://x.com/investorbrasil/status/2135016363575873734"
-        }
-      ]
+     "texto": "Tu autorizaste aplicar Stone agora",
+     "feita": true
     },
     {
-      "categoria": "concluido",
-      "descricao": "Site profissional para ver pedidos, tarefas, porcentagens e status num lugar só, fácil no celular.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Levantar pedidos e pendências reais"
-        },
-        {
-          "feita": true,
-          "texto": "Montar o site profissional"
-        },
-        {
-          "feita": true,
-          "texto": "Publicar no GitHub Pages"
-        },
-        {
-          "feita": true,
-          "texto": "Conferir no tamanho de celular"
-        },
-        {
-          "feita": true,
-          "texto": "Entregar o link direto"
-        }
-      ],
-      "id": "painel-acompanhamento",
-      "link": "",
-      "link_texto": "",
-      "proximo_passo": "Usar o painel e atualizar quando uma tarefa mudar",
-      "status": "concluído",
-      "titulo": "Criar este painel de acompanhamento"
+     "texto": "Aplicar dados oficiais: 76 empresas e ~24.084 vagas",
+     "feita": true
     },
     {
-      "categoria": "agora",
-      "descricao": "Tu viste a versão nova e autorizaste publicar em todas as redes, inclusive YouTube, com texto chamativo e o link do site de emprego. O vídeo responde à objeção “umas fecham, outras abrem”: CNPJ aberto não é vaga criada, saldo do Caged encolhendo e explicação simples para leigos, mantendo moradores de rua e Bolsa Família. Já publicado: YouTube, Facebook, Instagram, X.",
-      "etapas": [
-        {
-          "texto": "Incluir a objeção “empresas também abrem”",
-          "feita": true
-        },
-        {
-          "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade",
-          "feita": true
-        },
-        {
-          "texto": "Explicar para leigos: CNPJ aberto não é vaga criada",
-          "feita": true
-        },
-        {
-          "texto": "Refazer telas grandes e legíveis",
-          "feita": true
-        },
-        {
-          "texto": "Regravar narração com apresentador animado",
-          "feita": true
-        },
-        {
-          "texto": "Montar e comprimir o vídeo horizontal novo",
-          "feita": true
-        },
-        {
-          "texto": "Montar vertical novo e capas obrigatórias",
-          "feita": true
-        },
-        {
-          "texto": "Conferir quadros e telas no tamanho de celular",
-          "feita": true
-        },
-        {
-          "texto": "Entregar para tu ver e tu aprovar publicar em todas as redes",
-          "feita": true
-        },
-        {
-          "texto": "Preparar textos chamativos com o link do site de emprego",
-          "feita": true
-        },
-        {
-          "texto": "Publicar no YouTube com capa, título e descrição",
-          "feita": true
-        },
-        {
-          "texto": "Publicar no Facebook",
-          "feita": true
-        },
-        {
-          "texto": "Publicar no Instagram",
-          "feita": true
-        },
-        {
-          "texto": "Publicar no X",
-          "feita": true
-        },
-        {
-          "texto": "Entregar vertical e legenda para tu postar no TikTok e Kwai",
-          "feita": true
-        },
-        {
-          "texto": "Conferir os links e entregar o resumo das publicações",
-          "feita": false
-        }
-      ],
-      "id": "video-educativo-2027",
-      "link": "https://matheusfs92.github.io/emprego-no-brasil/",
-      "link_texto": "Abrir site de emprego",
-      "proximo_passo": "Conferir os links",
-      "status": "publicado nas redes; conferindo os links",
-      "titulo": "Publicar vídeo educativo 2027 em todas as redes",
-      "links": [
-        {
-          "texto": "Abrir YouTube",
-          "url": "https://youtu.be/lXaja_tb-Ww"
-        },
-        {
-          "texto": "Abrir Facebook",
-          "url": "https://facebook.com/reel/4190444314594118/"
-        },
-        {
-          "texto": "Abrir Instagram",
-          "url": "https://www.instagram.com/reel/DhTTx8QORdA/"
-        },
-        {
-          "texto": "Abrir X",
-          "url": "https://x.com/matheusfs1992/status/2135830691329737063"
-        },
-        {
-          "texto": "Abrir site de emprego",
-          "url": "https://matheusfs92.github.io/emprego-no-brasil/"
-        }
-      ]
+     "texto": "Gerar imagens completas em 4 partes e resumo",
+     "feita": true
     },
     {
-      "categoria": "guardado",
-      "descricao": "Post do X com relato anônimo de layoffs, cortes e congelamento de benefícios na GFT em 2027. Verificado: sem confirmação oficial, sem número de vagas; dados oficiais da GFT mostram receita e quadro crescendo em 2026. Decisão tua em 23/12: só monitoramento, fora das 75 empresas e dos totais.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Ler o post do X pelo muse-xkit"
-        },
-        {
-          "feita": true,
-          "texto": "Conferir em fonte oficial da GFT e vagas abertas"
-        },
-        {
-          "feita": true,
-          "texto": "Tu decidir deixar em monitoramento"
-        },
-        {
-          "feita": false,
-          "texto": "Acompanhar confirmação oficial, sindicato ou imprensa"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir se entra na lista"
-        }
-      ],
-      "id": "gft-2027-verificacao",
-      "link": "https://x.com/FelipeTechPM/status/2135518249152627139",
-      "link_texto": "Abrir post no X",
-      "proximo_passo": "Vigia acompanha confirmação de layoff",
-      "status": "só monitoramento",
-      "titulo": "GFT 2027 em monitoramento"
+     "texto": "Produzir vídeo horizontal, vertical e capas",
+     "feita": true
     },
     {
-      "categoria": "agora",
-      "descricao": "Tarefas e rotinas entram aqui sem tu precisar pedir atualização manual. O vigia confere as fontes a cada 5 minutos e publica só quando algo muda.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Ligar tarefas e rotinas às fontes reais"
-        },
-        {
-          "feita": true,
-          "texto": "Criar vigia automático de 5 em 5 minutos"
-        },
-        {
-          "feita": true,
-          "texto": "Publicar só quando mudar e conferir ao vivo"
-        },
-        {
-          "feita": true,
-          "texto": "Manter aprovações e dados privados fora da automação"
-        }
-      ],
-      "id": "painel-automatico",
-      "link": "https://matheusfs92.github.io/painel-acompanhamento-matheus/",
-      "link_texto": "Abrir painel",
-      "proximo_passo": "Só acompanhar: mudou a fonte, o painel muda junto",
-      "status": "automático, conferindo a cada 5 minutos",
-      "titulo": "Painel atualizando sozinho"
+     "texto": "Atualizar e conferir sites e dados ao vivo",
+     "feita": true
     },
     {
-      "categoria": "agora",
-      "descricao": "Mercados e lojas de São Leopoldo vigiados todo dia: coletor automático às 23:30, 04:30 e 09:00 e conferência da Muse por volta das 10:11, completando o que o script não pega. Hoje: 63 encartes, 67 cópias guardadas e 244 preços no site. Encarte vencido nunca é apagado.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Coletor automático rodou hoje às 06:00"
-        },
-        {
-          "feita": true,
-          "texto": "Muse conferiu fontes e completou 6 encartes que o script não pegou"
-        },
-        {
-          "feita": true,
-          "texto": "Site de encartes atualizado e conferido ao vivo hoje"
-        },
-        {
-          "feita": false,
-          "texto": "Próxima coleta automática hoje às 23:30"
-        },
-        {
-          "feita": false,
-          "texto": "Próxima conferência da Muse amanhã por volta das 10:11"
-        }
-      ],
-      "id": "encartes-mercado-monitoramento",
-      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
-      "link_texto": "Abrir encartes de hoje",
-      "proximo_passo": "Coletor hoje 23:30; conferência 24/12 10:11",
-      "status": "monitorando todo dia",
-      "titulo": "Encartes de supermercado em monitoramento"
+     "texto": "Publicar no Facebook e Instagram",
+     "feita": true
     },
     {
-      "categoria": "agora",
-      "descricao": "Relatos locais de 15 demissões alegadas de terceirizados da limpeza urbana após mobilização pelo 13º atrasado. Sem confirmação primária ainda: não entra nas 75 nem soma vagas.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Registrar o sinal e as fontes"
-        },
-        {
-          "feita": true,
-          "texto": "Tu decidir deixar em monitoramento"
-        },
-        {
-          "feita": false,
-          "texto": "Confirmar em empresa, Prefeitura, sindicato ou Justiça"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir se entra na lista"
-        }
-      ],
-      "id": "angel-services-monitoramento",
-      "link": "",
-      "link_texto": "",
-      "proximo_passo": "Vigia acompanha confirmação",
-      "status": "monitorando agora",
-      "titulo": "Angel Services (Pinhão/PR) em monitoramento"
+     "texto": "Publicar no YouTube e atualizar vídeo do site",
+     "feita": true
     },
     {
-      "categoria": "agora",
-      "descricao": "Leitura somente de link público do X, sem login. Testado nos posts da Varos e do Liam e já usado para olhar teu perfil. Não resolve repost simples nem curtidas; fato importante segue conferido na fonte.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Analisar os 6 plugins"
-        },
-        {
-          "feita": true,
-          "texto": "Auditar o código do muse-xkit"
-        },
-        {
-          "feita": true,
-          "texto": "Instalar com restrições de somente leitura"
-        },
-        {
-          "feita": true,
-          "texto": "Testar nos links da Varos e do Liam"
-        },
-        {
-          "feita": true,
-          "texto": "Começar a usar para o X"
-        },
-        {
-          "feita": false,
-          "texto": "Ficar de olho nas outras ferramentas, sem instalar sem tua aprovação"
-        }
-      ],
-      "id": "muse-xkit-x",
-      "link": "",
-      "link_texto": "",
-      "proximo_passo": "Usar no X e avisar se outra ferramenta valer a pena",
-      "status": "em uso, de olho nas outras ferramentas",
-      "titulo": "muse-xkit auditado, testado e em uso no X"
+     "texto": "Publicar no X",
+     "feita": false
     },
     {
-      "categoria": "aguardando",
-      "descricao": "Compras de mercado dentro do cartão de crédito, linhas separadas removidas e sobra recalculada. Valores pessoais ficam fora deste painel público; envio final ao Drive aguarda liberar espaço.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Lançar o total do cartão"
-        },
-        {
-          "feita": true,
-          "texto": "Tirar as linhas de mercado separadas"
-        },
-        {
-          "feita": true,
-          "texto": "Recalcular sobra e gasto por dia"
-        },
-        {
-          "feita": false,
-          "texto": "Enviar versão final ao Drive quando liberar espaço"
-        }
-      ],
-      "id": "contas-atualizadas-2312",
-      "link": "",
-      "link_texto": "",
-      "proximo_passo": "Liberar espaço no Drive para enviar a versão final",
-      "status": "atualizada, Drive aguardando espaço",
-      "titulo": "Planilha de contas atualizada"
+     "texto": "Entregar vertical e legenda para TikTok e Kwai",
+     "feita": false
     },
     {
-      "categoria": "concluido",
-      "descricao": "As duas notas de hoje aparecem em Minhas notas, sem precisar importar arquivo. Itens que a foto não mostrou não foram inventados.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Ler as notas que tu mandou"
-        },
-        {
-          "feita": true,
-          "texto": "Colocar visível no site de encartes"
-        },
-        {
-          "feita": true,
-          "texto": "Conferir ao vivo"
-        },
-        {
-          "feita": true,
-          "texto": "Tu confirmar que ficou bom"
-        }
-      ],
-      "id": "notas-mercado-site",
-      "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223compras22983#notas",
-      "link_texto": "Abrir Minhas notas",
-      "proximo_passo": "Completar itens se mandar a parte de cima da primeira nota",
-      "status": "concluído",
-      "titulo": "Notas de mercado visíveis no site de encartes"
-    },
-    {
-      "categoria": "aguardando",
-      "descricao": "Post do Facebook saiu sem print. Print real e legenda com observação do cenário brasileiro já estão prontos.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Identificar o post no X"
-        },
-        {
-          "feita": true,
-          "texto": "Capturar o print real"
-        },
-        {
-          "feita": true,
-          "texto": "Preparar legenda com observação"
-        },
-        {
-          "feita": false,
-          "texto": "Tua aprovação para substituir"
-        },
-        {
-          "feita": false,
-          "texto": "Publicar a substituição"
-        },
-        {
-          "feita": false,
-          "texto": "Apagar o antigo sem print no app"
-        }
-      ],
-      "id": "felipe-lupion-print",
-      "link": "https://x.com/FelipeLupion/status/2135112587662766184",
-      "link_texto": "Ver post original no X",
-      "proximo_passo": "Tu aprovar a substituição",
-      "status": "aguardando tua aprovação",
-      "titulo": "Substituir post do Felipe Lupion com print e observação"
-    },
-    {
-      "categoria": "aguardando",
-      "descricao": "Site novo no ar e rascunhos prontos: 4 textos de X, legenda de Facebook, legenda e carrossel de Instagram.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Criar o site Corte Silencioso"
-        },
-        {
-          "feita": true,
-          "texto": "Averiguar casos com fonte"
-        },
-        {
-          "feita": true,
-          "texto": "Preparar rascunhos das 3 redes"
-        },
-        {
-          "feita": false,
-          "texto": "Tua aprovação para postar"
-        },
-        {
-          "feita": false,
-          "texto": "Publicar nas 3 redes"
-        },
-        {
-          "feita": false,
-          "texto": "Conferir cada publicação"
-        }
-      ],
-      "id": "post-corte-silencioso",
-      "link": "https://matheusfs92.github.io/corte-silencioso-ia/",
-      "link_texto": "Abrir o site Corte Silencioso",
-      "proximo_passo": "Tu aprovar os rascunhos",
-      "status": "aguardando tua aprovação",
-      "titulo": "Postar o Corte Silencioso no X, Facebook e Instagram"
-    },
-    {
-      "categoria": "aguardando",
-      "descricao": "Nichos que crescem e coisas novas para se readequar, pensados para tuas manhãs livres e pouco dinheiro.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Buscar nichos que estão crescendo"
-        },
-        {
-          "feita": true,
-          "texto": "Adicionar “Onde a vaga nasce” no site"
-        },
-        {
-          "feita": true,
-          "texto": "Preparar o post das 3 redes"
-        },
-        {
-          "feita": false,
-          "texto": "Tua aprovação para postar"
-        },
-        {
-          "feita": false,
-          "texto": "Publicar nas 3 redes"
-        },
-        {
-          "feita": false,
-          "texto": "Conferir cada publicação"
-        }
-      ],
-      "id": "post-5-rendas",
-      "link": "https://matheusfs92.github.io/corte-silencioso-ia/onde-vaga-nasce.html",
-      "link_texto": "Abrir “Onde a vaga nasce”",
-      "proximo_passo": "Tu aprovar o post",
-      "status": "aguardando tua aprovação",
-      "titulo": "Postar “Trabalha à noite? 5 rendas possíveis pela manhã”"
-    },
-    {
-      "categoria": "aguardando",
-      "descricao": "Lista apresentada: postar corte silencioso, postar 5 rendas, substituir Felipe Lupion, vídeo curto, lista de comércios, página de reparo de roupa, acompanhar Panambi e vencimentos da planilha.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Montar a lista de ideias"
-        },
-        {
-          "feita": false,
-          "texto": "Tu escolher os números"
-        },
-        {
-          "feita": false,
-          "texto": "Executar só os escolhidos"
-        }
-      ],
-      "id": "ideias-escolha",
-      "link": "",
-      "link_texto": "",
-      "proximo_passo": "Tu dizer os números",
-      "status": "aguardando tua escolha",
-      "titulo": "Escolher as próximas ideias para fazer"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Loja fecha em 31/12/2026 após 26 anos. Entra como estabelecimento separado, sem somar nas empresas nem nas vagas.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Confirmar o fechamento na fonte"
-        },
-        {
-          "feita": true,
-          "texto": "Guardar para o próximo pacote"
-        },
-        {
-          "feita": false,
-          "texto": "Montar o próximo pacote do emprego"
-        },
-        {
-          "feita": false,
-          "texto": "Publicar com tua autorização"
-        }
-      ],
-      "id": "fabrica-calcinhas",
-      "link": "https://www.instagram.com/p/DhRc9NunHvG/",
-      "link_texto": "Ver a fonte no Instagram",
-      "proximo_passo": "Entrar no próximo pacote",
-      "status": "guardado para o próximo pacote",
-      "titulo": "Fábrica de Calcinhas (Porto Alegre) no próximo pacote"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Centro comercial atacadista com 24 lojas na BR-101 Sul, em Maracajá/SC, fechou em 06/12/2026 após mais de 15 anos. Lojistas serão realocados e as marcas seguem; vagas não informadas. Entra como estabelecimento separado no próximo pacote, sem somar nas 75 empresas nem nas vagas.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Confirmar o fechamento na fonte"
-        },
-        {
-          "feita": true,
-          "texto": "Tu decidir guardar para o próximo pacote"
-        },
-        {
-          "feita": false,
-          "texto": "Montar o próximo pacote do emprego"
-        },
-        {
-          "feita": false,
-          "texto": "Publicar com tua autorização"
-        }
-      ],
-      "id": "portal-moda-proximo-pacote",
-      "link": "https://exclusivo.com.br/comercio/apos-mais-de-15-anos-centro-comercial-com-24-lojas-fecha-as-portas/",
-      "link_texto": "Ver a fonte do fechamento",
-      "proximo_passo": "Entrar no próximo pacote como estabelecimento separado",
-      "status": "guardado para o próximo pacote",
-      "titulo": "Portal Moda Shopping (Maracajá/SC) no próximo pacote"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Cafeteria em Primavera do Leste/MT fecha as portas e coloca os equipamentos à venda (manchete do HiperNotícias via Google News, 23/12/2026). Vagas, motivo e último dia não informados; matéria completa ainda a confirmar antes do pacote. Entra como estabelecimento separado no próximo pacote (seria o 21º, depois da Fábrica de Calcinhas e do Portal Moda), sem somar nas 76 empresas nem nas vagas.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Sinal pego pelo script vigia-empresas"
-        },
-        {
-          "feita": true,
-          "texto": "Tu decidir guardar para o próximo pacote"
-        },
-        {
-          "feita": false,
-          "texto": "Confirmar a matéria completa na fonte"
-        },
-        {
-          "feita": false,
-          "texto": "Montar o próximo pacote e publicar com tua autorização"
-        }
-      ],
-      "id": "roots-acai-proximo-pacote",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0xwblkyelA1SUplaXppek9ndC13WTVhTXBoUUxkcmZVSXFoS0tlMExNME1pM0RleTdUbTJha3JkazA5NDYxZlh5YkxsRHpXSFN2MHNOdV9lU1V1R1lXbGRHZzhJQ3NDLW4zWk1BRWYwblI3VVI2aVpQRjdaZkZzaU1iUUE1Q2hfT0tOUUxVTVFyRXlKNFdwNHZwMldtT1Z3N3dYeENNbWRKMmNyVDBmYlVWQnNQQjlGTDkwem5LblBFMjhEMlYzUXltZw?oc=5",
-      "link_texto": "Ver a fonte do fechamento",
-      "proximo_passo": "Confirmar a matéria completa e entrar no próximo pacote como estabelecimento separado",
-      "status": "guardado para o próximo pacote",
-      "titulo": "Roots Açaí Café (Primavera do Leste/MT) no próximo pacote"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Projeção da Fecomércio-RS: a Lei 15.588/2026 pode fechar 13 unidades do Sesc e reduzir 14 escolas do Senac no RS a partir de 2027. É projeção, não fechamento confirmado; vagas não informadas. Fora da lista e dos totais.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Registrar a projeção e a fonte"
-        },
-        {
-          "feita": false,
-          "texto": "Acompanhar se algum fechamento se confirma"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir se entra na lista"
-        }
-      ],
-      "id": "sesc-senac-rs-monitoramento",
-      "link": "https://www.fecomercio-rs.org.br/noticiadetalhe/2026/12/16/Nova-lei-ameaca-servicos-do-Sesc-e-do-Senac-no-Rio-Grande-do-Sul-e-inviabiliza-parceria-para-recuperacao-do-Teatro-do-IPE/47385e01-e963-44b8-b090-45361e7f293f",
-      "link_texto": "Ver a fonte da projeção",
-      "proximo_passo": "Vigia acompanha confirmação de fechamento",
-      "status": "só monitoramento",
-      "titulo": "Sesc/RS e Senac/RS em monitoramento"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Grupo Frigorífico Juscimeira (Juscimeira/MT) entrou em recuperação judicial: edital em 21/12/2026, dívida sujeita de 12,2 milhões de reais, plano em 60 dias e execuções suspensas por 180 dias. Não é demissão nem fechamento; vagas não informadas. Decisão tua em 23/12: só monitoramento, fora das 76 empresas e dos totais.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Registrar a recuperação judicial e a fonte"
-        },
-        {
-          "feita": true,
-          "texto": "Tu decidir deixar em monitoramento"
-        },
-        {
-          "feita": false,
-          "texto": "Acompanhar plano, falência, fechamento ou demissões"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir se entra na lista"
-        }
-      ],
-      "id": "frigorifico-juscimeira-monitoramento",
-      "link": "https://meatindustry.pro/es/brasil-grupo-juscimeira-recuperacion-judicial/",
-      "link_texto": "Ver a fonte do caso",
-      "proximo_passo": "Vigia acompanha se virar falência, fechamento ou demissão",
-      "status": "só monitoramento",
-      "titulo": "Frigorífico Juscimeira em monitoramento"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "FS, Cocamar e Soli3 como candidatas a “Quem investiu”, MBRF guardada também. Agross segue como promessa. As promessas do CZPE ficaram guardadas em tarefa própria para o mesmo próximo pacote. Nada aplicado ainda: Quem investiu segue 29 e Promessas 24.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Confirmar os casos nas fontes"
-        },
-        {
-          "feita": true,
-          "texto": "Guardar sem aplicar"
-        },
-        {
-          "feita": false,
-          "texto": "Montar o próximo pacote do emprego"
-        },
-        {
-          "feita": false,
-          "texto": "Publicar com tua autorização"
-        }
-      ],
-      "id": "investimentos-proximo-pacote",
-      "link": "https://matheusfs92.github.io/emprego-no-brasil/",
-      "link_texto": "Abrir Emprego no Brasil",
-      "proximo_passo": "Entrar no próximo pacote",
-      "status": "guardado para o próximo pacote",
-      "titulo": "Investimentos guardados para o próximo pacote"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Candidatas a Promessas confirmadas na fonte oficial do MDIC/gov.br (reunião do CZPE de 18/12/2026): Voltalia em Pecém/CE, FRV X Pecém (H2 Cumbuco), Hyfarm em Bacabeira/MA, ArcelorMittal na ZPE do Ceará e Miranda Carnaúba em Parnaíba/PI. São valores e empregos previstos, nada executado ainda. Decisão tua em 23/12: guardar para o próximo pacote, junto de FS, Cocamar, Soli3 e MBRF. Nada aplicado: Promessas segue 24 e Quem investiu segue 29. A H2X, que já está nas promessas, teve instalação autorizada e tem divergência de empregos na operação para corrigir só quando o pacote for montado.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Confirmar as candidatas na fonte oficial do MDIC/gov.br"
-        },
-        {
-          "feita": true,
-          "texto": "Tu decidir guardar para o próximo pacote"
-        },
-        {
-          "feita": false,
-          "texto": "Montar o próximo pacote do emprego com FS, Cocamar, Soli3 e MBRF"
-        },
-        {
-          "feita": false,
-          "texto": "Publicar com tua autorização"
-        }
-      ],
-      "id": "promessas-czpe-proximo-pacote",
-      "link": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/czpe-aprova-projeto-de-r-5-5-bi-em-hidrogenio-verde-e-autoriza-instalacao-de-empreendimentos-que-somam-r-202-bi",
-      "link_texto": "Ver a fonte oficial do MDIC",
-      "proximo_passo": "Entrar no próximo pacote como Promessas",
-      "status": "guardado para o próximo pacote",
-      "titulo": "Promessas do CZPE no próximo pacote"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Provavelmente Tromink, mas sem confirmação oficial do número. Não entra na lista nem soma vagas enquanto não confirmar.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Investigar o print que tu mandou"
-        },
-        {
-          "feita": false,
-          "texto": "Confirmar empresa e número em fonte forte"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir se entra na lista"
-        }
-      ],
-      "id": "panambi-monitoramento",
-      "link": "",
-      "link_texto": "",
-      "proximo_passo": "Buscar confirmação do sindicato, empresa ou imprensa regional",
-      "status": "só monitoramento",
-      "titulo": "Panambi: empresa que teria demitido cerca de 250"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Post do Jornal Exclusivo no Facebook (23/12) sobre a JBS Couros estudar fechar o curtume de Montenegro/RS e transferir a produção ao Centro-Oeste. Análise em 24/12: a matéria do Exclusivo (22/12, citando a GZH) usa 'estaria estudando' e 'pode fechar'; a Prefeitura abriu diálogo buscando posicionamento oficial e a JBS Couros ainda não se posicionou. Sem número de vagas, sem data e sem confirmação da empresa: não é fechamento confirmado. Já estava em monitoramento; fora das 76 empresas e dos totais.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Ler o post do Facebook pelo conector"
-        },
-        {
-          "feita": true,
-          "texto": "Conferir a matéria do Exclusivo e buscar confirmação oficial"
-        },
-        {
-          "feita": false,
-          "texto": "Acompanhar posicionamento da JBS Couros, Prefeitura ou sindicato"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir se entra na lista se confirmar"
-        }
-      ],
-      "id": "jbs-couros-montenegro-analise",
-      "link": "https://exclusivo.com.br/negocios/jbs-couros-pode-fechar-unidade-no-rio-grande-do-sul/",
-      "link_texto": "Ver a matéria do Exclusivo",
-      "proximo_passo": "Vigia acompanha confirmação oficial do fechamento",
-      "status": "só monitoramento — sem confirmação oficial",
-      "titulo": "JBS Couros Montenegro/RS em monitoramento"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "Hospital Pró Matre, em Juazeiro/BA: a Secretaria de Saúde decidiu não renovar o contrato, houve protesto em 24/12/2026 e relatos de salário atrasado e rescisões vencidas sem número. O hospital segue atendendo internados; fechamento não confirmado e vagas não informadas. Decisão tua em 24/12: só monitoramento, fora das 76 empresas e dos totais. Quem pegou: script vigia-empresas; Muse confirmou na fonte.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Sinal pego pelo script vigia-empresas e confirmado na fonte"
-        },
-        {
-          "feita": true,
-          "texto": "Tu decidir deixar em monitoramento"
-        },
-        {
-          "feita": false,
-          "texto": "Acompanhar fechamento, demissões com número, falência ou recuperação judicial"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir se entra na lista se confirmar"
-        }
-      ],
-      "id": "hospital-pro-matre-monitoramento",
-      "link": "https://pretonobranco.org/2026/12/24/apos-protesto-do-hospital-pro-matre-secretaria-de-saude-de-juazeiro-se-manifesta-sobre-decisao-de-encerrar-contrato-com-a-instituicao-hospitalar/",
-      "link_texto": "Ver a fonte do caso",
-      "proximo_passo": "Vigia acompanha fechamento, demissões com número, falência ou recuperação judicial",
-      "status": "só monitoramento — sem fechamento confirmado",
-      "titulo": "Hospital Pró Matre (Juazeiro/BA) em monitoramento"
-    },
-    {
-      "categoria": "guardado",
-      "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados, projeção Sesc/RS e Senac/RS, relato não confirmado de layoffs na GFT em 2027 e Frigorífico Juscimeira em recuperação judicial e Hospital Pró Matre em Juazeiro/BA. Fora dos totais até confirmar e tu autorizar.",
-      "etapas": [
-        {
-          "feita": true,
-          "texto": "Registrar os casos"
-        },
-        {
-          "feita": false,
-          "texto": "Acompanhar confirmação"
-        },
-        {
-          "feita": false,
-          "texto": "Tu decidir cada entrada"
-        }
-      ],
-      "id": "monitoramentos-emprego",
-      "link": "https://matheusfs92.github.io/emprego-no-brasil/",
-      "link_texto": "Abrir Emprego no Brasil",
-      "proximo_passo": "Vigia diária avisa se mudar",
-      "status": "só monitoramento",
-      "titulo": "Casos em monitoramento no emprego"
+     "texto": "Conferir links e fechar o pacote",
+     "feita": false
     }
-  ],
-  "titulo": "Painel do Matheus"
+   ],
+   "id": "stone-demissoes-decisao",
+   "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+   "link_texto": "Abrir Emprego no Brasil",
+   "proximo_passo": "Publicar as 76 no X pelo navegador logado",
+   "status": "YouTube das 76 publicado e site atualizado; falta X",
+   "titulo": "Aplicar Stone: pacote completo 76 empresas",
+   "links": [
+    {
+     "texto": "Abrir site 76",
+     "url": "https://matheusfs92.github.io/emprego-no-brasil/?v=20261224video76"
+    },
+    {
+     "texto": "Abrir Facebook imagens",
+     "url": "https://facebook.com/1695171599/posts/pfbid02HJERT1MWBFWo6ra3nGhyUtiUGsjVuLdpS218YaVHtrrCvRv76b5qFbAPD8RHbycPl/"
+    },
+    {
+     "texto": "Abrir Facebook Reel",
+     "url": "https://facebook.com/reel/1737902914415987/"
+    },
+    {
+     "texto": "Abrir Instagram carrossel",
+     "url": "https://www.instagram.com/p/DhTpdaEDvYH/"
+    },
+    {
+     "texto": "Abrir Instagram Reel",
+     "url": "https://www.instagram.com/reel/DhTs1NCviXU/"
+    },
+    {
+     "texto": "Abrir YouTube 76",
+     "url": "https://youtu.be/_I-NslI3fWI"
+    }
+   ]
+  },
+  {
+   "categoria": "concluido",
+   "descricao": "Tu mandaste conferir se é verdade. O post do @ExtPiece1 (23/12/2026) diz que Elon Musk anunciou o preço do robô humanoide Optimus entre 20 mil e 30 mil dólares. Veredito: meia-verdade. Musk falou essa faixa em outubro de 2024 como meta de longo prazo quando produzir em grande escala, não como preço de venda. A Tesla não vende o Optimus, não tem preço oficial, pré-venda nem lista de espera. Em novembro de 2026 Musk disse que provavelmente vai alugar os robôs, sem valor de aluguel. Entregas para outras empresas só no fim de 2027, segundo ele.",
+   "etapas": [
+    {
+     "texto": "Ler o post no X via muse-xkit",
+     "feita": true
+    },
+    {
+     "texto": "Conferir a faixa de 20 a 30 mil dólares na fonte",
+     "feita": true
+    },
+    {
+     "texto": "Entregar o veredito: meia-verdade, é meta antiga, não preço",
+     "feita": true
+    }
+   ],
+   "id": "optimus-preco-verificacao",
+   "link": "https://x.com/ExtPiece1/status/2135620708025679891",
+   "link_texto": "Abrir post no X",
+   "links": [
+    {
+     "texto": "Abrir post no X",
+     "url": "https://x.com/ExtPiece1/status/2135620708025679891"
+    }
+   ],
+   "proximo_passo": "Nenhum: verificação entregue",
+   "status": "verificado: meia-verdade",
+   "titulo": "Verificar X: preço do robô Optimus (@ExtPiece1)"
+  },
+  {
+   "categoria": "agora",
+   "descricao": "Tu pediste acompanhar este X. É teu quote de 22/12/2026 (“Quero ver 🔥”, 2 fotos) ao @investorbrasil, que diz que quando o mercado perceber o Brasil extremamente barato vai faltar papel, com juros caindo e dívida estabilizando. Leitura 23/12 via muse-xkit: teu post 0 curtidas, 0 reposts, 0 respostas; post citado 251 curtidas, 64 respostas. Sem comentários no teu post ainda.",
+   "etapas": [
+    {
+     "texto": "Ler o post e o citado via muse-xkit",
+     "feita": true
+    },
+    {
+     "texto": "Conferir comentários do teu post: nenhum ainda",
+     "feita": true
+    },
+    {
+     "texto": "Registrar no painel para acompanhar",
+     "feita": true
+    },
+    {
+     "texto": "Rechecar engajamento e comentários nos próximos dias",
+     "feita": false
+    },
+    {
+     "texto": "Avisar se aparecer comentário ou movimento relevante",
+     "feita": false
+    }
+   ],
+   "id": "acompanhar-x-investorbrasil-brasil-barato",
+   "link": "https://x.com/matheusfs1992/status/2135382357699928296",
+   "link_texto": "Abrir post no X",
+   "proximo_passo": "Rechecar comentários e engajamento",
+   "status": "acompanhando; sem comentários ainda",
+   "titulo": "Acompanhar X: Brasil barato (@investorbrasil)",
+   "links": [
+    {
+     "texto": "Abrir teu post",
+     "url": "https://x.com/matheusfs1992/status/2135382357699928296"
+    },
+    {
+     "texto": "Abrir post citado",
+     "url": "https://x.com/investorbrasil/status/2135016363575873734"
+    }
+   ]
+  },
+  {
+   "categoria": "concluido",
+   "descricao": "Site profissional para ver pedidos, tarefas, porcentagens e status num lugar só, fácil no celular.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Levantar pedidos e pendências reais"
+    },
+    {
+     "feita": true,
+     "texto": "Montar o site profissional"
+    },
+    {
+     "feita": true,
+     "texto": "Publicar no GitHub Pages"
+    },
+    {
+     "feita": true,
+     "texto": "Conferir no tamanho de celular"
+    },
+    {
+     "feita": true,
+     "texto": "Entregar o link direto"
+    }
+   ],
+   "id": "painel-acompanhamento",
+   "link": "",
+   "link_texto": "",
+   "proximo_passo": "Usar o painel e atualizar quando uma tarefa mudar",
+   "status": "concluído",
+   "titulo": "Criar este painel de acompanhamento"
+  },
+  {
+   "categoria": "agora",
+   "descricao": "Tu viste a versão nova e autorizaste publicar em todas as redes, inclusive YouTube, com texto chamativo e o link do site de emprego. O vídeo responde à objeção “umas fecham, outras abrem”: CNPJ aberto não é vaga criada, saldo do Caged encolhendo e explicação simples para leigos, mantendo moradores de rua e Bolsa Família. Já publicado: YouTube, Facebook, Instagram, X.",
+   "etapas": [
+    {
+     "texto": "Incluir a objeção “empresas também abrem”",
+     "feita": true
+    },
+    {
+     "texto": "Incluir abertura, fechamento, saldo do Caged e rotatividade",
+     "feita": true
+    },
+    {
+     "texto": "Explicar para leigos: CNPJ aberto não é vaga criada",
+     "feita": true
+    },
+    {
+     "texto": "Refazer telas grandes e legíveis",
+     "feita": true
+    },
+    {
+     "texto": "Regravar narração com apresentador animado",
+     "feita": true
+    },
+    {
+     "texto": "Montar e comprimir o vídeo horizontal novo",
+     "feita": true
+    },
+    {
+     "texto": "Montar vertical novo e capas obrigatórias",
+     "feita": true
+    },
+    {
+     "texto": "Conferir quadros e telas no tamanho de celular",
+     "feita": true
+    },
+    {
+     "texto": "Entregar para tu ver e tu aprovar publicar em todas as redes",
+     "feita": true
+    },
+    {
+     "texto": "Preparar textos chamativos com o link do site de emprego",
+     "feita": true
+    },
+    {
+     "texto": "Publicar no YouTube com capa, título e descrição",
+     "feita": true
+    },
+    {
+     "texto": "Publicar no Facebook",
+     "feita": true
+    },
+    {
+     "texto": "Publicar no Instagram",
+     "feita": true
+    },
+    {
+     "texto": "Publicar no X",
+     "feita": true
+    },
+    {
+     "texto": "Entregar vertical e legenda para tu postar no TikTok e Kwai",
+     "feita": true
+    },
+    {
+     "texto": "Conferir os links e entregar o resumo das publicações",
+     "feita": false
+    }
+   ],
+   "id": "video-educativo-2027",
+   "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+   "link_texto": "Abrir site de emprego",
+   "proximo_passo": "Conferir os links",
+   "status": "publicado nas redes; conferindo os links",
+   "titulo": "Publicar vídeo educativo 2027 em todas as redes",
+   "links": [
+    {
+     "texto": "Abrir YouTube",
+     "url": "https://youtu.be/lXaja_tb-Ww"
+    },
+    {
+     "texto": "Abrir Facebook",
+     "url": "https://facebook.com/reel/4190444314594118/"
+    },
+    {
+     "texto": "Abrir Instagram",
+     "url": "https://www.instagram.com/reel/DhTTx8QORdA/"
+    },
+    {
+     "texto": "Abrir X",
+     "url": "https://x.com/matheusfs1992/status/2135830691329737063"
+    },
+    {
+     "texto": "Abrir site de emprego",
+     "url": "https://matheusfs92.github.io/emprego-no-brasil/"
+    }
+   ]
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Post do X com relato anônimo de layoffs, cortes e congelamento de benefícios na GFT em 2027. Verificado: sem confirmação oficial, sem número de vagas; dados oficiais da GFT mostram receita e quadro crescendo em 2026. Decisão tua em 23/12: só monitoramento, fora das 75 empresas e dos totais.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Ler o post do X pelo muse-xkit"
+    },
+    {
+     "feita": true,
+     "texto": "Conferir em fonte oficial da GFT e vagas abertas"
+    },
+    {
+     "feita": true,
+     "texto": "Tu decidir deixar em monitoramento"
+    },
+    {
+     "feita": false,
+     "texto": "Acompanhar confirmação oficial, sindicato ou imprensa"
+    },
+    {
+     "feita": false,
+     "texto": "Tu decidir se entra na lista"
+    }
+   ],
+   "id": "gft-2027-verificacao",
+   "link": "https://x.com/FelipeTechPM/status/2135518249152627139",
+   "link_texto": "Abrir post no X",
+   "proximo_passo": "Vigia acompanha confirmação de layoff",
+   "status": "só monitoramento",
+   "titulo": "GFT 2027 em monitoramento"
+  },
+  {
+   "categoria": "agora",
+   "descricao": "Tarefas e rotinas entram aqui sem tu precisar pedir atualização manual. O vigia confere as fontes a cada 5 minutos e publica só quando algo muda.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Ligar tarefas e rotinas às fontes reais"
+    },
+    {
+     "feita": true,
+     "texto": "Criar vigia automático de 5 em 5 minutos"
+    },
+    {
+     "feita": true,
+     "texto": "Publicar só quando mudar e conferir ao vivo"
+    },
+    {
+     "feita": true,
+     "texto": "Manter aprovações e dados privados fora da automação"
+    }
+   ],
+   "id": "painel-automatico",
+   "link": "https://matheusfs92.github.io/painel-acompanhamento-matheus/",
+   "link_texto": "Abrir painel",
+   "proximo_passo": "Só acompanhar: mudou a fonte, o painel muda junto",
+   "status": "automático, conferindo a cada 5 minutos",
+   "titulo": "Painel atualizando sozinho"
+  },
+  {
+   "categoria": "agora",
+   "descricao": "Mercados e lojas de São Leopoldo vigiados todo dia: coletor automático às 23:30, 04:30 e 09:00 e conferência da Muse por volta das 10:11, completando o que o script não pega. Hoje: 63 encartes, 67 cópias guardadas e 244 preços no site. Encarte vencido nunca é apagado.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Coletor automático rodou hoje às 06:00"
+    },
+    {
+     "feita": true,
+     "texto": "Muse conferiu fontes e completou 6 encartes que o script não pegou"
+    },
+    {
+     "feita": true,
+     "texto": "Site de encartes atualizado e conferido ao vivo hoje"
+    },
+    {
+     "feita": false,
+     "texto": "Próxima coleta automática hoje às 23:30"
+    },
+    {
+     "feita": false,
+     "texto": "Próxima conferência da Muse amanhã por volta das 10:11"
+    }
+   ],
+   "id": "encartes-mercado-monitoramento",
+   "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223vigia3",
+   "link_texto": "Abrir encartes de hoje",
+   "proximo_passo": "Coletor hoje 23:30; conferência 24/12 10:11",
+   "status": "monitorando todo dia",
+   "titulo": "Encartes de supermercado em monitoramento"
+  },
+  {
+   "categoria": "agora",
+   "descricao": "Relatos locais de 15 demissões alegadas de terceirizados da limpeza urbana após mobilização pelo 13º atrasado. Sem confirmação primária ainda: não entra nas 75 nem soma vagas.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Registrar o sinal e as fontes"
+    },
+    {
+     "feita": true,
+     "texto": "Tu decidir deixar em monitoramento"
+    },
+    {
+     "feita": false,
+     "texto": "Confirmar em empresa, Prefeitura, sindicato ou Justiça"
+    },
+    {
+     "feita": false,
+     "texto": "Tu decidir se entra na lista"
+    }
+   ],
+   "id": "angel-services-monitoramento",
+   "link": "",
+   "link_texto": "",
+   "proximo_passo": "Vigia acompanha confirmação",
+   "status": "monitorando agora",
+   "titulo": "Angel Services (Pinhão/PR) em monitoramento"
+  },
+  {
+   "categoria": "agora",
+   "descricao": "Leitura somente de link público do X, sem login. Testado nos posts da Varos e do Liam e já usado para olhar teu perfil. Não resolve repost simples nem curtidas; fato importante segue conferido na fonte.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Analisar os 6 plugins"
+    },
+    {
+     "feita": true,
+     "texto": "Auditar o código do muse-xkit"
+    },
+    {
+     "feita": true,
+     "texto": "Instalar com restrições de somente leitura"
+    },
+    {
+     "feita": true,
+     "texto": "Testar nos links da Varos e do Liam"
+    },
+    {
+     "feita": true,
+     "texto": "Começar a usar para o X"
+    },
+    {
+     "feita": false,
+     "texto": "Ficar de olho nas outras ferramentas, sem instalar sem tua aprovação"
+    }
+   ],
+   "id": "muse-xkit-x",
+   "link": "",
+   "link_texto": "",
+   "proximo_passo": "Usar no X e avisar se outra ferramenta valer a pena",
+   "status": "em uso, de olho nas outras ferramentas",
+   "titulo": "muse-xkit auditado, testado e em uso no X"
+  },
+  {
+   "categoria": "aguardando",
+   "descricao": "Compras de mercado dentro do cartão de crédito, linhas separadas removidas e sobra recalculada. Valores pessoais ficam fora deste painel público; envio final ao Drive aguarda liberar espaço.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Lançar o total do cartão"
+    },
+    {
+     "feita": true,
+     "texto": "Tirar as linhas de mercado separadas"
+    },
+    {
+     "feita": true,
+     "texto": "Recalcular sobra e gasto por dia"
+    },
+    {
+     "feita": false,
+     "texto": "Enviar versão final ao Drive quando liberar espaço"
+    }
+   ],
+   "id": "contas-atualizadas-2312",
+   "link": "",
+   "link_texto": "",
+   "proximo_passo": "Liberar espaço no Drive para enviar a versão final",
+   "status": "atualizada, Drive aguardando espaço",
+   "titulo": "Planilha de contas atualizada"
+  },
+  {
+   "categoria": "concluido",
+   "descricao": "As duas notas de hoje aparecem em Minhas notas, sem precisar importar arquivo. Itens que a foto não mostrou não foram inventados.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Ler as notas que tu mandou"
+    },
+    {
+     "feita": true,
+     "texto": "Colocar visível no site de encartes"
+    },
+    {
+     "feita": true,
+     "texto": "Conferir ao vivo"
+    },
+    {
+     "feita": true,
+     "texto": "Tu confirmar que ficou bom"
+    }
+   ],
+   "id": "notas-mercado-site",
+   "link": "https://matheusfs92.github.io/fabrica-de-scripts/encartes-mercados.html?v=20261223compras22983#notas",
+   "link_texto": "Abrir Minhas notas",
+   "proximo_passo": "Completar itens se mandar a parte de cima da primeira nota",
+   "status": "concluído",
+   "titulo": "Notas de mercado visíveis no site de encartes"
+  },
+  {
+   "categoria": "aguardando",
+   "descricao": "Post do Facebook saiu sem print. Print real e legenda com observação do cenário brasileiro já estão prontos.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Identificar o post no X"
+    },
+    {
+     "feita": true,
+     "texto": "Capturar o print real"
+    },
+    {
+     "feita": true,
+     "texto": "Preparar legenda com observação"
+    },
+    {
+     "feita": false,
+     "texto": "Tua aprovação para substituir"
+    },
+    {
+     "feita": false,
+     "texto": "Publicar a substituição"
+    },
+    {
+     "feita": false,
+     "texto": "Apagar o antigo sem print no app"
+    }
+   ],
+   "id": "felipe-lupion-print",
+   "link": "https://x.com/FelipeLupion/status/2135112587662766184",
+   "link_texto": "Ver post original no X",
+   "proximo_passo": "Tu aprovar a substituição",
+   "status": "aguardando tua aprovação",
+   "titulo": "Substituir post do Felipe Lupion com print e observação"
+  },
+  {
+   "categoria": "aguardando",
+   "descricao": "Site novo no ar e rascunhos prontos: 4 textos de X, legenda de Facebook, legenda e carrossel de Instagram.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Criar o site Corte Silencioso"
+    },
+    {
+     "feita": true,
+     "texto": "Averiguar casos com fonte"
+    },
+    {
+     "feita": true,
+     "texto": "Preparar rascunhos das 3 redes"
+    },
+    {
+     "feita": false,
+     "texto": "Tua aprovação para postar"
+    },
+    {
+     "feita": false,
+     "texto": "Publicar nas 3 redes"
+    },
+    {
+     "feita": false,
+     "texto": "Conferir cada publicação"
+    }
+   ],
+   "id": "post-corte-silencioso",
+   "link": "https://matheusfs92.github.io/corte-silencioso-ia/",
+   "link_texto": "Abrir o site Corte Silencioso",
+   "proximo_passo": "Tu aprovar os rascunhos",
+   "status": "aguardando tua aprovação",
+   "titulo": "Postar o Corte Silencioso no X, Facebook e Instagram"
+  },
+  {
+   "categoria": "aguardando",
+   "descricao": "Nichos que crescem e coisas novas para se readequar, pensados para tuas manhãs livres e pouco dinheiro.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Buscar nichos que estão crescendo"
+    },
+    {
+     "feita": true,
+     "texto": "Adicionar “Onde a vaga nasce” no site"
+    },
+    {
+     "feita": true,
+     "texto": "Preparar o post das 3 redes"
+    },
+    {
+     "feita": false,
+     "texto": "Tua aprovação para postar"
+    },
+    {
+     "feita": false,
+     "texto": "Publicar nas 3 redes"
+    },
+    {
+     "feita": false,
+     "texto": "Conferir cada publicação"
+    }
+   ],
+   "id": "post-5-rendas",
+   "link": "https://matheusfs92.github.io/corte-silencioso-ia/onde-vaga-nasce.html",
+   "link_texto": "Abrir “Onde a vaga nasce”",
+   "proximo_passo": "Tu aprovar o post",
+   "status": "aguardando tua aprovação",
+   "titulo": "Postar “Trabalha à noite? 5 rendas possíveis pela manhã”"
+  },
+  {
+   "categoria": "aguardando",
+   "descricao": "Lista apresentada: postar corte silencioso, postar 5 rendas, substituir Felipe Lupion, vídeo curto, lista de comércios, página de reparo de roupa, acompanhar Panambi e vencimentos da planilha.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Montar a lista de ideias"
+    },
+    {
+     "feita": false,
+     "texto": "Tu escolher os números"
+    },
+    {
+     "feita": false,
+     "texto": "Executar só os escolhidos"
+    }
+   ],
+   "id": "ideias-escolha",
+   "link": "",
+   "link_texto": "",
+   "proximo_passo": "Tu dizer os números",
+   "status": "aguardando tua escolha",
+   "titulo": "Escolher as próximas ideias para fazer"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Loja fecha em 31/12/2026 após 26 anos. Entra como estabelecimento separado, sem somar nas empresas nem nas vagas.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Confirmar o fechamento na fonte"
+    },
+    {
+     "feita": true,
+     "texto": "Guardar para o próximo pacote"
+    },
+    {
+     "feita": false,
+     "texto": "Montar o próximo pacote do emprego"
+    },
+    {
+     "feita": false,
+     "texto": "Publicar com tua autorização"
+    }
+   ],
+   "id": "fabrica-calcinhas",
+   "link": "https://www.instagram.com/p/DhRc9NunHvG/",
+   "link_texto": "Ver a fonte no Instagram",
+   "proximo_passo": "Entrar no próximo pacote",
+   "status": "guardado para o próximo pacote",
+   "titulo": "Fábrica de Calcinhas (Porto Alegre) no próximo pacote"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Centro comercial atacadista com 24 lojas na BR-101 Sul, em Maracajá/SC, fechou em 06/12/2026 após mais de 15 anos. Lojistas serão realocados e as marcas seguem; vagas não informadas. Entra como estabelecimento separado no próximo pacote, sem somar nas 75 empresas nem nas vagas.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Confirmar o fechamento na fonte"
+    },
+    {
+     "feita": true,
+     "texto": "Tu decidir guardar para o próximo pacote"
+    },
+    {
+     "feita": false,
+     "texto": "Montar o próximo pacote do emprego"
+    },
+    {
+     "feita": false,
+     "texto": "Publicar com tua autorização"
+    }
+   ],
+   "id": "portal-moda-proximo-pacote",
+   "link": "https://exclusivo.com.br/comercio/apos-mais-de-15-anos-centro-comercial-com-24-lojas-fecha-as-portas/",
+   "link_texto": "Ver a fonte do fechamento",
+   "proximo_passo": "Entrar no próximo pacote como estabelecimento separado",
+   "status": "guardado para o próximo pacote",
+   "titulo": "Portal Moda Shopping (Maracajá/SC) no próximo pacote"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Cafeteria em Primavera do Leste/MT fecha as portas e coloca os equipamentos à venda (manchete do HiperNotícias via Google News, 23/12/2026). Vagas, motivo e último dia não informados; matéria completa ainda a confirmar antes do pacote. Entra como estabelecimento separado no próximo pacote (seria o 21º, depois da Fábrica de Calcinhas e do Portal Moda), sem somar nas 76 empresas nem nas vagas.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Sinal pego pelo script vigia-empresas"
+    },
+    {
+     "feita": true,
+     "texto": "Tu decidir guardar para o próximo pacote"
+    },
+    {
+     "feita": false,
+     "texto": "Confirmar a matéria completa na fonte"
+    },
+    {
+     "feita": false,
+     "texto": "Montar o próximo pacote e publicar com tua autorização"
+    }
+   ],
+   "id": "roots-acai-proximo-pacote",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0xwblkyelA1SUplaXppek9ndC13WTVhTXBoUUxkcmZVSXFoS0tlMExNME1pM0RleTdUbTJha3JkazA5NDYxZlh5YkxsRHpXSFN2MHNOdV9lU1V1R1lXbGRHZzhJQ3NDLW4zWk1BRWYwblI3VVI2aVpQRjdaZkZzaU1iUUE1Q2hfT0tOUUxVTVFyRXlKNFdwNHZwMldtT1Z3N3dYeENNbWRKMmNyVDBmYlVWQnNQQjlGTDkwem5LblBFMjhEMlYzUXltZw?oc=5",
+   "link_texto": "Ver a fonte do fechamento",
+   "proximo_passo": "Confirmar a matéria completa e entrar no próximo pacote como estabelecimento separado",
+   "status": "guardado para o próximo pacote",
+   "titulo": "Roots Açaí Café (Primavera do Leste/MT) no próximo pacote"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Projeção da Fecomércio-RS: a Lei 15.588/2026 pode fechar 13 unidades do Sesc e reduzir 14 escolas do Senac no RS a partir de 2027. É projeção, não fechamento confirmado; vagas não informadas. Fora da lista e dos totais.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Registrar a projeção e a fonte"
+    },
+    {
+     "feita": false,
+     "texto": "Acompanhar se algum fechamento se confirma"
+    },
+    {
+     "feita": false,
+     "texto": "Tu decidir se entra na lista"
+    }
+   ],
+   "id": "sesc-senac-rs-monitoramento",
+   "link": "https://www.fecomercio-rs.org.br/noticiadetalhe/2026/12/16/Nova-lei-ameaca-servicos-do-Sesc-e-do-Senac-no-Rio-Grande-do-Sul-e-inviabiliza-parceria-para-recuperacao-do-Teatro-do-IPE/47385e01-e963-44b8-b090-45361e7f293f",
+   "link_texto": "Ver a fonte da projeção",
+   "proximo_passo": "Vigia acompanha confirmação de fechamento",
+   "status": "só monitoramento",
+   "titulo": "Sesc/RS e Senac/RS em monitoramento"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Grupo Frigorífico Juscimeira (Juscimeira/MT) entrou em recuperação judicial: edital em 21/12/2026, dívida sujeita de 12,2 milhões de reais, plano em 60 dias e execuções suspensas por 180 dias. Não é demissão nem fechamento; vagas não informadas. Decisão tua em 23/12: só monitoramento, fora das 76 empresas e dos totais.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Registrar a recuperação judicial e a fonte"
+    },
+    {
+     "feita": true,
+     "texto": "Tu decidir deixar em monitoramento"
+    },
+    {
+     "feita": false,
+     "texto": "Acompanhar plano, falência, fechamento ou demissões"
+    },
+    {
+     "feita": false,
+     "texto": "Tu decidir se entra na lista"
+    }
+   ],
+   "id": "frigorifico-juscimeira-monitoramento",
+   "link": "https://meatindustry.pro/es/brasil-grupo-juscimeira-recuperacion-judicial/",
+   "link_texto": "Ver a fonte do caso",
+   "proximo_passo": "Vigia acompanha se virar falência, fechamento ou demissão",
+   "status": "só monitoramento",
+   "titulo": "Frigorífico Juscimeira em monitoramento"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "FS, Cocamar e Soli3 como candidatas a “Quem investiu”, MBRF guardada também. Agross segue como promessa. As promessas do CZPE ficaram guardadas em tarefa própria para o mesmo próximo pacote. Nada aplicado ainda: Quem investiu segue 29 e Promessas 24.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Confirmar os casos nas fontes"
+    },
+    {
+     "feita": true,
+     "texto": "Guardar sem aplicar"
+    },
+    {
+     "feita": false,
+     "texto": "Montar o próximo pacote do emprego"
+    },
+    {
+     "feita": false,
+     "texto": "Publicar com tua autorização"
+    }
+   ],
+   "id": "investimentos-proximo-pacote",
+   "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+   "link_texto": "Abrir Emprego no Brasil",
+   "proximo_passo": "Entrar no próximo pacote",
+   "status": "guardado para o próximo pacote",
+   "titulo": "Investimentos guardados para o próximo pacote"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Candidatas a Promessas confirmadas na fonte oficial do MDIC/gov.br (reunião do CZPE de 18/12/2026): Voltalia em Pecém/CE, FRV X Pecém (H2 Cumbuco), Hyfarm em Bacabeira/MA, ArcelorMittal na ZPE do Ceará e Miranda Carnaúba em Parnaíba/PI. São valores e empregos previstos, nada executado ainda. Decisão tua em 23/12: guardar para o próximo pacote, junto de FS, Cocamar, Soli3 e MBRF. Nada aplicado: Promessas segue 24 e Quem investiu segue 29. A H2X, que já está nas promessas, teve instalação autorizada e tem divergência de empregos na operação para corrigir só quando o pacote for montado.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Confirmar as candidatas na fonte oficial do MDIC/gov.br"
+    },
+    {
+     "feita": true,
+     "texto": "Tu decidir guardar para o próximo pacote"
+    },
+    {
+     "feita": false,
+     "texto": "Montar o próximo pacote do emprego com FS, Cocamar, Soli3 e MBRF"
+    },
+    {
+     "feita": false,
+     "texto": "Publicar com tua autorização"
+    }
+   ],
+   "id": "promessas-czpe-proximo-pacote",
+   "link": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/czpe-aprova-projeto-de-r-5-5-bi-em-hidrogenio-verde-e-autoriza-instalacao-de-empreendimentos-que-somam-r-202-bi",
+   "link_texto": "Ver a fonte oficial do MDIC",
+   "proximo_passo": "Entrar no próximo pacote como Promessas",
+   "status": "guardado para o próximo pacote",
+   "titulo": "Promessas do CZPE no próximo pacote"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Provavelmente Tromink, mas sem confirmação oficial do número. Não entra na lista nem soma vagas enquanto não confirmar.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Investigar o print que tu mandou"
+    },
+    {
+     "feita": false,
+     "texto": "Confirmar empresa e número em fonte forte"
+    },
+    {
+     "feita": false,
+     "texto": "Tu decidir se entra na lista"
+    }
+   ],
+   "id": "panambi-monitoramento",
+   "link": "",
+   "link_texto": "",
+   "proximo_passo": "Buscar confirmação do sindicato, empresa ou imprensa regional",
+   "status": "só monitoramento",
+   "titulo": "Panambi: empresa que teria demitido cerca de 250"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Post do Jornal Exclusivo no Facebook (23/12) sobre a JBS Couros estudar fechar o curtume de Montenegro/RS e transferir a produção ao Centro-Oeste. Análise em 24/12: a matéria do Exclusivo (22/12, citando a GZH) usa 'estaria estudando' e 'pode fechar'; a Prefeitura abriu diálogo buscando posicionamento oficial e a JBS Couros ainda não se posicionou. Sem número de vagas, sem data e sem confirmação da empresa: não é fechamento confirmado. Já estava em monitoramento; fora das 76 empresas e dos totais.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Ler o post do Facebook pelo conector"
+    },
+    {
+     "feita": true,
+     "texto": "Conferir a matéria do Exclusivo e buscar confirmação oficial"
+    },
+    {
+     "feita": false,
+     "texto": "Acompanhar posicionamento da JBS Couros, Prefeitura ou sindicato"
+    },
+    {
+     "feita": false,
+     "texto": "Tu decidir se entra na lista se confirmar"
+    }
+   ],
+   "id": "jbs-couros-montenegro-analise",
+   "link": "https://exclusivo.com.br/negocios/jbs-couros-pode-fechar-unidade-no-rio-grande-do-sul/",
+   "link_texto": "Ver a matéria do Exclusivo",
+   "proximo_passo": "Vigia acompanha confirmação oficial do fechamento",
+   "status": "só monitoramento — sem confirmação oficial",
+   "titulo": "JBS Couros Montenegro/RS em monitoramento"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "Hospital Pró Matre, em Juazeiro/BA: a Secretaria de Saúde decidiu não renovar o contrato, houve protesto em 24/12/2026 e relatos de salário atrasado e rescisões vencidas sem número. O hospital segue atendendo internados; fechamento não confirmado e vagas não informadas. Decisão tua em 24/12: só monitoramento, fora das 76 empresas e dos totais. Quem pegou: script vigia-empresas; Muse confirmou na fonte.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Sinal pego pelo script vigia-empresas e confirmado na fonte"
+    },
+    {
+     "feita": true,
+     "texto": "Tu decidir deixar em monitoramento"
+    },
+    {
+     "feita": false,
+     "texto": "Acompanhar fechamento, demissões com número, falência ou recuperação judicial"
+    },
+    {
+     "feita": false,
+     "texto": "Tu decidir se entra na lista se confirmar"
+    }
+   ],
+   "id": "hospital-pro-matre-monitoramento",
+   "link": "https://pretonobranco.org/2026/12/24/apos-protesto-do-hospital-pro-matre-secretaria-de-saude-de-juazeiro-se-manifesta-sobre-decisao-de-encerrar-contrato-com-a-instituicao-hospitalar/",
+   "link_texto": "Ver a fonte do caso",
+   "proximo_passo": "Vigia acompanha fechamento, demissões com número, falência ou recuperação judicial",
+   "status": "só monitoramento — sem fechamento confirmado",
+   "titulo": "Hospital Pró Matre (Juazeiro/BA) em monitoramento"
+  },
+  {
+   "categoria": "guardado",
+   "descricao": "JBS Couros em Montenegro, Casa Vallena em Canela, Hospital Regional de Pelotas, indústria de calçados/importados, projeção Sesc/RS e Senac/RS, relato não confirmado de layoffs na GFT em 2027 e Frigorífico Juscimeira em recuperação judicial e Hospital Pró Matre em Juazeiro/BA. Fora dos totais até confirmar e tu autorizar.",
+   "etapas": [
+    {
+     "feita": true,
+     "texto": "Registrar os casos"
+    },
+    {
+     "feita": false,
+     "texto": "Acompanhar confirmação"
+    },
+    {
+     "feita": false,
+     "texto": "Tu decidir cada entrada"
+    }
+   ],
+   "id": "monitoramentos-emprego",
+   "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+   "link_texto": "Abrir Emprego no Brasil",
+   "proximo_passo": "Vigia diária avisa se mudar",
+   "status": "só monitoramento",
+   "titulo": "Casos em monitoramento no emprego"
+  }
+ ],
+ "titulo": "Painel do Matheus"
 }
