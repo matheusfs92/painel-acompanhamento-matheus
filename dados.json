@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T01:40:00-03:00",
+  "atualizado_em": "2026-12-24T01:40:31-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -225,6 +225,30 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "id": "muse-pc-mauriciouser-verificacao",
+      "categoria": "concluido",
+      "titulo": "Verificar X: Muse controlando o PC (@mauriciouser)",
+      "descricao": "Post de 23/12/2026 ensina instalar o app do Muse no PC (Mac/Windows), abrir pela bandeja/pesquisa e ligar Uso do computador para a Muse mexer no PC e editar vídeos. Verificado: verdadeiro no essencial — existe app Windows/Mac e a opção Uso do computador (Computer use) nas configurações; a Muse só controla com a permissão ligada e há apps bloqueados por segurança. Não é o atalho do navegador.",
+      "status": "verificado: verdadeiro no essencial",
+      "proximo_passo": "Se quiser, instalar o app no notebook Dell e ligar Uso do computador",
+      "link": "https://x.com/mauriciouser/status/2135815176377286785",
+      "link_texto": "Abrir post no X",
+      "etapas": [
+        {
+          "texto": "Ler o post pelo muse-xkit (FxEmbed, sem login)",
+          "feita": true
+        },
+        {
+          "texto": "Conferir na documentação oficial do Muse (app Windows/Mac e Uso do computador)",
+          "feita": true
+        },
+        {
+          "texto": "Registrar veredito no painel",
+          "feita": true
+        }
+      ]
+    },
     {
       "categoria": "agora",
       "descricao": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook e Instagram publicados. Faltam X e YouTube no navegador logado e entregar vertical/legenda do TikTok/Kwai.",
