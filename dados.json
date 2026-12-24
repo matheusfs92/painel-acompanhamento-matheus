@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-24T12:46:06-03:00",
+  "atualizado_em": "2026-12-24T13:42:24-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-24T12:11:52-03:00",
+    "ultima_sincronizacao": "2026-12-24T13:42:24-03:00",
     "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
@@ -11,8 +11,18 @@
   "concluidos": [
     {
       "data": "24/12/2026",
-      "titulo": "Post do @John280798 conferido",
-      "detalhe": "Post existe mesmo: 23/12 às 19:24, texto e 1 foto, 2.431 curtidas na leitura. Conteúdo interno da foto não confirmado só pelo post."
+      "titulo": "Aplicar Stone: pacote completo 76 empresas",
+      "detalhe": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook, Instagram, YouTube e X publicados. Vertical e legenda do TikTok/Kwai entregues para tu postares."
+    },
+    {
+      "data": "24/12/2026",
+      "detalhe": "X das 76 publicado em 24/12 com as 4 imagens e conferido; Facebook, Instagram e YouTube já estavam no ar e o site atualizado. Vertical/legenda TikTok/Kwai entregues.",
+      "titulo": "Pacote 76 completo nas redes"
+    },
+    {
+      "data": "24/12/2026",
+      "detalhe": "Post existe mesmo: 23/12 às 19:24, texto e 1 foto, 2.431 curtidas na leitura. Conteúdo interno da foto não confirmado só pelo post.",
+      "titulo": "Post do @John280798 conferido"
     },
     {
       "data": "24/12/2026",
@@ -153,7 +163,7 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "24/12/2026 12:11"
+      "ultima": "24/12/2026 13:42"
     },
     {
       "detalhe": "76 empresas, cerca de 24.084 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
@@ -231,12 +241,27 @@
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
     {
-      "id": "john280798-post-verificacao",
       "categoria": "concluido",
-      "titulo": "Verificar X: posts do print do @John280798 existem?",
       "descricao": "O print do post do @John280798 mostra dois posts da vavá (@avaahta): um de 02/10/2026 dizendo que o patrão demitiria todo mundo se o Lula fosse eleito, e outro de 23/12/2026 dizendo que foi demitida às 17h e estava sem palavras. Conferi os originais em 24/12: o perfil @avaahta não foi encontrado na leitura pública do X (muse-xkit/FxEmbed retornou perfil indisponível/404, e variações do @ também não abriram), e a busca na web não achou os dois posts originais. Ou seja: NÃO dá para confirmar que os posts do print existem no X agora — a conta pode ter sido apagada, renomeada ou protegida depois de viralizar, ou o print pode ser montado. O que existe confirmado é o post do John com a foto e uma republicação da mesma imagem no Facebook em 23/12 às 19:25, que só repete o print, não prova os originais.",
-      "status": "verificado: originais do print não encontrados",
-      "proximo_passo": "Nenhum: sem link original para entregar; só o post do John e a republicação no Facebook",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Ler o post do John pelo muse-xkit (FxEmbed, sem login)"
+        },
+        {
+          "feita": true,
+          "texto": "Ler o print: dois posts da vavá (@avaahta), 02/10 e 23/12/2026"
+        },
+        {
+          "feita": true,
+          "texto": "Procurar os posts originais e o perfil @avaahta no X"
+        },
+        {
+          "feita": true,
+          "texto": "Registrar veredito no painel: originais não encontrados"
+        }
+      ],
+      "id": "john280798-post-verificacao",
       "link": "https://x.com/John280798/status/2135864133069537616",
       "link_texto": "Abrir post no X",
       "links": [
@@ -249,112 +274,94 @@
           "url": "https://www.facebook.com/marcos.goodman2021/posts/pfbid02wyWvCmj1yY1kGefyYCNZiBHoe4CZbvUKBg9ug4fZBpcwrJPoUZvASydNXU9b1fWbl"
         }
       ],
-      "etapas": [
-        {
-          "texto": "Ler o post do John pelo muse-xkit (FxEmbed, sem login)",
-          "feita": true
-        },
-        {
-          "texto": "Ler o print: dois posts da vavá (@avaahta), 02/10 e 23/12/2026",
-          "feita": true
-        },
-        {
-          "texto": "Procurar os posts originais e o perfil @avaahta no X",
-          "feita": true
-        },
-        {
-          "texto": "Registrar veredito no painel: originais não encontrados",
-          "feita": true
-        }
-      ]
+      "proximo_passo": "Nenhum: sem link original para entregar; só o post do John e a republicação no Facebook",
+      "status": "verificado: originais do print não encontrados",
+      "titulo": "Verificar X: posts do print do @John280798 existem?"
     },
     {
-      "id": "muse-pc-mauriciouser-verificacao",
       "categoria": "concluido",
-      "titulo": "Verificar X: Muse controlando o PC (@mauriciouser)",
       "descricao": "Post de 23/12/2026 ensina instalar o app do Muse no PC (Mac/Windows), abrir pela bandeja/pesquisa e ligar Uso do computador para a Muse mexer no PC e editar vídeos. Verificado: verdadeiro no essencial — existe app Windows/Mac e a opção Uso do computador (Computer use) nas configurações; a Muse só controla com a permissão ligada e há apps bloqueados por segurança. Não é o atalho do navegador.",
-      "status": "verificado: verdadeiro no essencial",
-      "proximo_passo": "Se quiser, instalar o app no notebook Dell e ligar Uso do computador",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Ler o post pelo muse-xkit (FxEmbed, sem login)"
+        },
+        {
+          "feita": true,
+          "texto": "Conferir na documentação oficial do Muse (app Windows/Mac e Uso do computador)"
+        },
+        {
+          "feita": true,
+          "texto": "Registrar veredito no painel"
+        }
+      ],
+      "id": "muse-pc-mauriciouser-verificacao",
       "link": "https://x.com/mauriciouser/status/2135815176377286785",
       "link_texto": "Abrir post no X",
-      "etapas": [
-        {
-          "texto": "Ler o post pelo muse-xkit (FxEmbed, sem login)",
-          "feita": true
-        },
-        {
-          "texto": "Conferir na documentação oficial do Muse (app Windows/Mac e Uso do computador)",
-          "feita": true
-        },
-        {
-          "texto": "Registrar veredito no painel",
-          "feita": true
-        }
-      ]
+      "proximo_passo": "Se quiser, instalar o app no notebook Dell e ligar Uso do computador",
+      "status": "verificado: verdadeiro no essencial",
+      "titulo": "Verificar X: Muse controlando o PC (@mauriciouser)"
     },
     {
-      "categoria": "agora",
-      "descricao": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook, Instagram e YouTube publicados. Falta X no navegador logado e entregar vertical/legenda do TikTok/Kwai.",
+      "categoria": "concluido",
+      "descricao": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook, Instagram, YouTube e X publicados. Vertical e legenda do TikTok/Kwai entregues para tu postares.",
       "etapas": [
         {
-          "texto": "Script vigia pegou o sinal da Stone",
-          "feita": true
+          "feita": true,
+          "texto": "Script vigia pegou o sinal da Stone"
         },
         {
-          "texto": "Muse conferiu na fonte do sindicato: cerca de 35 desligamentos",
-          "feita": true
+          "feita": true,
+          "texto": "Muse conferiu na fonte do sindicato: cerca de 35 desligamentos"
         },
         {
-          "texto": "Fonte arquivada e pacote da esteira preparado",
-          "feita": true
+          "feita": true,
+          "texto": "Fonte arquivada e pacote da esteira preparado"
         },
         {
-          "texto": "Tu autorizaste aplicar Stone agora",
-          "feita": true
+          "feita": true,
+          "texto": "Tu autorizaste aplicar Stone agora"
         },
         {
-          "texto": "Aplicar dados oficiais: 76 empresas e ~24.084 vagas",
-          "feita": true
+          "feita": true,
+          "texto": "Aplicar dados oficiais: 76 empresas e ~24.084 vagas"
         },
         {
-          "texto": "Gerar imagens completas em 4 partes e resumo",
-          "feita": true
+          "feita": true,
+          "texto": "Gerar imagens completas em 4 partes e resumo"
         },
         {
-          "texto": "Produzir vídeo horizontal, vertical e capas",
-          "feita": true
+          "feita": true,
+          "texto": "Produzir vídeo horizontal, vertical e capas"
         },
         {
-          "texto": "Atualizar e conferir sites e dados ao vivo",
-          "feita": true
+          "feita": true,
+          "texto": "Atualizar e conferir sites e dados ao vivo"
         },
         {
-          "texto": "Publicar no Facebook e Instagram",
-          "feita": true
+          "feita": true,
+          "texto": "Publicar no Facebook e Instagram"
         },
         {
-          "texto": "Publicar no YouTube e atualizar vídeo do site",
-          "feita": true
+          "feita": true,
+          "texto": "Publicar no YouTube e atualizar vídeo do site"
         },
         {
-          "texto": "Publicar no X",
-          "feita": false
+          "feita": true,
+          "texto": "Publicar no X"
         },
         {
-          "texto": "Entregar vertical e legenda para TikTok e Kwai",
-          "feita": false
+          "feita": true,
+          "texto": "Entregar vertical e legenda para TikTok e Kwai"
         },
         {
-          "texto": "Conferir links e fechar o pacote",
-          "feita": false
+          "feita": true,
+          "texto": "Conferir links e fechar o pacote"
         }
       ],
       "id": "stone-demissoes-decisao",
       "link": "https://matheusfs92.github.io/emprego-no-brasil/",
       "link_texto": "Abrir Emprego no Brasil",
-      "proximo_passo": "Publicar as 76 no X pelo navegador logado",
-      "status": "YouTube das 76 publicado e site atualizado; falta X",
-      "titulo": "Aplicar Stone: pacote completo 76 empresas",
       "links": [
         {
           "texto": "Abrir site 76",
@@ -379,24 +386,31 @@
         {
           "texto": "Abrir YouTube 76",
           "url": "https://youtu.be/_I-NslI3fWI"
+        },
+        {
+          "texto": "Abrir X 76",
+          "url": "https://x.com/matheusfs1992/status/2136140243762094595"
         }
-      ]
+      ],
+      "proximo_passo": "Nada pendente neste pacote; TikTok/Kwai tu postas com o vertical entregue",
+      "status": "Pacote 76 completo: X publicado e conferido",
+      "titulo": "Aplicar Stone: pacote completo 76 empresas"
     },
     {
       "categoria": "concluido",
       "descricao": "Tu mandaste conferir se é verdade. O post do @ExtPiece1 (23/12/2026) diz que Elon Musk anunciou o preço do robô humanoide Optimus entre 20 mil e 30 mil dólares. Veredito: meia-verdade. Musk falou essa faixa em outubro de 2024 como meta de longo prazo quando produzir em grande escala, não como preço de venda. A Tesla não vende o Optimus, não tem preço oficial, pré-venda nem lista de espera. Em novembro de 2026 Musk disse que provavelmente vai alugar os robôs, sem valor de aluguel. Entregas para outras empresas só no fim de 2027, segundo ele.",
       "etapas": [
         {
-          "texto": "Ler o post no X via muse-xkit",
-          "feita": true
+          "feita": true,
+          "texto": "Ler o post no X via muse-xkit"
         },
         {
-          "texto": "Conferir a faixa de 20 a 30 mil dólares na fonte",
-          "feita": true
+          "feita": true,
+          "texto": "Conferir a faixa de 20 a 30 mil dólares na fonte"
         },
         {
-          "texto": "Entregar o veredito: meia-verdade, é meta antiga, não preço",
-          "feita": true
+          "feita": true,
+          "texto": "Entregar o veredito: meia-verdade, é meta antiga, não preço"
         }
       ],
       "id": "optimus-preco-verificacao",
@@ -417,32 +431,29 @@
       "descricao": "Tu pediste acompanhar este X. É teu quote de 22/12/2026 (“Quero ver 🔥”, 2 fotos) ao @investorbrasil, que diz que quando o mercado perceber o Brasil extremamente barato vai faltar papel, com juros caindo e dívida estabilizando. Leitura 23/12 via muse-xkit: teu post 0 curtidas, 0 reposts, 0 respostas; post citado 251 curtidas, 64 respostas. Sem comentários no teu post ainda.",
       "etapas": [
         {
-          "texto": "Ler o post e o citado via muse-xkit",
-          "feita": true
+          "feita": true,
+          "texto": "Ler o post e o citado via muse-xkit"
         },
         {
-          "texto": "Conferir comentários do teu post: nenhum ainda",
-          "feita": true
+          "feita": true,
+          "texto": "Conferir comentários do teu post: nenhum ainda"
         },
         {
-          "texto": "Registrar no painel para acompanhar",
-          "feita": true
+          "feita": true,
+          "texto": "Registrar no painel para acompanhar"
         },
         {
-          "texto": "Rechecar engajamento e comentários nos próximos dias",
-          "feita": false
+          "feita": false,
+          "texto": "Rechecar engajamento e comentários nos próximos dias"
         },
         {
-          "texto": "Avisar se aparecer comentário ou movimento relevante",
-          "feita": false
+          "feita": false,
+          "texto": "Avisar se aparecer comentário ou movimento relevante"
         }
       ],
       "id": "acompanhar-x-investorbrasil-brasil-barato",
       "link": "https://x.com/matheusfs1992/status/2135382357699928296",
       "link_texto": "Abrir post no X",
-      "proximo_passo": "Rechecar comentários e engajamento",
-      "status": "acompanhando; sem comentários ainda",
-      "titulo": "Acompanhar X: Brasil barato (@investorbrasil)",
       "links": [
         {
           "texto": "Abrir teu post",
@@ -452,7 +463,10 @@
           "texto": "Abrir post citado",
           "url": "https://x.com/investorbrasil/status/2135016363575873734"
         }
-      ]
+      ],
+      "proximo_passo": "Rechecar comentários e engajamento",
+      "status": "acompanhando; sem comentários ainda",
+      "titulo": "Acompanhar X: Brasil barato (@investorbrasil)"
     },
     {
       "categoria": "concluido",
@@ -558,9 +572,6 @@
       "id": "video-educativo-2027",
       "link": "https://matheusfs92.github.io/emprego-no-brasil/",
       "link_texto": "Abrir site de emprego",
-      "proximo_passo": "Conferir os links",
-      "status": "publicado nas redes; conferindo os links",
-      "titulo": "Publicar vídeo educativo 2027 em todas as redes",
       "links": [
         {
           "texto": "Abrir YouTube",
@@ -582,7 +593,10 @@
           "texto": "Abrir site de emprego",
           "url": "https://matheusfs92.github.io/emprego-no-brasil/"
         }
-      ]
+      ],
+      "proximo_passo": "Conferir os links",
+      "status": "publicado nas redes; conferindo os links",
+      "titulo": "Publicar vídeo educativo 2027 em todas as redes"
     },
     {
       "categoria": "guardado",
