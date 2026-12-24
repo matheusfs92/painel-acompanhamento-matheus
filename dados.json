@@ -10,6 +10,11 @@
   "como_percentual": "A porcentagem é etapas feitas divididas pelo total de etapas da tarefa. Não é promessa de tempo: tarefa esperando tua aprovação fica parada na porcentagem até tu liberar.",
   "concluidos": [
     {
+      "data": "24/12/2026",
+      "detalhe": "Meia-verdade: faixa de 20 a 30 mil dólares é meta de 2024 para produção em escala, não preço de venda. Tesla não vende o Optimus.",
+      "titulo": "Preço do Optimus conferido"
+    },
+    {
       "data": "23/12/2026",
       "detalhe": "Slide e texto com dados publicados no Facebook, Instagram e X e conferidos.",
       "titulo": "Projeção 2027 publicada nas 3 redes"
@@ -301,6 +306,36 @@
           "url": "https://www.instagram.com/reel/DhTs1NCviXU/"
         }
       ]
+    },
+    {
+      "categoria": "concluido",
+      "descricao": "Tu mandaste conferir se é verdade. O post do @ExtPiece1 (23/12/2026) diz que Elon Musk anunciou o preço do robô humanoide Optimus entre 20 mil e 30 mil dólares. Veredito: meia-verdade. Musk falou essa faixa em outubro de 2024 como meta de longo prazo quando produzir em grande escala, não como preço de venda. A Tesla não vende o Optimus, não tem preço oficial, pré-venda nem lista de espera. Em novembro de 2026 Musk disse que provavelmente vai alugar os robôs, sem valor de aluguel. Entregas para outras empresas só no fim de 2027, segundo ele.",
+      "etapas": [
+        {
+          "texto": "Ler o post no X via muse-xkit",
+          "feita": true
+        },
+        {
+          "texto": "Conferir a faixa de 20 a 30 mil dólares na fonte",
+          "feita": true
+        },
+        {
+          "texto": "Entregar o veredito: meia-verdade, é meta antiga, não preço",
+          "feita": true
+        }
+      ],
+      "id": "optimus-preco-verificacao",
+      "link": "https://x.com/ExtPiece1/status/2135620708025679891",
+      "link_texto": "Abrir post no X",
+      "links": [
+        {
+          "texto": "Abrir post no X",
+          "url": "https://x.com/ExtPiece1/status/2135620708025679891"
+        }
+      ],
+      "proximo_passo": "Nenhum: verificação entregue",
+      "status": "verificado: meia-verdade",
+      "titulo": "Verificar X: preço do robô Optimus (@ExtPiece1)"
     },
     {
       "categoria": "agora",
