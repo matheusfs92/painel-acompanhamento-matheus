@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T12:12:31-03:00",
+  "atualizado_em": "2026-12-24T12:24:49-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -117,7 +117,7 @@
   ],
   "projetos": [
     {
-      "detalhe": "75 empresas, dados, vídeos e API pública",
+      "detalhe": "76 empresas, dados, vídeos e API pública",
       "link": "https://matheusfs92.github.io/emprego-no-brasil/",
       "titulo": "Emprego no Brasil"
     },
@@ -251,7 +251,7 @@
     },
     {
       "categoria": "agora",
-      "descricao": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook e Instagram publicados. Faltam X e YouTube no navegador logado e entregar vertical/legenda do TikTok/Kwai.",
+      "descricao": "Tu autorizaste aplicar agora. Stone entrou como empresa 76 (~35 desligamentos, São Paulo/Osasco e região/SP, cidade exata não informada). Site/dados/imagens 76 ao vivo; Facebook, Instagram e YouTube publicados. Falta X no navegador logado e entregar vertical/legenda do TikTok/Kwai.",
       "etapas": [
         {
           "texto": "Script vigia pegou o sinal da Stone",
@@ -290,7 +290,11 @@
           "feita": true
         },
         {
-          "texto": "Publicar no X e YouTube",
+          "texto": "Publicar no YouTube e atualizar vídeo do site",
+          "feita": true
+        },
+        {
+          "texto": "Publicar no X",
           "feita": false
         },
         {
@@ -305,13 +309,13 @@
       "id": "stone-demissoes-decisao",
       "link": "https://matheusfs92.github.io/emprego-no-brasil/",
       "link_texto": "Abrir Emprego no Brasil",
-      "proximo_passo": "Confirmar no YouTube logado se o vídeo das 76 existe; se não existir, subir o arquivo pronto",
-      "status": "YouTube das 76 não confirmado no canal; faltam X e YouTube",
+      "proximo_passo": "Publicar as 76 no X pelo navegador logado",
+      "status": "YouTube das 76 publicado e site atualizado; falta X",
       "titulo": "Aplicar Stone: pacote completo 76 empresas",
       "links": [
         {
           "texto": "Abrir site 76",
-          "url": "https://matheusfs92.github.io/emprego-no-brasil/?v=20261223stone76"
+          "url": "https://matheusfs92.github.io/emprego-no-brasil/?v=20261224video76"
         },
         {
           "texto": "Abrir Facebook imagens",
@@ -328,6 +332,10 @@
         {
           "texto": "Abrir Instagram Reel",
           "url": "https://www.instagram.com/reel/DhTs1NCviXU/"
+        },
+        {
+          "texto": "Abrir YouTube 76",
+          "url": "https://youtu.be/_I-NslI3fWI"
         }
       ]
     },
