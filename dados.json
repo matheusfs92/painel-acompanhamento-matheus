@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-25T10:54:03-03:00",
+  "atualizado_em": "2026-12-25T17:42:07-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-25T10:54:03-03:00",
+    "ultima_sincronizacao": "2026-12-25T17:42:07-03:00",
     "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
@@ -163,7 +163,7 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "25/12/2026 10:54"
+      "ultima": "25/12/2026 17:42"
     },
     {
       "detalhe": "76 empresas, cerca de 24.084 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
@@ -204,10 +204,10 @@
     },
     {
       "detalhe": "Só o item mais novo, com print real e tua aprovação. muse-xkit ajuda a ler link, mas não mostra a aba Reposts.",
-      "proxima": "25/12 17:38",
+      "proxima": "26/12 09:24",
       "status": "ativa, X bloqueado",
       "titulo": "X para Facebook",
-      "ultima": "25/12/2026 09:55"
+      "ultima": "25/12/2026 17:39"
     },
     {
       "detalhe": "Script de olho em congelamento de vaga e não reposição. Nada posta sem tua aprovação.",
