@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-24T17:40:15-03:00",
+  "atualizado_em": "2026-12-24T21:11:56-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-24T17:40:15-03:00",
+    "ultima_sincronizacao": "2026-12-24T21:11:56-03:00",
     "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
@@ -163,7 +163,7 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "24/12/2026 17:40"
+      "ultima": "24/12/2026 21:11"
     },
     {
       "detalhe": "76 empresas, cerca de 24.084 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
@@ -197,10 +197,10 @@
     },
     {
       "detalhe": "Avisa só se tiver comentário novo que interesse.",
-      "proxima": "24/12 19:51",
+      "proxima": "25/12 19:51",
       "status": "ativa",
       "titulo": "Comentários nas tuas publicações",
-      "ultima": "23/12/2026 19:53"
+      "ultima": "24/12/2026 19:55"
     },
     {
       "detalhe": "Só o item mais novo, com print real e tua aprovação. muse-xkit ajuda a ler link, mas não mostra a aba Reposts.",
@@ -240,6 +240,34 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "categoria": "guardado",
+      "descricao": "Grupo CDA, do arroz Tio Jorge (Anápolis/GO), pediu recuperação judicial de novo, com dívida repetida entre as empresas do grupo — o valor anunciado não é dívida limpa. Proteção da Justiça vence em 28/12/2026 e a prorrogação foi negada. Perícia achou 247 funcionários ativos e cerca de 90 desligamentos desde 2025, sem data única. Empresa diz que a produção segue normal; fechamento não confirmado. Decisão tua em 24/12: só monitoramento, fora das 76 empresas e dos totais. Quem pegou: script vigia-risco; Muse confirmou na fonte.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Sinal pego pelo script vigia-risco e confirmado na fonte"
+        },
+        {
+          "feita": true,
+          "texto": "Tu decidir deixar em monitoramento"
+        },
+        {
+          "feita": false,
+          "texto": "Acompanhar vencimento da proteção em 28/12, falência, fechamento ou demissões com número e data"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir se entra na lista se confirmar"
+        }
+      ],
+      "id": "grupo-cda-tio-jorge-monitoramento",
+      "link": "https://anapolisdiario.com.br/dona-do-arroz-tio-jorge-pede-recuperacao-judicial-em-acao-de-quase-r-1-bilhao/",
+      "link_texto": "Ver a fonte do caso",
+      "proximo_passo": "Vigia acompanha o vencimento da proteção em 28/12 e qualquer falência, fechamento ou demissão confirmada",
+      "status": "só monitoramento — recuperação judicial, sem fechamento confirmado",
+      "titulo": "Grupo CDA / Tio Jorge (Anápolis/GO) em monitoramento"
+    },
     {
       "categoria": "concluido",
       "descricao": "Post de 24/12/2026, 10:12 (Brasília), lido via muse-xkit (FxEmbed): cita manchete da UOL de que Lula 3 tem a menor inflação do Real (19,5%), com cerveja e picanha em linha com o IPCA, e compara com 25,5% no governo Bolsonaro. Análise: os números conferem na UOL com dados do IBGE para janeiro/2023 a novembro/2026, mas o mandato ainda não fechou (falta dezembro; expectativa citada fecha perto de 20,3%, ainda abaixo dos 22,2% do Lula 2). Inflação menor não é preço caindo: a cesta ficou cerca de 19,5% mais cara; picanha subiu 9,4% e cerveja 20% no período. Em 2026 a inflação reacelerou, alimentos subiram 7,25% até novembro e o IPCA em 12 meses estava em 4,82%, acima do teto de 4,5% da meta. A comparação com Bolsonaro é factual no recorte, mas os contextos são diferentes (pandemia no período anterior; juros reais altos ajudando a conter preços agora), então transformar isso em vitória simples é opinião do autor, não conclusão automática dos números.",
