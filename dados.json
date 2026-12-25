@@ -241,6 +241,34 @@
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
     {
+      "id": "sinais-helios-frigorifico-sc-edlo-2026-12-24",
+      "titulo": "Sinais conferidos: Hélios, frigorífico SC e EDLO",
+      "categoria": "concluido",
+      "status": "conferido: Hélios e frigorífico já estavam na lista; EDLO guardada",
+      "descricao": "Conferência pedida em 24/12/2026. Hélios Coletivos e Cargas (Carazinho/RS) já é a empresa nº 54, falência decretada em 01/12/2026, vagas não informadas. O frigorífico de Santa Catarina é o Frigorífico 3 Irmãos (Braço do Norte/SC), já nº 71, encerramento anunciado em 18/12/2026, cerca de 100 trabalhadores. Os dois sinais eram repetição e não foram somados de novo. A Metalúrgica EDLO segue guardada para o próximo pacote por decisão tua, sem somar. Oficial segue 76 empresas e cerca de 24.084 vagas. Filtro do vigia corrigido para não acordar essas manchetes genéricas de novo.",
+      "proximo_passo": "Nada a decidir nestes três; EDLO entra só no próximo pacote com tua autorização",
+      "link": "https://matheusfs92.github.io/emprego-no-brasil/",
+      "link_texto": "Abrir Emprego no Brasil",
+      "etapas": [
+        {
+          "texto": "Conferir Hélios: já nº 54 da lista, sem duplicar",
+          "feita": true
+        },
+        {
+          "texto": "Conferir frigorífico SC: Frigorífico 3 Irmãos já nº 71, sem duplicar",
+          "feita": true
+        },
+        {
+          "texto": "Confirmar EDLO guardada para o próximo pacote, sem somar",
+          "feita": true
+        },
+        {
+          "texto": "Corrigir filtro do vigia e testar",
+          "feita": true
+        }
+      ]
+    },
+    {
       "categoria": "guardado",
       "descricao": "Grupo CDA, do arroz Tio Jorge (Anápolis/GO), pediu recuperação judicial de novo, com dívida repetida entre as empresas do grupo — o valor anunciado não é dívida limpa. Proteção da Justiça vence em 28/12/2026 e a prorrogação foi negada. Perícia achou 247 funcionários ativos e cerca de 90 desligamentos desde 2025, sem data única. Empresa diz que a produção segue normal; fechamento não confirmado. Decisão tua em 24/12: só monitoramento, fora das 76 empresas e dos totais. Quem pegou: script vigia-risco; Muse confirmou na fonte.",
       "etapas": [
