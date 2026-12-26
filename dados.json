@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-26T10:31:30-03:00",
+  "atualizado_em": "2026-12-26T10:36:29-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2026-12-26T10:31:30-03:00",
+    "ultima_sincronizacao": "2026-12-26T10:36:29-03:00",
     "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
@@ -163,7 +163,7 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "26/12/2026 10:31"
+      "ultima": "26/12/2026 10:36"
     },
     {
       "detalhe": "76 empresas, cerca de 24.084 vagas afetadas, 18 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
@@ -179,7 +179,7 @@
       "proxima": "coletor 26/12 23:30; conferência 27/12 10:11",
       "status": "ativa, todo dia",
       "titulo": "Encartes de supermercado — verificação diária",
-      "ultima": "25/12/2026 10:15"
+      "ultima": "26/12/2026 10:35"
     },
     {
       "detalhe": "Assinaturas, armazenamento e avisos de conta. Só leitura.",
