@@ -1421,6 +1421,38 @@
       "proximo_passo": "Vigia diária avisa se mudar",
       "status": "só monitoramento",
       "titulo": "Casos em monitoramento no emprego"
+    },
+    {
+      "categoria": "guardado",
+      "descricao": "Banzai, restaurante japonês de Curitiba/PR (Bairro Alto), anunciou fechar o salão a partir de janeiro/2027 após quase 13 anos, seguindo só com delivery e retirada. Vagas e motivo não informados. Script vigia pegou em 27/12. Decisão tua em 27/12: guardar para o próximo pacote, sem somar nas 76 empresas nem nos 18 estabelecimentos.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Script vigia pegou o sinal (27/12)"
+        },
+        {
+          "feita": true,
+          "texto": "Confirmado fora da lista, oficial segue 76/18"
+        },
+        {
+          "feita": true,
+          "texto": "Tu decidir guardar para o próximo pacote, sem somar"
+        },
+        {
+          "feita": false,
+          "texto": "Entrar no próximo pacote como estabelecimento separado"
+        },
+        {
+          "feita": false,
+          "texto": "Montar o próximo pacote e publicar com tua autorização"
+        }
+      ],
+      "id": "banzai-curitiba-proximo-pacote",
+      "link": "",
+      "link_texto": "",
+      "proximo_passo": "Entrar no próximo pacote como estabelecimento separado",
+      "status": "guardado para o próximo pacote",
+      "titulo": "Banzai (Curitiba/PR) no próximo pacote"
     }
   ],
   "titulo": "Painel do Matheus"
