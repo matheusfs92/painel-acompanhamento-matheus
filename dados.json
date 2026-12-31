@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T00:19:10-03:00",
+  "atualizado_em": "2026-12-31T00:44:53-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -242,7 +242,7 @@
   "tarefas": [
     {
       "categoria": "aguardando",
-      "descricao": "Vídeo temático sobre robôs servindo mesa em padarias, cafés e restaurantes (Valor Econômico 30/12/2026 via post trazido), com conta de custo CLT contra robô rotulada estimativa ilustrativa. Horizontal, vertical, TikTok/Kwai com capa embutida e capas prontos e conferidos. Nada publicado, aguardando aprovação. Não entra na contagem oficial de empresas.",
+      "descricao": "Vídeo temático sobre robôs servindo mesa em padarias, cafés e restaurantes (Valor Econômico 30/12/2026 via post trazido), com conta de custo CLT contra robô rotulada estimativa ilustrativa. Publicado só no YouTube em 31/12/2026 para deixar registrado, por decisão do Matheus: canal Matheus F @matheus4424 conferido, título exato, capa aplicada, público, não é para crianças, conteúdo alterado/IA marcado Sim. Texto chamativo do TikTok entregue ao Matheus; postagem dele no TikTok sem confirmação. Não publicado em Facebook, Instagram, X nem Kwai. Não entra na contagem oficial de empresas.",
       "etapas": [
         {
           "feita": true,
@@ -261,20 +261,34 @@
           "texto": "Quadros conferidos em tamanho de celular e legendas prontas com hashtags"
         },
         {
-          "feita": false,
-          "texto": "Matheus ver capa e vertical e aprovar"
+          "feita": true,
+          "texto": "Matheus viu e decidiu postar só no YouTube para deixar registrado"
+        },
+        {
+          "feita": true,
+          "texto": "Publicado só no YouTube e conferido no canal certo @matheus4424"
+        },
+        {
+          "feita": true,
+          "texto": "Texto chamativo do TikTok entregue ao Matheus"
         },
         {
           "feita": false,
-          "texto": "Publicar nas redes com autorização dele"
+          "texto": "Matheus postar no TikTok e confirmar (sem confirmação até agora)"
         }
       ],
       "id": "video-robos-padarias",
-      "link": "",
-      "link_texto": "",
-      "proximo_passo": "Matheus ver capa e vídeo vertical e aprovar para publicar",
-      "status": "aguardando aprovação",
-      "titulo": "Vídeo: robô servindo mesa em padarias e restaurantes"
+      "link": "https://youtu.be/YKtqWwomvGs",
+      "link_texto": "Abrir YouTube",
+      "proximo_passo": "TikTok: postagem do Matheus sem confirmação; outras redes não publicar sem nova decisão dele",
+      "status": "publicado só no YouTube; TikTok aguardando postagem do Matheus",
+      "titulo": "Vídeo: robô servindo mesa em padarias e restaurantes",
+      "links": [
+        {
+          "texto": "Abrir YouTube",
+          "url": "https://youtu.be/YKtqWwomvGs"
+        }
+      ]
     },
     {
       "categoria": "concluido",
