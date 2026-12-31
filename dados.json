@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T13:08:56-03:00",
+  "atualizado_em": "2026-12-31T13:24:14-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -240,6 +240,48 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "categoria": "aguardando",
+      "descricao": "Pacote Emprego no Brasil de 31/12/2026: 82 empresas fechando ou cortando vagas (cerca de 24.114 vagas nos casos encontrados; novas 80 Atlas Itabira/MG, 81 Dioxyl+Vernit São Bento do Sul/SC e Visconde do Rio Branco/MG e 82 Covetrus Jaguariúna/SP sem vagas informadas, Covetrus com ressalva de relatos de funcionários sem imprensa localizada), 29 estabelecimentos separados, quem investiu 39, promessas 34, importados 5, CAGED de novembro -12.751 e termômetro didático 23/100. Vídeos horizontal, vertical e TikTok/Kwai com capa embutida, capas e legendas prontos. Nada publicado nas redes: aguardando o Matheus ver imagens, vídeos e capas e aprovar.",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Totais e casos novos definidos: 82 empresas, 29 estabelecimentos, 39 quem investiu, 34 promessas, 5 importados"
+        },
+        {
+          "feita": true,
+          "texto": "Imagens em 4 partes + resumo/Story geradas"
+        },
+        {
+          "feita": true,
+          "texto": "Lista e dados atualizados para 82 empresas"
+        },
+        {
+          "feita": true,
+          "texto": "Vídeos horizontal, vertical e TikTok/Kwai com capa embutida montados e conferidos"
+        },
+        {
+          "feita": true,
+          "texto": "Capas horizontal e vertical conferidas em tamanho de celular"
+        },
+        {
+          "feita": true,
+          "texto": "Legendas prontas: Facebook, Instagram, X, TikTok/Kwai e YouTube"
+        },
+        {
+          "feita": false,
+          "texto": "Matheus ver imagens, vídeos e capas e aprovar"
+        },
+        {
+          "feita": false,
+          "texto": "Publicar nas redes aprovadas e conferir cada link ao vivo"
+        }
+      ],
+      "id": "pacote-82-empresas-2026-12-31",
+      "proximo_passo": "Matheus ver imagens, vídeos e capas do pacote 82 e aprovar antes de publicar em qualquer rede",
+      "status": "aguardando aprovação do Matheus — nada publicado nas redes",
+      "titulo": "Pacote 82 empresas (31/12/2026): aguardando aprovação"
+    },
     {
       "categoria": "aguardando",
       "descricao": "Vídeo temático sobre robôs servindo mesa em padarias, cafés e restaurantes (Valor Econômico 30/12/2026 via post trazido), com conta de custo CLT contra robô rotulada estimativa ilustrativa. Publicado só no YouTube em 31/12/2026 para deixar registrado, por decisão do Matheus: canal Matheus F @matheus4424 conferido, título exato, capa aplicada, público, não é para crianças, conteúdo alterado/IA marcado Sim. Texto chamativo do TikTok entregue ao Matheus; postagem dele no TikTok sem confirmação. Não publicado em Facebook, Instagram, X nem Kwai. Não entra na contagem oficial de empresas.",
