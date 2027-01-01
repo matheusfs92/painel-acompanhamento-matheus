@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2027-01-01T10:48:39-03:00",
+  "atualizado_em": "2027-01-01T10:51:48-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
-    "ultima_sincronizacao": "2027-01-01T10:48:38-03:00",
+    "ultima_sincronizacao": "2027-01-01T10:51:48-03:00",
     "como_funciona": "Um vigia confere as fontes a cada 5 minutos. Se tarefa, rotina ou arquivo mudar, o painel sincroniza, publica no GitHub e confere ao vivo. A página aberta busca dados novos a cada 30 segundos."
   },
   "aviso_publico": "Página pública: aqui entram só pedidos, status e links públicos. Senha, conta, valor pessoal e documento privado não entram neste painel.",
@@ -163,14 +163,14 @@
       "proxima": "em até 5 minutos",
       "status": "ativa, a cada 5 minutos",
       "titulo": "Painel automático",
-      "ultima": "01/01/2027 10:48"
+      "ultima": "01/01/2027 10:51"
     },
     {
       "detalhe": "82 empresas, cerca de 24.114 vagas afetadas, 29 estabelecimentos separados. Angel Services e calçados só em monitoramento.",
       "proxima": "02/01 10:48",
       "status": "ativa",
       "titulo": "Varredura de empresas fechando e demitindo",
-      "ultima": "31/12/2026 22:41"
+      "ultima": "01/01/2027 10:51"
     },
     {
       "detalhe": "Coletor automático às 23:30, 04:30 e 09:00; Muse confere fontes e site todo dia por volta das 10:11 e completa o que o script não pega. Hoje no site: 96 encartes, 110 cópias guardadas e 488 preços. Encarte vencido nunca é apagado.",
@@ -240,6 +240,34 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "categoria": "aguardando",
+      "descricao": "Cia. da Terra, rede pet de Brasília/DF, anunciou encerramento e pediu autofalência em 08/12/2026. Eram 11 unidades e cerca de 90 funcionários em maio/2026; demissões no fechamento não informadas, não somar. Varredura IA pegou em 01/01/2027, scripts não. Oficial segue 82 empresas, 29 estabelecimentos, promessas 34 (Eletra já guardada seria a 35ª).",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Varredura IA pegou o caso (01/01/2027)"
+        },
+        {
+          "feita": true,
+          "texto": "Confirmado fora da lista e fonte arquivada, oficial segue 82/29"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir guardar para o próximo pacote, sem somar ainda"
+        },
+        {
+          "feita": false,
+          "texto": "Montar o próximo pacote e publicar com tua autorização"
+        }
+      ],
+      "id": "cia-da-terra-brasilia-proximo-pacote",
+      "link": "",
+      "link_texto": "",
+      "proximo_passo": "Tu decidir: guardar a Cia. da Terra para o próximo pacote?",
+      "status": "aguardando tua decisão",
+      "titulo": "Cia. da Terra (Brasília/DF) — empresa fechando, próximo pacote?"
+    },
     {
       "categoria": "aguardando",
       "descricao": "Pacote Emprego no Brasil de 31/12/2026: 82 empresas fechando ou cortando vagas (cerca de 24.114 vagas nos casos encontrados; novas 80 Atlas Itabira/MG, 81 Dioxyl+Vernit São Bento do Sul/SC e Visconde do Rio Branco/MG e 82 Covetrus Jaguariúna/SP sem vagas informadas, Covetrus com ressalva de relatos de funcionários sem imprensa localizada), 29 estabelecimentos separados, quem investiu 39, promessas 34, importados 5, CAGED de novembro -12.751 e termômetro didático 23/100. Vídeos horizontal, vertical e TikTok/Kwai com capa embutida, capas e legendas prontos. Aprovado pelo Matheus e publicado em 31/12/2026 no Facebook, Instagram, X e YouTube (canal @matheus4424). Vídeo do site atualizado para o YouTube das 82. TikTok/Kwai: vídeo com capa embutida e texto entregues ao Matheus, postagem dele sem confirmação.",
