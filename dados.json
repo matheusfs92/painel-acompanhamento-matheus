@@ -241,6 +241,29 @@
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
     {
+      "id": "ranking-profissoes-salario-base-complemento-economia",
+      "categoria": "guardado",
+      "titulo": "Ranking de profissões por salário-base guardado (complemento de economia, próximo pacote)",
+      "descricao": "Ranking das 100 profissões mais bem pagas, Brasil, categoria complemento de economia, guardado para o próximo pacote por decisão do Matheus em 02/01/2027. Fonte: Portal Salário (salario.com.br), página de janeiro/2027, mediana do salário-base com carteira assinada, dados oficiais CAGED/MTE dos 12 meses de dezembro/2025 a novembro/2026; só salário-base, sem bônus/comissões/benefícios, autônomos e servidores fora. Topo: 1º Diretor de Serviços de Informática 40 mil/mês, 2º Diretor Comercial 31,8 mil, 3º Diretor de Marketing 20 mil, 4º Gerente de Desenvolvimento de Sistemas 19 mil, 5º Médico da Estratégia de Saúde da Família 18,3 mil; 10º Gerente de Riscos 14 mil e 100ª da lista 5,2 mil; 88 das 100 com ensino superior ou mais. Não soma em nenhuma contagem: oficial segue 82 empresas, 29 estabelecimentos, Quem investiu 39, Promessas 34, importados 5. Nada aplicado/postado.",
+      "status": "guardado para o próximo pacote",
+      "proximo": "Aplicar só no próximo pacote, como complemento de economia, com autorização do Matheus",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Fonte conferida e arquivada (índice 223), com os números do topo registrados"
+        },
+        {
+          "feita": true,
+          "texto": "Matheus decidiu guardar como complemento de economia do próximo pacote"
+        },
+        {
+          "feita": false,
+          "texto": "Aplicar no próximo pacote (complemento de economia; oficial segue 82 empresas e as demais contagens inalteradas)"
+        }
+      ],
+      "proximo_passo": "Aplicar só no próximo pacote, como complemento de economia, com autorização do Matheus"
+    },
+    {
       "id": "maicon-calhas-tapirai-estabelecimento-guardado",
       "categoria": "guardado",
       "titulo": "Maicon Calhas (Tapiraí/SP) guardado como estabelecimento (próximo pacote)",
