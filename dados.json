@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-02T18:32:55-03:00",
+  "atualizado_em": "2027-01-02T18:37:29-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -492,6 +492,28 @@
         {
           "feita": false,
           "texto": "Aplicar no próximo pacote (seria a 41ª em Quem investiu, depois da Intelbras 40ª; oficial segue 39)"
+        }
+      ]
+    },
+    {
+      "id": "novo-centro-administrativo-promessa-guardada",
+      "categoria": "guardado",
+      "titulo": "Novo Centro Administrativo Campos Elíseos guardado nas Promessas (próximo pacote)",
+      "descricao": "Novo Centro Administrativo Campos Elíseos, São Paulo/SP, categoria Promessa, guardado para o próximo pacote por decisão do Matheus em 02/01/2027. PPP do Governo de SP com investimento estimado de 6 bilhões, contrato assinado em 22/10/2026, concessão de 30 anos e conclusão prevista para 2031; obra não começada (etapa de planos/licenças). Empregos são estimativa do governo: 38 mil diretos e indiretos durante as obras e 2,8 mil vagas formais em comércio/serviços depois. Os cerca de 22 mil servidores são transferência de quase 40 endereços, não vagas novas. Fora do oficial: Promessas segue 34; Eletra guardada seria a 35ª e o Novo Centro Administrativo seria a 36ª.",
+      "status": "guardada para o próximo pacote",
+      "proximo": "Aplicar só no próximo pacote, com autorização do Matheus",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Caso conferido e fontes da Agência SP arquivadas (índices 225 e 226)"
+        },
+        {
+          "feita": true,
+          "texto": "Matheus decidiu guardar nas Promessas"
+        },
+        {
+          "feita": false,
+          "texto": "Aplicar no próximo pacote (seria a 36ª nas Promessas, depois da Eletra 35ª; oficial segue 34)"
         }
       ]
     },
