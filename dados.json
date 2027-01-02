@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-02T10:30:38-03:00",
+  "atualizado_em": "2027-01-02T10:42:08-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -339,6 +339,28 @@
         {
           "feita": false,
           "texto": "Aplicar no próximo pacote (Quem investiu 39 para 40)"
+        }
+      ]
+    },
+    {
+      "id": "latam-brasil-quem-investiu-guardada",
+      "categoria": "guardado",
+      "titulo": "LATAM Brasil guardada em Quem investiu (próximo pacote)",
+      "descricao": "LATAM Brasil, operação nacional, categoria Quem investiu, guardada para o próximo pacote por decisão do Matheus em 02/01/2027. Mais de 5,7 mil admissões em 2026 (admissões, não saldo líquido de vagas) e US$ 4 bilhões em investimentos diretos no Brasil entre 2023 e 2026 (valor do período todo, não de um ano só). Fora do oficial: Quem investiu segue 39; Intelbras guardada seria a 40ª e a LATAM Brasil seria a 41ª.",
+      "status": "guardada para o próximo pacote",
+      "proximo": "Aplicar só no próximo pacote, com autorização do Matheus",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Caso conferido e fonte arquivada (índice 219)"
+        },
+        {
+          "feita": true,
+          "texto": "Matheus decidiu guardar em Quem investiu"
+        },
+        {
+          "feita": false,
+          "texto": "Aplicar no próximo pacote (seria a 41ª em Quem investiu, depois da Intelbras 40ª; oficial segue 39)"
         }
       ]
     },
