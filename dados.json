@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-02T10:53:24-03:00",
+  "atualizado_em": "2027-01-02T10:57:38-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -242,47 +242,53 @@
   "tarefas": [
     {
       "id": "monjolo-brasilia-estabelecimento-candidato",
-      "categoria": "aguardando",
-      "titulo": "Monjolo (Brasília/DF) candidata a estabelecimento — aguardando tua decisão",
-      "descricao": "Categoria: estabelecimento separado (não entra nas 82 empresas nem nas vagas). Rede de padaria/confeitaria de 36 anos fechou as 2 últimas lojas no fim de dezembro/2026; vagas não informadas. Seria o 30º estabelecimento se entrar; oficial segue 29. Varredura IA pegou, scripts não.",
-      "status": "aguardando tua decisão: guardar p/ próximo pacote ou deixar fora",
-      "proximo": "Tu decidir: guarda p/ próximo pacote ou deixa fora",
+      "categoria": "guardado",
+      "titulo": "Monjolo (Brasília/DF) guardado como estabelecimento (próximo pacote)",
+      "descricao": "Monjolo, Brasília/DF, categoria estabelecimento separado, guardado para o próximo pacote por decisão do Matheus em 02/01/2027. Rede de padaria/confeitaria de 36 anos fechou as 2 últimas lojas no fim de dezembro/2026; vagas não informadas. Não entra nas 82 empresas nem nas vagas. Fora do oficial: estabelecimentos segue 29; seria o 30º. Varredura IA pegou, scripts não.",
+      "status": "guardado para o próximo pacote",
+      "proximo": "Aplicar só no próximo pacote, com autorização do Matheus",
       "etapas": [
         {
           "feita": true,
           "texto": "Caso conferido na fonte e arquivado (índice 221)"
         },
         {
-          "feita": false,
-          "texto": "Tu decidir: guardar p/ próximo pacote ou deixar fora"
+          "feita": true,
+          "texto": "Matheus decidiu guardar como estabelecimento separado"
         },
         {
           "feita": false,
-          "texto": "Aplicar só com tua autorização (estabelecimentos seguem 29)"
+          "texto": "Aplicar no próximo pacote (estabelecimentos 29 para 30; oficial segue 29)"
         }
-      ]
+      ],
+      "proximo_passo": "Aplicar só no próximo pacote, com autorização do Matheus"
     },
     {
       "id": "rio-verde-engenharia-inocencia-candidata",
-      "categoria": "aguardando",
-      "titulo": "Rio Verde Engenharia (Inocência/MS) candidata a empresa — aguardando tua decisão",
-      "descricao": "Categoria: cortando vagas/demitindo (terceirizada de obra). Pelo menos 200 trabalhadores da obra da fábrica da Arauco dispensados temporariamente no fim de dezembro/2026; sindicato cobra os documentos das demissões. Retomada ou transferência só no contato de 05/01/2027 — demissão definitiva ainda não confirmada. Fora do oficial: empresas seguem 82. Varredura IA pegou, scripts não.",
-      "status": "aguardando tua decisão: guardar p/ próximo pacote ou só monitorar até 05/01",
-      "proximo": "Tu decidir: guarda p/ próximo pacote ou monitora até 05/01",
+      "categoria": "guardado",
+      "titulo": "Rio Verde Engenharia (Inocência/MS) em monitoramento até 05/01",
+      "descricao": "Rio Verde Engenharia, Inocência/MS, categoria monitoramento (cortando vagas/demitindo, terceirizada de obra), por decisão do Matheus em 02/01/2027: só monitorar até o retorno de 05/01/2027. Pelo menos 200 trabalhadores da obra da fábrica da Arauco dispensados temporariamente no fim de dezembro/2026; sindicato cobra os documentos das demissões. Retomada ou transferência só no contato de 05/01/2027 — demissão definitiva ainda não confirmada. Fora do oficial: empresas segue 82. Varredura IA pegou, scripts não.",
+      "status": "só monitoramento até o retorno de 05/01/2027 — fora do oficial (82 empresas)",
+      "proximo": "Conferir o retorno de 05/01/2027: retomada, transferência ou demissão definitiva",
       "etapas": [
         {
           "feita": true,
           "texto": "Caso conferido na fonte e arquivado (índice 220)"
         },
         {
-          "feita": false,
-          "texto": "Tu decidir: guardar p/ próximo pacote ou só monitorar até 05/01"
+          "feita": true,
+          "texto": "Matheus decidiu só monitorar até 05/01/2027"
         },
         {
           "feita": false,
-          "texto": "Aplicar só com tua autorização (oficial segue 82 empresas)"
+          "texto": "Conferir retorno de 05/01/2027: retomada, transferência ou demissão definitiva confirmada"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir se entra na lista se confirmar (oficial segue 82 empresas)"
         }
-      ]
+      ],
+      "proximo_passo": "Conferir o retorno de 05/01/2027: retomada, transferência ou demissão definitiva"
     },
     {
       "categoria": "aguardando",
