@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-02T16:17:04-03:00",
+  "atualizado_em": "2027-01-02T16:43:59-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -241,20 +241,20 @@
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
     {
-      "id": "ranking-profissoes-salario-base-complemento-economia",
+      "id": "ranking-profissoes-maior-retracao-vagas-complemento-economia",
       "categoria": "guardado",
-      "titulo": "Ranking de profissões por salário-base guardado (complemento de economia, próximo pacote)",
-      "descricao": "Ranking das 100 profissões mais bem pagas, Brasil, categoria complemento de economia, guardado para o próximo pacote por decisão do Matheus em 02/01/2027. Fonte: Portal Salário (salario.com.br), página de janeiro/2027, mediana do salário-base com carteira assinada, dados oficiais CAGED/MTE dos 12 meses de dezembro/2025 a novembro/2026; só salário-base, sem bônus/comissões/benefícios, autônomos e servidores fora. Topo: 1º Diretor de Serviços de Informática 40 mil/mês, 2º Diretor Comercial 31,8 mil, 3º Diretor de Marketing 20 mil, 4º Gerente de Desenvolvimento de Sistemas 19 mil, 5º Médico da Estratégia de Saúde da Família 18,3 mil; 10º Gerente de Riscos 14 mil e 100ª da lista 5,2 mil; 88 das 100 com ensino superior ou mais. Não soma em nenhuma contagem: oficial segue 82 empresas, 29 estabelecimentos, Quem investiu 39, Promessas 34, importados 5. Nada aplicado/postado.",
-      "status": "guardado para o próximo pacote",
+      "titulo": "Ranking de profissões com maior retração de vagas guardado (complemento de economia, próximo pacote)",
+      "descricao": "Correção em 02/01/2027: o guardado correto é o ranking da BaseSalarial de profissões que mais perderam vagas formais no Brasil, categoria complemento de economia, guardado para o próximo pacote. Janela de 12 meses, dezembro/2025 a novembro/2026; saldo = admissões menos desligamentos no Novo CAGED, com ajustes, só ocupações com pelo menos 300 movimentações. Topo: 1º Supervisor Administrativo −41.789, 2º Vendedor de Comércio Varejista −31.732, 3º Gerente Administrativo −25.863, 4º Instrutor de Auto-escola −24.905 e 5º Gerente de Loja e Supermercado −23.806. O registro anterior, ranking por salário-base do Portal Salário, foi removido do guardado e substituído por este; a cópia antiga ficou só como histórico arquivado, marcada para não usar. Não soma em nenhuma contagem: oficial segue 82 empresas, 29 estabelecimentos, Quem investiu 39, Promessas 34, importados 5. Nada aplicado/postado.",
+      "status": "guardado para o próximo pacote (corrigido: retração de vagas, não salário)",
       "proximo": "Aplicar só no próximo pacote, como complemento de economia, com autorização do Matheus",
       "etapas": [
         {
           "feita": true,
-          "texto": "Fonte conferida e arquivada (índice 223), com os números do topo registrados"
+          "texto": "Fonte correta conferida e arquivada (índice 224), com metodologia e topo do ranking registrados"
         },
         {
           "feita": true,
-          "texto": "Matheus decidiu guardar como complemento de economia do próximo pacote"
+          "texto": "Registro errado por salário-base removido do guardado e substituído; cópia antiga mantida só como histórico, marcada para não usar"
         },
         {
           "feita": false,
