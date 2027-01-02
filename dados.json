@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-02T10:57:38-03:00",
+  "atualizado_em": "2027-01-02T16:17:04-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -240,6 +240,29 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "id": "maicon-calhas-tapirai-estabelecimento-guardado",
+      "categoria": "guardado",
+      "titulo": "Maicon Calhas (Tapiraí/SP) guardado como estabelecimento (próximo pacote)",
+      "descricao": "Maicon Calhas, Tapiraí/SP (cidade provável: o post não diz a cidade; perfil com endereço em Tapiraí e Prefeitura de Tapiraí listam a loja no comércio local), categoria estabelecimento separado, guardado para o próximo pacote por decisão do Matheus em 02/01/2027. Post da própria loja no Facebook em 30/12/2026 anuncia o encerramento das atividades; motivo alegado: mudanças tributárias sobre matérias-primas e aumento da carga tributária para MEIs. Vagas não informadas. Não entra nas 82 empresas nem nas vagas. Fora do oficial: estabelecimentos segue 29; Monjolo guardado seria o 30º e Maicon Calhas seria o 31º. Matheus pegou.",
+      "status": "guardado para o próximo pacote",
+      "proximo": "Aplicar só no próximo pacote, com autorização do Matheus",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Caso conferido na fonte e arquivado (índice 222); cidade provável Tapiraí/SP conferida em fontes secundárias"
+        },
+        {
+          "feita": true,
+          "texto": "Matheus decidiu guardar como estabelecimento separado"
+        },
+        {
+          "feita": false,
+          "texto": "Aplicar no próximo pacote (seria o 31º estabelecimento, depois do Monjolo 30º; oficial segue 29)"
+        }
+      ],
+      "proximo_passo": "Aplicar só no próximo pacote, com autorização do Matheus"
+    },
     {
       "id": "monjolo-brasilia-estabelecimento-candidato",
       "categoria": "guardado",
