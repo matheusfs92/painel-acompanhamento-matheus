@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-02T16:43:59-03:00",
+  "atualizado_em": "2027-01-02T16:49:11-03:00",
   "automacao": {
     "ativa": true,
     "intervalo_conferencia_minutos": 5,
@@ -240,6 +240,41 @@
   ],
   "subtitulo": "O que tu pediu para acompanhar, em que pé está e quanto já foi feito",
   "tarefas": [
+    {
+      "id": "caixa-pdv-monitoramento",
+      "categoria": "guardado",
+      "titulo": "Caixa (PDV de até 4 mil) em monitoramento",
+      "descricao": "Caixa, categoria monitoramento (PDV — programa de demissão voluntária — de até 4 mil), por decisão do Matheus em 02/01/2027: só monitorar, fora do oficial (empresas segue 82, nada aplicado nem postado). PDV é adesão voluntária, não demissão confirmada, por isso não entra na lista nem nos totais. Leitura do Matheus (opinião dele, não fato confirmado): o PDV seria sinal de problema financeiro e de demissão futura. Gatilhos para conferir: quantos aderem em fev–mar/2027, quantos saem de fato em abr–mai/2027 e se há reposição/contratações depois das saídas.",
+      "status": "só monitoramento — PDV de até 4 mil, fora do oficial (82 empresas)",
+      "proximo": "Conferir as adesões ao PDV em fev–mar/2027",
+      "proximo_passo": "Conferir as adesões ao PDV em fev–mar/2027",
+      "etapas": [
+        {
+          "feita": true,
+          "texto": "Registrar o monitoramento e os gatilhos (adesões, saídas, reposição/contratações)"
+        },
+        {
+          "feita": true,
+          "texto": "Matheus decidiu só monitorar em 02/01/2027 (fora do oficial: 82 empresas)"
+        },
+        {
+          "feita": false,
+          "texto": "Conferir adesões ao PDV em fev–mar/2027 (quantos aderiram, de até 4 mil)"
+        },
+        {
+          "feita": false,
+          "texto": "Conferir saídas efetivas em abr–mai/2027 (quantos saíram de fato)"
+        },
+        {
+          "feita": false,
+          "texto": "Conferir reposição/contratações depois das saídas (se repõe as vagas ou não)"
+        },
+        {
+          "feita": false,
+          "texto": "Tu decidir se entra na lista se confirmar (oficial segue 82 empresas)"
+        }
+      ]
+    },
     {
       "id": "ranking-profissoes-maior-retracao-vagas-complemento-economia",
       "categoria": "guardado",
